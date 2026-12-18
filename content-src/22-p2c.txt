@@ -1,0 +1,297 @@
+@lesson P2-09a
+title: Câu tường thuật: câu kể
+formula: S + said (that) + S + V (lùi một thì)\nis → was · are → were · will → would · can → could\nV (hiện tại) → V2 · V2 → had + V3 · have + V3 → had + V3
+theory:
+Câu tường thuật dùng để **kể lại lời người khác**, ví dụ khi báo cáo lại ý khách hàng cho team.
+Khi động từ tường thuật ở quá khứ (**said, told**), lời nói **lùi một thì**:
+- "The deadline **is** fixed." → The client said (that) the deadline **was** fixed.
+- "We **will** send it." → They said they **would** send it.
+- "I **can** join." → He said he **could** join.
+- "We **need** more time." → She said they **needed** more time.
+**say** và **tell**: *said (that)...* nhưng *told **someone** (that)...*: ~~said me~~ → *told me*.
+Đổi đại từ cho hợp: "**I** am busy" → He said **he** was busy.
+ex: The client said that the deadline was fixed. | Khách hàng nói deadline là cố định.
+ex: They said they would send the data on Monday. | Họ nói sẽ gửi dữ liệu thứ Hai.
+ex: He told me he could join the meeting. | Anh ấy nói với tôi là có thể tham gia họp.
+ex: She said the team needed more time. | Cô ấy nói team cần thêm thời gian.
+ex: The BrSE told us the client was happy with the demo. | BrSE nói với chúng tôi khách hài lòng với demo.
+q: "The spec is final." → The client said the spec ___ final. | is | *was | will be | is → was. | reported_statement
+q: "We will deliver it on Friday." → They said they ___ deliver it on Friday. | will | *would | can | will → would. | reported_statement
+q: "I can help." → She said she ___ help. | can | *could | will | can → could. | reported_statement
+q: "We need two more testers." → He said they ___ two more testers. | need | *needed | needs | Hiện tại → quá khứ. | reported_statement
+q: Choose the correct sentence. | He said me that he was busy. | *He told me that he was busy. | He told that he was busy. | tell + người; say không có người ngay sau. | reported_statement
+q: "I am working on it." → Minh said he ___ working on it. | is | *was | were | am → was. | reported_statement
+q: "We have finished the test." → They said they ___ the test. | have finished | *had finished | finished have | have finished → had finished. | reported_statement
+q: The client ___ us that the budget was approved. | said | *told | say | told + us. | reported_statement
+q: Fill in: "The server is down." → He said the server ___ down. | =was | is → was. | reported_statement
+q: Fill in: "We will call you." → They said they ___ call us. | =would | will → would. | reported_statement
+a: "The price is too high." → The client said the price ___ too high. | is | *was | be | is → was. | reported_statement
+a: "We can start in May." → The vendor said they ___ start in May. | can | *could | will | can → could. | reported_statement
+a: "I don't understand the requirement." → He said he ___ understand the requirement. | doesn't | *didn't | don't | don't → didn't. | reported_statement
+a: She ___ me she would be late. | said | *told | say | told + me. | reported_statement
+a: Fill in: "We want a demo." → The client said they ___ a demo. | =wanted | want → wanted. | reported_statement
+write: Kể lại 3 ý khách hàng nói trong buổi họp gần nhất bằng câu tường thuật (The client said that...).
+v: final | cuối cùng, đã chốt | The spec is final.
+v: fixed | cố định | The client said the deadline was fixed.
+v: say | nói (không có người nghe ngay sau) | He said that he was busy.
+v: tell | nói với ai | He told me that he was busy.
+v: too high | quá cao | The price is too high.
+
+@lesson P2-09b
+title: Câu tường thuật: câu hỏi
+formula: Yes/No: asked + if / whether + S + V (lùi thì)\nWh-: asked + wh- + S + V (không đảo ngữ)\n"Is it ready?" → He asked if it was ready.
+theory:
+Tường thuật câu hỏi dùng **asked**, và câu phía sau theo **trật tự câu kể** (chủ ngữ trước động từ, **không** đảo, **không** có do/did).
+- Câu hỏi Yes/No → **if / whether**: "**Is** the build ready?" → She asked **if the build was** ready.
+- Câu hỏi Wh- → giữ từ để hỏi: "**When will** you finish?" → He asked **when we would** finish.
+- "**Do** you **use** Docker?" → They asked **if we used** Docker. (bỏ do)
+Lỗi hay gặp: ~~He asked when would we finish~~, ~~She asked did we test~~.
+ex: The client asked if the build was ready. | Khách hỏi build đã sẵn sàng chưa.
+ex: He asked when we would finish. | Anh ấy hỏi khi nào chúng tôi xong.
+ex: They asked if we used Docker. | Họ hỏi chúng tôi có dùng Docker không.
+ex: She asked why the test had failed. | Cô ấy hỏi tại sao test lỗi.
+ex: The PM asked whether the client had approved the change. | PM hỏi khách đã duyệt thay đổi chưa.
+q: "Is the server ready?" → He asked ___ the server was ready. | that | *if | what | Câu hỏi Yes/No → if. | reported_question
+q: "When will you deploy?" → She asked when we ___ . | will deploy | *would deploy | deploy would | Không đảo ngữ; will → would. | reported_question
+q: Choose the correct sentence. | He asked where was the file. | *He asked where the file was. | He asked where did the file be. | Không đảo ngữ trong câu tường thuật. | reported_question
+q: "Do you use Laravel?" → They asked if we ___ Laravel. | do use | *used | did use | Bỏ do, lùi thì → used. | reported_question
+q: "Why did the build fail?" → She asked why the build ___ . | did fail | *had failed | fails | Quá khứ → had failed, không dùng did. | reported_question
+q: "Can you join tomorrow?" → He asked if I ___ join the next day. | can | *could | will | can → could. | reported_question
+q: "What do you need?" → The client asked what we ___ . | do need | *needed | need did | Bỏ do, lùi thì → needed. | reported_question
+q: "Have you sent the invoice?" → She asked ___ I had sent the invoice. | that | *whether | what | Yes/No → whether/if. | reported_question
+q: Fill in: "Are the testers ready?" → He asked if the testers ___ ready. | =were | are → were. | reported_question
+q: Fill in: "Where is the meeting room?" → She asked where the meeting room ___ . | =was | Không đảo; is → was. | reported_question
+a: "Is the price final?" → The client asked ___ the price was final. | what | *if | that | Yes/No → if. | reported_question
+a: "How long will it take?" → He asked how long it ___ . | will take | *would take | took would | will → would. | reported_question
+a: Choose the correct sentence. | She asked did we finish. | *She asked if we had finished. | She asked if had we finished. | if + S + V; không dùng did. | reported_question
+a: "Who approved this?" → He asked who ___ that. | did approve | *had approved | approves | Quá khứ → had approved. | reported_question
+a: Fill in: "Do you have a test plan?" → They asked if we ___ a test plan. | =had | have → had. | reported_question
+write: Kể lại 3 câu hỏi khách hàng đã hỏi trong buổi họp (The client asked if / when / why...).
+v: whether | liệu (có ... không) | She asked whether I had sent the invoice.
+v: test plan | kế hoạch kiểm thử | They asked if we had a test plan.
+v: ask | hỏi | The client asked if the build was ready.
+v: take (time) | mất (thời gian) | He asked how long it would take.
+v: next day | ngày hôm sau | He asked if I could join the next day.
+
+@lesson P2-09c
+title: Câu tường thuật: yêu cầu và đề nghị
+formula: asked / told + O + to V\nasked / told + O + not to V\nsuggested + V-ing / that + S + (should) V
+theory:
+Tường thuật **yêu cầu, mệnh lệnh** dùng **ask / tell + người + to V**:
+- "Please **send** the report." → The client **asked us to send** the report.
+- "**Don't change** the design." → She **told us not to change** the design.
+Tường thuật **đề xuất**: **suggest + V-ing** hoặc **suggest that + S + V**:
+- "Let's **postpone** the demo." → He **suggested postponing** the demo.
+Rất hữu ích khi viết **meeting minutes**: *The client asked us to provide a new estimate by Friday.*
+ex: The client asked us to send the report by Friday. | Khách hàng yêu cầu chúng tôi gửi báo cáo trước thứ Sáu.
+ex: She told us not to change the design. | Cô ấy bảo chúng tôi đừng đổi thiết kế.
+ex: He suggested postponing the demo. | Anh ấy đề xuất hoãn demo.
+ex: The PM asked the team to update their tickets. | PM yêu cầu team cập nhật ticket.
+ex: The client asked us to provide a new estimate. | Khách yêu cầu chúng tôi đưa estimate mới.
+q: "Please check the logs." → He asked me ___ the logs. | check | *to check | checking | ask + O + to V. | reported_request
+q: "Don't deploy today." → She told us ___ today. | to not deploy | *not to deploy | don't deploy | not to V. | reported_request
+q: "Let's have a short break." → He suggested ___ a short break. | to have | *having | have | suggest + V-ing. | reported_request
+q: Choose the correct sentence. | The client asked us send the file. | *The client asked us to send the file. | The client asked to us send the file. | ask + O + to V. | reported_request
+q: "Please don't share the password." → They asked us ___ the password. | don't share | *not to share | to don't share | not to V. | reported_request
+q: "Update your tickets, please." → The PM told the team ___ their tickets. | update | *to update | updating | tell + O + to V. | reported_request
+q: Minutes: "The client asked us ___ a new estimate by Friday." | provide | *to provide | providing | ask + O + to V. | reported_request
+q: "Why don't we use Redis?" → She suggested ___ Redis. | to use | *using | use | suggest + V-ing. | reported_request
+q: Fill in: "Please call me later." → He asked me ___ ___ him later. | =to call | ask + O + to V. | reported_request
+q: Fill in: "Don't be late." → The PM told us ___ ___ ___ late. | =not to be | not to V. | reported_request
+a: "Please join the meeting." → She asked me ___ the meeting. | join | *to join | joining | ask + O + to V. | reported_request
+a: "Don't push to main." → The leader told us ___ to main. | not push | *not to push | to not pushing | not to V. | reported_request
+a: "Let's split the release." → The PM suggested ___ the release. | to split | *splitting | split | suggest + V-ing. | reported_request
+a: Minutes: "The client asked the team ___ the UI." | improve | *to improve | improving | ask + O + to V. | reported_request
+a: Fill in: "Please send the data." → They asked us ___ ___ the data. | =to send | ask + O + to V. | reported_request
+write: Viết meeting minutes 3 câu ghi lại yêu cầu và đề xuất trong cuộc họp (asked us to / told us not to / suggested + V-ing).
+v: provide | cung cấp | The client asked us to provide a new estimate.
+v: break | giờ nghỉ | He suggested having a short break.
+v: improve | cải thiện | The client asked the team to improve the UI.
+v: action item | việc cần làm sau họp | Here are the action items from the meeting.
+v: request | yêu cầu | The client requested a new estimate.
+
+@lesson P2-10a
+title: should have + V3: đáng lẽ nên
+formula: S + should have + V3: đáng lẽ nên làm (nhưng đã không làm)\nS + shouldn't have + V3: đáng lẽ không nên làm (nhưng đã làm)
+theory:
+**should have + V3** dùng để **nhìn lại quá khứ** và rút kinh nghiệm, rất hay dùng trong **retrospective** và **lessons learned**.
+- *We **should have tested** this earlier.* (đáng lẽ nên test sớm hơn, nhưng đã không)
+- *We **shouldn't have changed** the scope in the last week.* (đáng lẽ không nên đổi, nhưng đã đổi)
+Lưu ý: luôn là **have** (không chia has) và **V3**: ~~should has tested~~, ~~should have test~~.
+Nói khi họp retrospective nên tập trung vào **"we"**, tránh đổ lỗi cá nhân.
+ex: We should have tested this earlier. | Đáng lẽ chúng ta nên test việc này sớm hơn.
+ex: We shouldn't have changed the scope in the last week. | Đáng lẽ không nên đổi phạm vi vào tuần cuối.
+ex: I should have asked the client for more details. | Đáng lẽ tôi nên hỏi khách thêm chi tiết.
+ex: We should have added a buffer to the estimate. | Đáng lẽ nên thêm buffer vào estimate.
+ex: The team should have updated the documents. | Đáng lẽ team nên cập nhật tài liệu.
+q: We missed the bug. We ___ more test cases. | should write | *should have written | should has written | Đáng lẽ nên (quá khứ) → should have + V3. | modal_perfect
+q: The client was angry. We ___ him earlier. | should inform | *should have informed | should informed | should have + V3. | modal_perfect
+q: We ___ the deadline in the last week. It was a mistake. | shouldn't change | *shouldn't have changed | shouldn't has changed | Đáng lẽ không nên → shouldn't have + V3. | modal_perfect
+q: Choose the correct sentence. | She should has asked. | *She should have asked. | She should have ask. | Luôn là have + V3. | modal_perfect
+q: The estimate was too low. We should have ___ a buffer. | add | *added | adding | have + V3. | modal_perfect
+q: "We should have tested it" means: | We tested it. | *We didn't test it, and that was a mistake. | We will test it. | Đáng lẽ nên làm nhưng đã không. | modal_perfect
+q: I ___ the meeting minutes. Now nobody remembers the decision. | should write | *should have written | should wrote | should have + V3. | modal_perfect
+q: They should have ___ the server before the event. | upgrade | *upgraded | upgrading | have + V3. | modal_perfect
+q: Fill in: We ___ ___ ___ (check) the logs. Now we know the problem. | =should have checked | should have + V3. | modal_perfect
+q: Fill in: We ___ ___ ___ (deploy) on Friday night. Nobody was online. (không nên) | =shouldn't have deployed / should not have deployed | shouldn't have + V3. | modal_perfect
+a: We ___ the risk earlier. | should report | *should have reported | should reported | should have + V3. | modal_perfect
+a: The team ___ so much overtime. Everyone is tired now. | shouldn't work | *shouldn't have worked | shouldn't worked | shouldn't have + V3. | modal_perfect
+a: I should have ___ the BrSE first. | ask | *asked | asking | have + V3. | modal_perfect
+a: We should have ___ the requirement with the client. | confirm | *confirmed | confirming | have + V3. | modal_perfect
+a: Fill in: We ___ ___ ___ (involve) the testers from the start. | =should have involved | should have + V3. | modal_perfect
+write: Viết 3 bài học kinh nghiệm từ một dự án đã làm (We should have... / We shouldn't have...).
+v: lessons learned | bài học kinh nghiệm | Here are the lessons learned from the project.
+v: mistake | sai lầm | It was a mistake.
+v: involve | đưa vào, cho tham gia | We should have involved the testers from the start.
+v: decision | quyết định | Nobody remembers the decision.
+v: earlier | sớm hơn | We should have tested this earlier.
+
+@lesson P2-10b
+title: could have / might have + V3 và dùng trong retrospective
+formula: could have + V3: đáng lẽ đã có thể (nhưng không)\nmight have + V3: có lẽ đã (phỏng đoán quá khứ)\nmust have + V3: chắc hẳn đã
+theory:
+Ba dạng modal + have + V3 thường gặp:
+- **could have + V3**: khả năng đã có nhưng không xảy ra: *We **could have finished** earlier if we had had the data.*
+- **might have + V3**: phỏng đoán **không chắc** về quá khứ: *The client **might have misunderstood** the spec.*
+- **must have + V3**: phỏng đoán **khá chắc**: *The server **must have run** out of memory.*
+Mẫu câu retrospective:
+- *What went well? / What could we have done better?*
+- *We could have communicated more often.*
+ex: We could have finished earlier with the right data. | Có dữ liệu đúng thì đã xong sớm hơn.
+ex: The client might have misunderstood the spec. | Có lẽ khách đã hiểu sai đặc tả.
+ex: The server must have run out of memory. | Chắc hẳn server đã hết bộ nhớ.
+ex: What could we have done better? | Chúng ta đã có thể làm gì tốt hơn?
+ex: We could have communicated more often. | Đáng lẽ chúng ta đã có thể trao đổi thường xuyên hơn.
+q: We ___ earlier, but the data came late. | could finish | *could have finished | could has finished | Khả năng trong quá khứ không xảy ra → could have + V3. | modal_perfect
+q: I'm not sure, but the email ___ to spam. | must go | *might have gone | might gone | Phỏng đoán không chắc → might have + V3. | modal_perfect
+q: All logs stopped at 3 AM. The server ___ . | might crash | *must have crashed | must crashed | Phỏng đoán khá chắc → must have + V3. | modal_perfect
+q: Retrospective question: "What could we ___ better?" | do | *have done | did | could + have + V3. | modal_perfect
+q: Choose the correct sentence. | We could have avoid this. | *We could have avoided this. | We could avoided this. | could have + V3. | modal_perfect
+q: The client didn't reply. He ___ our email. (có lẽ chưa thấy) | must not see | *might not have seen | mightn't saw | Phỏng đoán không chắc, phủ định → might not have seen. | modal_perfect
+q: "We could have communicated more" means: | We communicated a lot. | *We didn't communicate enough. | We will communicate more. | could have = đã có thể nhưng không. | modal_perfect
+q: Everyone is smiling. The demo ___ well. | might go | *must have gone | must went | Khá chắc → must have + V3. | modal_perfect
+q: Fill in: We ___ ___ ___ (save) a week if we had used the old library. | =could have saved | could have + V3. | modal_perfect
+q: Fill in: The tester ___ ___ ___ (miss) this case. I'm not sure. | =might have missed | Không chắc → might have + V3. | modal_perfect
+a: We ___ the bug if we had had more tests. | could find | *could have found | could found | could have + V3. | modal_perfect
+a: The file is missing. Someone ___ it. (chắc hẳn) | might delete | *must have deleted | must deleted | Khá chắc → must have + V3. | modal_perfect
+a: The client ___ the meeting time. Maybe that's why he was late. | must forget | *might have forgotten | might forgot | Không chắc → might have + V3. | modal_perfect
+a: Retrospective: "We could ___ the risk earlier." | report | *have reported | reported | could + have + V3. | modal_perfect
+a: Fill in: The deployment ___ ___ ___ (fail) because of the new config. (có lẽ) | =might have failed / may have failed | Không chắc → might have failed. | modal_perfect
+write: Viết 4 câu cho buổi retrospective: 1 câu What went well, 2 câu could have, 1 câu might/must have phỏng đoán nguyên nhân.
+v: misunderstand | hiểu sai | The client might have misunderstood the spec.
+v: run out of | hết, cạn | The server must have run out of memory.
+v: spam | thư rác | The email might have gone to spam.
+v: what went well | điều đã làm tốt | What went well in this sprint?
+v: config | cấu hình | The deployment failed because of the new config.
+
+@lesson P2-11a
+title: Ôn tổng hợp P2-01 → P2-05
+formula: hiện tại hoàn thành · for/since · already/yet/just · HTHT vs quá khứ đơn · điều kiện loại 1, 2 · unless · bị động
+theory:
+Bài ôn 5 chủ đề đầu của P2. Lỗi hay gặp:
+- Dùng hiện tại hoàn thành với mốc quá khứ: ~~We have deployed yesterday~~ → *We **deployed** yesterday.*
+- will trong mệnh đề If: ~~If it will rain~~ → *If it **rains**.*
+- Phủ định sau unless: ~~unless we don't get~~ → *unless we **get**.*
+- Quên **be** trong bị động: ~~The bug fixed yesterday~~ → *The bug **was** fixed yesterday.*
+- Quên **V3**: ~~has been fix~~ → *has been **fixed**.*
+ex: We have completed 80% so far, and we finished the API yesterday. | Đến nay đã xong 80%, và hôm qua xong API.
+ex: If the client approves today, we will start tomorrow. | Nếu hôm nay khách duyệt, mai chúng tôi bắt đầu.
+ex: If we had more testers, we could finish earlier. | Nếu có thêm tester, chúng tôi xong sớm hơn.
+ex: The bug was reported on Monday and has been fixed. | Bug được báo thứ Hai và đã được sửa.
+ex: We won't release unless all tests pass. | Chúng tôi sẽ không phát hành trừ khi mọi test pass.
+q: We ___ 30 tickets so far. | closed | *have closed | close | so far → have closed. | pp_vs_past
+q: She has worked here ___ 2022. | for | *since | from | Mốc → since. | for_since
+q: We haven't received the payment ___ . | already | *yet | just | Phủ định cuối câu → yet. | already_yet_just
+q: The client ___ the contract last week. | has signed | *signed | signs | last week → quá khứ đơn. | pp_vs_past
+q: If the test ___ , we will deploy. | will pass | *passes | passed | Loại 1: If + hiện tại đơn. | cond1
+q: We can't start ___ we get the server account. | if | *unless | so | Trừ khi → unless. | unless
+q: If I ___ you, I would accept the offer. | am | *were | will be | Loại 2 → were. | cond2
+q: The reports ___ every Friday. | send | *are sent | is sent | Số nhiều, bị động → are sent. | passive_present
+q: The server ___ at 2 AM yesterday. | restarted by | *was restarted | has restarted | Bị động quá khứ → was restarted. | passive_past
+q: All bugs ___ fixed. | has been | *have been | was been | Số nhiều → have been. | passive_other
+q: Fill in: The new version ___ ___ ___ (release) next week. | =will be released | Tương lai bị động. | passive_other
+q: Fill in: If we ___ (have) more budget, we would hire a designer. | =had | Loại 2 → had. | cond2
+a: The client has ___ called. He wants a meeting now. | yet | *just | since | Vừa mới → just. | already_yet_just
+a: When ___ you join this project? | have | *did | do | When → quá khứ đơn. | pp_vs_past
+a: If the API changes, we ___ more time. | need | *will need | needed | Loại 1 → will + V. | cond1
+a: The data ___ in MySQL. | stores | *is stored | stored | Bị động hiện tại → is stored. | passive_present
+a: Fill in: We ___ ___ (know) the client for five years. | =have known | for → have known. | for_since
+write: Viết status report 5 câu dùng hiện tại hoàn thành, quá khứ đơn, bị động và một câu điều kiện về rủi ro.
+v: so far | đến nay | We have closed 30 tickets so far.
+v: account | tài khoản | We need the server account.
+v: offer | lời đề nghị | I would accept the offer.
+v: release | phát hành | The new version will be released next week.
+v: hire | tuyển | We would hire a designer.
+
+@lesson P2-11b
+title: Ôn tổng hợp P2-06 → P2-10
+formula: who / which / that / whose · to V / V-ing · giới từ + V-ing · because / although / therefore · câu tường thuật · should have / could have
+theory:
+Bài ôn 5 chủ đề sau của P2. Lỗi hay gặp:
+- Dùng what làm đại từ quan hệ: ~~the API what we use~~ → *the API **that** we use.*
+- Nhầm to V / V-ing: ~~suggest to add~~ → *suggest **adding***; ~~need update~~ → *need **to update***.
+- Sau giới từ dùng V nguyên mẫu: ~~look forward to hear~~ → *look forward to **hearing**.*
+- Dùng cả although và but: bỏ một từ.
+- Đảo ngữ trong câu hỏi tường thuật: ~~asked when would we~~ → *asked when **we would***.
+- ~~should has done~~ → *should **have** done.*
+ex: The developer who wrote this module suggested adding a cache. | Dev viết module này đề xuất thêm cache.
+ex: Although we tested it, the client found a bug. Therefore, we added more test cases. | Dù đã test, khách vẫn thấy bug. Vì vậy chúng tôi thêm test case.
+ex: The client asked us to send a new estimate. | Khách yêu cầu gửi estimate mới.
+ex: We should have involved the BrSE earlier. | Đáng lẽ nên cho BrSE tham gia sớm hơn.
+ex: I look forward to hearing from you. | Mong nhận phản hồi của bạn.
+q: The tester ___ found the bug is Lan. | which | *who | whose | Người → who. | relative_who
+q: This is the tool ___ we use for CI. | what | *that | who | Vật → that. | relative_which_that
+q: The client ___ system we maintain is in Osaka. | who | *whose | which | Sở hữu → whose. | relative_whose
+q: We need ___ the plan. | updating | *to update | update | need + to V. | to_v
+q: I suggest ___ a short call. | to have | *having | have | suggest + V-ing. | v_ing
+q: Thank you for ___ the data. | send | *sending | to send | for + V-ing. | prep_ving
+q: ___ the delay, the client was happy. | Although | *Despite | However | Danh từ → Despite. | linker_contrast
+q: The API was late. ___ , we need two more days. | However | *Therefore | Although | Kết quả → Therefore. | linker_add_result
+q: "Is the build ready?" → He asked ___ the build was ready. | that | *if | what | Yes/No → if. | reported_question
+q: "Please check the logs." → She asked me ___ the logs. | check | *to check | checking | ask + O + to V. | reported_request
+q: Fill in: We ___ ___ ___ (test) it earlier. (đáng lẽ nên) | =should have tested | should have + V3. | modal_perfect
+q: Fill in: "The spec is final." → The client said the spec ___ final. | =was | is → was. | reported_statement
+a: The feature ___ the client requested is ready. | what | *that | who | Vật → that/which. | relative_which_that
+a: We decided ___ the release. | postponing | *to postpone | postpone | decide + to V. | to_v
+a: The release was delayed ___ a security issue. | because | *due to | so | Danh từ → due to. | linker_cause
+a: "When will you finish?" → He asked when we ___ . | will finish | *would finish | finish would | Không đảo; will → would. | reported_question
+a: Fill in: We ___ ___ ___ (finish) earlier if we had had the data. | =could have finished | could have + V3. | modal_perfect
+write: Viết email 5 câu cho khách: cảm ơn (for + V-ing), kể lại yêu cầu của họ (asked us to), giải thích (because/although), đề xuất (suggest + V-ing), kết thư (look forward to).
+v: maintain | bảo trì | We maintain the client's system.
+v: postpone | hoãn | We decided to postpone the release.
+v: security issue | vấn đề bảo mật | The release was delayed due to a security issue.
+v: involve | cho tham gia | We should have involved the BrSE earlier.
+v: estimate | bản ước lượng | The client asked us to send a new estimate.
+
+@lesson P2-11c
+write: Viết email 8–10 câu gửi khách hàng: báo cáo tiến độ (hiện tại hoàn thành, quá khứ đơn), một sự cố và nguyên nhân (bị động, because/due to), một rủi ro (điều kiện loại 1), một đề xuất (If we..., we would... / I suggest + V-ing), kết thư. Dán vào project để Claude chấm.
+q: We ___ 85% of the features so far. | completed | *have completed | complete | so far → have completed. | pp_vs_past
+q: I have been a PM ___ five years. | since | *for | from | Khoảng → for. | for_since
+q: The client has ___ approved the design. We can start now. | yet | *already | since | Đã rồi → already. | already_yet_just
+q: We ___ the hotfix two days ago. | have deployed | *deployed | deploy | ago → quá khứ đơn. | pp_vs_past
+q: When ___ the issue start? | has | *did | have | When → did. | pp_vs_past
+q: If the vendor ___ late, we will miss the go-live. | will be | *is | was | Loại 1: If + hiện tại đơn. | cond1
+q: Unless the client ___ the data, we can't start UAT. | doesn't send | *sends | will send | unless + khẳng định. | unless
+q: If we ___ more testers, we could test on more devices. | have | *had | will have | Loại 2 → had. | cond2
+q: Would it be possible ___ the deadline? | extending | *to extend | extend | Would it be possible + to V. | to_v
+q: The data ___ every night. | backs up | *is backed up | backed up | Bị động hiện tại. | passive_present
+q: The bug ___ by a user last Monday. | reported | *was reported | has reported | Bị động quá khứ. | passive_past
+q: The issue ___ resolved. | have been | *has been | was being | Số ít, đã xong → has been. | passive_other
+q: This form must ___ by the manager. | sign | *be signed | signed | must be + V3. | passive_other
+q: The engineer ___ designed this system has left the company. | which | *who | whose | Người → who. | relative_who
+q: The library ___ we chose is free. | what | *that | who | Vật → that. | relative_which_that
+q: We need a vendor ___ price is reasonable. | who | *whose | which | Sở hữu → whose. | relative_whose
+q: The client wants ___ the scope. | reducing | *to reduce | reduce | want + to V. | to_v
+q: We should avoid ___ on Friday night. | to deploy | *deploying | deploy | avoid + V-ing. | v_ing
+q: I look forward to ___ with you. | work | *working | worked | look forward to + V-ing. | prep_ving
+q: We were late ___ the API changed. | so | *because | because of | Mệnh đề nguyên nhân → because. | linker_cause
+q: ___ the test passed, the performance is still low. | However | *Although | Despite | Mệnh đề → Although. | linker_contrast
+q: The license expired. ___ , the system stopped. | In addition | *As a result | Although | Kết quả → As a result. | linker_add_result
+q: "We will send the data." → They said they ___ send the data. | will | *would | can | will → would. | reported_statement
+q: He ___ me that the budget was approved. | said | *told | say | told + người. | reported_statement
+q: "Do you use Redis?" → She asked if we ___ Redis. | do use | *used | did use | Bỏ do, lùi thì → used. | reported_question
+q: "Don't change the design." → The client told us ___ the design. | don't change | *not to change | to not changing | not to V. | reported_request
+q: We ___ the risk earlier. It was a mistake. | should report | *should have reported | should reported | should have + V3. | modal_perfect
+q: All logs stopped at 3 AM. The server ___ . | might crash | *must have crashed | must crashed | Khá chắc → must have + V3. | modal_perfect
+q: I suggest ___ the release into two phases. | to split | *splitting | split | suggest + V-ing. | v_ing
+q: Fill in: The new feature ___ ___ ___ (release) next Monday. | =will be released | Tương lai bị động. | passive_other

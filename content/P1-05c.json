@@ -1,0 +1,256 @@
+{
+ "id": "P1-05c",
+ "phase": "P1",
+ "topic": "P1-05",
+ "title": "Hiện tại tiếp diễn cho kế hoạch gần",
+ "type": "lesson",
+ "theory_md": "## 1. Dùng hiện tại tiếp diễn cho tương lai\nNgoài nghĩa \"đang\", thì hiện tại tiếp diễn còn diễn tả **kế hoạch đã được sắp xếp** trong tương lai gần: đã đặt lịch, đã book phòng, đã hẹn người khác.\n*We **are meeting** the client **tomorrow at 10**.* → Lịch đã được xác nhận.\n\n## 2. Điều kiện bắt buộc\nCâu phải có **mốc thời gian tương lai** (hoặc ngữ cảnh rõ là tương lai). Nếu không, người nghe sẽ hiểu là \"đang làm\".\n| Câu | Hiểu là |\n|---|---|\n| We are testing the app. | Đang test ngay bây giờ. |\n| We are testing the app **next week**. | Tuần sau sẽ test (đã lên lịch). |\n\n## 3. Cấu trúc\n| Thể | Ví dụ |\n|---|---|\n| Khẳng định | The team **is releasing** v2.0 **next Monday**. |\n| Phủ định | We **aren't working** **this Saturday**. |\n| Câu hỏi | **Are** you **joining** the workshop **on Friday**? |\n| Câu hỏi Wh- | What **are** you **doing** **tomorrow afternoon**? |\n\n## 4. So sánh ba cách nói về tương lai (giới thiệu trước P1-09)\n| Cách nói | Dùng khi | Ví dụ |\n|---|---|---|\n| Hiện tại tiếp diễn | Lịch hẹn đã sắp xếp với người khác | I**'m meeting** Tanaka-san at 2 PM. |\n| be going to | Dự định đã có từ trước | I**'m going to** update the plan. |\n| will | Quyết định ngay, hứa hẹn, dự đoán | I**'ll** send it now. |\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We meet the client tomorrow. | We **are meeting** the client tomorrow. | Lịch hẹn đã sắp xếp nên dùng tiếp diễn (hiện tại đơn chỉ dùng cho lịch trình cố định như tàu xe). |\n| I am fly to Tokyo next week. | I am **flying** to Tokyo next week. | Thiếu -ing. |\n| We are meet on Monday. | We are **meeting** on Monday. | Thiếu -ing. |\n\n> Mẹo: kế hoạch có **người khác cùng tham gia** và **đã chốt giờ** → dùng hiện tại tiếp diễn.\n\n## 6. Áp dụng trong công việc PM\n- Xác nhận lịch qua email: *Just to confirm, we **are having** the kick-off meeting on Monday, May 5 at 10 AM (JST).*\n- Báo lịch nghỉ: *I **am taking** leave next Friday. Minh **is covering** for me.*\n",
+ "formula": "S + am / is / are + V-ing + thời gian tương lai\nWe are meeting the client tomorrow.",
+ "examples": [
+  {
+   "en": "We are meeting the client tomorrow at 10 AM.",
+   "vi": "Ngày mai 10 giờ chúng tôi họp khách hàng."
+  },
+  {
+   "en": "The team is releasing version 2.0 next Monday.",
+   "vi": "Thứ Hai tới team phát hành bản 2.0."
+  },
+  {
+   "en": "I'm flying to Osaka next week.",
+   "vi": "Tuần tới tôi bay đi Osaka."
+  },
+  {
+   "en": "Are you joining the workshop on Friday?",
+   "vi": "Thứ Sáu bạn có tham gia workshop không?"
+  },
+  {
+   "en": "We aren't working this Saturday.",
+   "vi": "Thứ Bảy này chúng tôi không làm."
+  },
+  {
+   "en": "The new tester is starting on Monday.",
+   "vi": "Tester mới bắt đầu vào thứ Hai."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ the client tomorrow. The meeting room is booked.",
+   "explain_vi": "Kế hoạch đã sắp xếp + tomorrow → tiếp diễn.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "are meeting",
+    "meet",
+    "meets"
+   ],
+   "answer": 0,
+   "id": "P1-05c-q1"
+  },
+  {
+   "question": "Which sentence is about a future plan?",
+   "explain_vi": "next week → kế hoạch tương lai.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "We test the app every day.",
+    "We are testing the app now.",
+    "We are testing the app next week."
+   ],
+   "answer": 2,
+   "id": "P1-05c-q2"
+  },
+  {
+   "question": "The new developer ___ on January 5.",
+   "explain_vi": "Lịch đã chốt; số ít → is starting.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "start",
+    "are starting",
+    "is starting"
+   ],
+   "answer": 2,
+   "id": "P1-05c-q3"
+  },
+  {
+   "question": "___ you joining the retrospective this afternoon?",
+   "explain_vi": "Câu hỏi tiếp diễn với you → Are.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "Are",
+    "Do",
+    "Is"
+   ],
+   "answer": 0,
+   "id": "P1-05c-q4"
+  },
+  {
+   "question": "I ___ to Tokyo next Tuesday for the kick-off.",
+   "explain_vi": "Kế hoạch đã book → am flying.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "am flying",
+    "flying",
+    "fly"
+   ],
+   "answer": 0,
+   "id": "P1-05c-q5"
+  },
+  {
+   "question": "We ___ this Saturday. It's a holiday.",
+   "explain_vi": "Phủ định tiếp diễn: aren't + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "not working",
+    "aren't working",
+    "don't working"
+   ],
+   "answer": 1,
+   "id": "P1-05c-q6"
+  },
+  {
+   "question": "The client ___ our office next month.",
+   "explain_vi": "Kế hoạch đã sắp xếp; client số ít → is visiting.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "visiting",
+    "is visiting",
+    "visit"
+   ],
+   "answer": 1,
+   "id": "P1-05c-q7"
+  },
+  {
+   "question": "What ___ you doing tomorrow afternoon?",
+   "explain_vi": "What + are + you + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "do",
+    "are"
+   ],
+   "answer": 2,
+   "id": "P1-05c-q8"
+  },
+  {
+   "question": "Fill in: We ___ (release) the hotfix tonight.",
+   "explain_vi": "Kế hoạch đã chốt → are releasing.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "are releasing",
+    "'re releasing"
+   ],
+   "id": "P1-05c-q9"
+  },
+  {
+   "question": "Fill in: The BrSE ___ (have) a call with the client at 3 PM.",
+   "explain_vi": "have trong \"have a call\" là hành động, dùng được tiếp diễn.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "is having",
+    "'s having"
+   ],
+   "id": "P1-05c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The team ___ a demo on Friday. Everything is prepared.",
+   "explain_vi": "Kế hoạch đã chuẩn bị; team số ít → is doing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is doing",
+    "do",
+    "are doing"
+   ],
+   "answer": 0,
+   "id": "P1-05c-a1"
+  },
+  {
+   "question": "I ___ leave next Monday. My manager approved it.",
+   "explain_vi": "Kế hoạch đã duyệt → am taking.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "am taking",
+    "taking",
+    "take"
+   ],
+   "answer": 0,
+   "id": "P1-05c-a2"
+  },
+  {
+   "question": "Are they ___ the server next week?",
+   "explain_vi": "Are + S + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "upgrades",
+    "upgrade",
+    "upgrading"
+   ],
+   "answer": 2,
+   "id": "P1-05c-a3"
+  },
+  {
+   "question": "Which sentence is a future plan?",
+   "explain_vi": "on Thursday → kế hoạch tương lai.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "She is presenting the spec on Thursday.",
+    "She writes specs.",
+    "She is writing the spec now."
+   ],
+   "answer": 0,
+   "id": "P1-05c-a4"
+  },
+  {
+   "question": "Fill in: We ___ (not / deploy) today. We are deploying tomorrow.",
+   "explain_vi": "Phủ định tiếp diễn.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "aren't deploying",
+    "are not deploying"
+   ],
+   "id": "P1-05c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu về lịch tuần tới của bạn (đã chốt): họp, demo, release...",
+ "vocab": [
+  {
+   "en": "book",
+   "vi": "đặt (phòng, lịch)",
+   "example": "The meeting room is booked."
+  },
+  {
+   "en": "hotfix",
+   "vi": "bản sửa lỗi khẩn",
+   "example": "We are releasing the hotfix tonight."
+  },
+  {
+   "en": "workshop",
+   "vi": "hội thảo, buổi làm việc",
+   "example": "Are you joining the workshop on Friday?"
+  },
+  {
+   "en": "take leave",
+   "vi": "nghỉ phép",
+   "example": "I'm taking leave next Monday."
+  },
+  {
+   "en": "upgrade",
+   "vi": "nâng cấp",
+   "example": "They are upgrading the server next week."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "P1-08c",
+ "phase": "P1",
+ "topic": "P1-08",
+ "title": "Quá khứ đơn: động từ bất quy tắc thường dùng trong IT",
+ "type": "lesson",
+ "theory_md": "## 1. Động từ bất quy tắc là gì?\nNhiều động từ thông dụng **không thêm -ed** mà có dạng quá khứ riêng, gọi là **động từ bất quy tắc** (irregular verbs). Cách duy nhất là **học thuộc**, nhưng chỉ cần khoảng 30 từ là đủ dùng cho công việc IT hàng ngày.\n\n## 2. Bảng động từ bất quy tắc hay dùng trong IT\n| Nguyên mẫu (V1) | Quá khứ (V2) | Nghĩa | Ví dụ |\n|---|---|---|---|\n| write | wrote | viết | I wrote the spec. |\n| send | sent | gửi | We sent the report. |\n| find | found | tìm thấy | QA found 5 bugs. |\n| build | built | xây dựng, build | They built the new module. |\n| make | made | làm, tạo | We made a decision. |\n| take | took | mất (thời gian), lấy | The test took 2 hours. |\n| get | got | nhận được | I got the feedback. |\n| give | gave | đưa | The client gave us the data. |\n| meet | met | gặp | We met the client on Monday. |\n| begin | began | bắt đầu | The sprint began on May 1. |\n| know | knew | biết | We knew the risk. |\n| think | thought | nghĩ | I thought it was easy. |\n| tell | told | nói, bảo | She told me the deadline. |\n| run | ran | chạy | We ran the regression test. |\n| go | went | đi | The release went well. |\n| do | did | làm | We did the review. |\n| have | had | có | We had a problem. |\n| break | broke | làm hỏng | The update broke the login. |\n| spend | spent | tiêu, dành | We spent 3 days on it. |\n| set | set | thiết lập | I set the deadline. |\n\n## 3. Nhóm giúp nhớ nhanh\n- **Không đổi**: set → set, put → put, cut → cut, cost → cost.\n- **-d thành -t**: send → sent, spend → spent, build → built.\n- **-ought/-aught**: think → thought, buy → bought, bring → brought, teach → taught.\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We sended the email. | We **sent** the email. | send là bất quy tắc. |\n| QA finded a bug. | QA **found** a bug. | find → found. |\n| I writed the report. | I **wrote** the report. | write → wrote. |\n| The test taked 2 hours. | The test **took** 2 hours. | take → took. |\n\n> Mẹo: mỗi ngày học 5 động từ, đặt 1 câu về công việc của chính bạn với mỗi từ. Sau 1 tuần bạn sẽ nhớ hết bảng trên.\n\n## 5. Áp dụng trong công việc PM\n- Daily: *Yesterday I **wrote** the test plan and **sent** it to the client.*\n- Báo cáo bug: *QA **found** a critical bug in the payment module.*\n- Retrospective: *The deployment **took** longer than expected.*\n- Biên bản: *We **met** the client and **made** three decisions.*\n",
+ "formula": "write → wrote · send → sent · find → found · build → built\nmake → made · get → got · do → did · have → had · go → went\nbegin → began · take → took · tell → told · meet → met · give → gave",
+ "examples": [
+  {
+   "en": "I sent the report to the client yesterday.",
+   "vi": "Hôm qua tôi gửi báo cáo cho khách hàng."
+  },
+  {
+   "en": "The tester found a critical bug.",
+   "vi": "Tester tìm thấy một bug nghiêm trọng."
+  },
+  {
+   "en": "We built the first version in two months.",
+   "vi": "Chúng tôi xây bản đầu tiên trong 2 tháng."
+  },
+  {
+   "en": "The project began in January.",
+   "vi": "Dự án bắt đầu vào tháng Một."
+  },
+  {
+   "en": "We had a long meeting this morning.",
+   "vi": "Sáng nay chúng tôi có một cuộc họp dài."
+  },
+  {
+   "en": "The client told us about the new requirement.",
+   "vi": "Khách hàng nói với chúng tôi về yêu cầu mới."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "I ___ the email to the client an hour ago.",
+   "explain_vi": "send → sent.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "sended",
+    "send",
+    "sent"
+   ],
+   "answer": 2,
+   "id": "P1-08c-q1"
+  },
+  {
+   "question": "The tester ___ two bugs yesterday.",
+   "explain_vi": "find → found.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "finded",
+    "find",
+    "found"
+   ],
+   "answer": 2,
+   "id": "P1-08c-q2"
+  },
+  {
+   "question": "We ___ the MVP in three months.",
+   "explain_vi": "build → built.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "build",
+    "builded",
+    "built"
+   ],
+   "answer": 2,
+   "id": "P1-08c-q3"
+  },
+  {
+   "question": "The sprint ___ last Monday.",
+   "explain_vi": "begin → began.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "begin",
+    "begined",
+    "began"
+   ],
+   "answer": 2,
+   "id": "P1-08c-q4"
+  },
+  {
+   "question": "We ___ a retrospective on Friday.",
+   "explain_vi": "have → had.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "has",
+    "haved",
+    "had"
+   ],
+   "answer": 2,
+   "id": "P1-08c-q5"
+  },
+  {
+   "question": "The PM ___ the client in Osaka last month.",
+   "explain_vi": "meet → met.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "met",
+    "meeted",
+    "meet"
+   ],
+   "answer": 0,
+   "id": "P1-08c-q6"
+  },
+  {
+   "question": "Minh ___ the unit tests for this module.",
+   "explain_vi": "write → wrote.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "writed",
+    "write",
+    "wrote"
+   ],
+   "answer": 2,
+   "id": "P1-08c-q7"
+  },
+  {
+   "question": "The script ___ for 10 minutes and then stopped.",
+   "explain_vi": "run → ran.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "ran",
+    "runned",
+    "run"
+   ],
+   "answer": 0,
+   "id": "P1-08c-q8"
+  },
+  {
+   "question": "Fill in: The client ___ (give) us positive feedback.",
+   "explain_vi": "give → gave.",
+   "errorType": "past_irregular",
+   "kind": "fill_blank",
+   "answers": [
+    "gave"
+   ],
+   "id": "P1-08c-q9"
+  },
+  {
+   "question": "Fill in: We ___ (choose) Laravel for the backend.",
+   "explain_vi": "choose → chose.",
+   "errorType": "past_irregular",
+   "kind": "fill_blank",
+   "answers": [
+    "chose"
+   ],
+   "id": "P1-08c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "She ___ the meeting early because she was sick.",
+   "explain_vi": "leave → left.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "left",
+    "leave",
+    "leaved"
+   ],
+   "answer": 0,
+   "id": "P1-08c-a1"
+  },
+  {
+   "question": "We ___ a new license last week.",
+   "explain_vi": "buy → bought.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "bought",
+    "buyed",
+    "buy"
+   ],
+   "answer": 0,
+   "id": "P1-08c-a2"
+  },
+  {
+   "question": "I ___ the answer, but I forgot to reply.",
+   "explain_vi": "know → knew.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "knowed",
+    "knew",
+    "know"
+   ],
+   "answer": 1,
+   "id": "P1-08c-a3"
+  },
+  {
+   "question": "The deployment ___ two hours.",
+   "explain_vi": "take → took.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "take",
+    "taked",
+    "took"
+   ],
+   "answer": 2,
+   "id": "P1-08c-a4"
+  },
+  {
+   "question": "Fill in: The team ___ (do) a great job last sprint.",
+   "explain_vi": "do → did.",
+   "errorType": "past_irregular",
+   "kind": "fill_blank",
+   "answers": [
+    "did"
+   ],
+   "id": "P1-08c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu về tuần trước, dùng ít nhất 4 động từ bất quy tắc khác nhau.",
+ "vocab": [
+  {
+   "en": "MVP",
+   "vi": "sản phẩm khả dụng tối thiểu",
+   "example": "We built the MVP in three months."
+  },
+  {
+   "en": "license",
+   "vi": "giấy phép phần mềm",
+   "example": "We bought a new license."
+  },
+  {
+   "en": "positive feedback",
+   "vi": "phản hồi tích cực",
+   "example": "The client gave us positive feedback."
+  },
+  {
+   "en": "script",
+   "vi": "đoạn mã chạy tự động",
+   "example": "The script ran for 10 minutes."
+  },
+  {
+   "en": "choose",
+   "vi": "lựa chọn",
+   "example": "We chose Laravel for the backend."
+  }
+ ]
+}

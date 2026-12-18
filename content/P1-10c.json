@@ -1,0 +1,254 @@
+{
+ "id": "P1-10c",
+ "phase": "P1",
+ "topic": "P1-10",
+ "title": "must / have to: bắt buộc",
+ "type": "lesson",
+ "theory_md": "## 1. must / have to là gì?\nCả hai đều mang nghĩa **phải**, diễn tả sự **bắt buộc**. Khác biệt nhỏ:\n- **must**: bắt buộc từ **người nói** (ý kiến mạnh) hoặc quy định chính thức trong văn bản.\n- **have to**: bắt buộc từ **bên ngoài** (quy định, hợp đồng, khách hàng yêu cầu). Trong hội thoại, have to phổ biến hơn.\n\n## 2. Cấu trúc\n| Từ | Khẳng định | Phủ định | Câu hỏi |\n|---|---|---|---|\n| must | S + must + V1 | S + must not (mustn't) + V1 | Must + S + V1? (ít dùng) |\n| have to | S + have/has to + V1 | S + don't/doesn't have to + V1 | Do/Does + S + have to + V1? |\n\nQuá khứ của cả hai: **had to**. *We **had to** work overtime last week.*\n\n## 3. Phủ định: nghĩa hoàn toàn khác nhau!\n| Câu | Nghĩa |\n|---|---|\n| You **mustn't** deploy on Friday. | **Cấm** deploy vào thứ Sáu. |\n| You **don't have to** deploy on Friday. | **Không cần** deploy thứ Sáu (làm cũng được, không làm cũng được). |\n\nĐây là lỗi nguy hiểm vì có thể làm team hiểu sai quy định.\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We must to finish it. | We must **finish** it. | Sau must không có to. |\n| She have to attend. | She **has** to attend. | She đi với has to. |\n| We musted work late. | We **had to** work late. | Quá khứ dùng had to. |\n| You mustn't come (ý: không cần đến). | You **don't have to** come. | mustn't = cấm. |\n\n## 5. So sánh mức độ: should, have to, must\n| Từ | Mức độ | Ví dụ |\n|---|---|---|\n| should | Nên (khuyên) | You should test it. |\n| have to | Phải (quy định bên ngoài) | We have to follow the security policy. |\n| must | Bắt buộc mạnh | All passwords must be encrypted. |\n\n> Mẹo: trong tài liệu requirement và spec, **must** dùng cho yêu cầu bắt buộc, **should** cho yêu cầu khuyến nghị. Đây là cách viết chuẩn quốc tế.\n\n## 6. Áp dụng trong công việc PM\n- Quy định: *All code **must** be reviewed before merging.*\n- Yêu cầu từ khách hàng: *We **have to** submit the report every Friday.*\n- Giải thích: *We **don't have to** change the database design.*\n",
+ "formula": "must + V: bắt buộc (quy định, người nói yêu cầu)\nhave to / has to + V: bắt buộc (do hoàn cảnh)\nmustn't: cấm · don't have to: không cần",
+ "examples": [
+  {
+   "en": "All developers must follow the coding rules.",
+   "vi": "Mọi lập trình viên phải theo quy tắc code."
+  },
+  {
+   "en": "We have to finish by Friday.",
+   "vi": "Chúng tôi phải xong trước thứ Sáu."
+  },
+  {
+   "en": "You mustn't share the client's data.",
+   "vi": "Cấm chia sẻ dữ liệu của khách hàng."
+  },
+  {
+   "en": "You don't have to join the meeting.",
+   "vi": "Bạn không cần tham gia họp."
+  },
+  {
+   "en": "The tester has to check every ticket.",
+   "vi": "Tester phải kiểm tra mọi ticket."
+  },
+  {
+   "en": "We had to work late yesterday.",
+   "vi": "Hôm qua chúng tôi phải làm muộn."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "All staff ___ wear their ID cards. It is the company rule.",
+   "explain_vi": "Quy định bắt buộc → must.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "should",
+    "must",
+    "can"
+   ],
+   "answer": 1,
+   "id": "P1-10c-q1"
+  },
+  {
+   "question": "You ___ share the client's source code outside the company.",
+   "explain_vi": "Cấm → mustn't.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "must"
+   ],
+   "answer": 0,
+   "id": "P1-10c-q2"
+  },
+  {
+   "question": "The meeting is optional. You ___ join.",
+   "explain_vi": "Không bắt buộc → don't have to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "mustn't",
+    "must",
+    "don't have to"
+   ],
+   "answer": 2,
+   "id": "P1-10c-q3"
+  },
+  {
+   "question": "The BrSE ___ translate all the documents.",
+   "explain_vi": "Ngôi 3 số ít → has to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "has to",
+    "must to",
+    "have to"
+   ],
+   "answer": 0,
+   "id": "P1-10c-q4"
+  },
+  {
+   "question": "Yesterday we ___ stay late to fix the bug.",
+   "explain_vi": "Quá khứ → had to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "have to",
+    "had to",
+    "must"
+   ],
+   "answer": 1,
+   "id": "P1-10c-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "must + V nguyên mẫu, không có to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "We musts send it today.",
+    "We must send it today.",
+    "We must to send it today."
+   ],
+   "answer": 1,
+   "id": "P1-10c-q6"
+  },
+  {
+   "question": "We ___ finish by Friday because the client has a demo.",
+   "explain_vi": "Bắt buộc do hoàn cảnh → have to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "have to",
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 0,
+   "id": "P1-10c-q7"
+  },
+  {
+   "question": "Does the tester ___ test on Safari too?",
+   "explain_vi": "Câu hỏi với does → have to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "has to",
+    "must to",
+    "have to"
+   ],
+   "answer": 2,
+   "id": "P1-10c-q8"
+  },
+  {
+   "question": "Fill in: You ___ (cấm) push to the main branch directly.",
+   "explain_vi": "Cấm → mustn't.",
+   "errorType": "modal_must",
+   "kind": "fill_blank",
+   "answers": [
+    "mustn't",
+    "must not"
+   ],
+   "id": "P1-10c-q9"
+  },
+  {
+   "question": "Fill in: She ___ ___ go to Tokyo next week for the kick-off. (phải, do hoàn cảnh)",
+   "explain_vi": "Ngôi 3 số ít → has to.",
+   "errorType": "modal_must",
+   "kind": "fill_blank",
+   "answers": [
+    "has to"
+   ],
+   "id": "P1-10c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Passwords ___ have at least 12 characters. It's a security rule.",
+   "explain_vi": "Quy định → must.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "must",
+    "could",
+    "can"
+   ],
+   "answer": 0,
+   "id": "P1-10c-a1"
+  },
+  {
+   "question": "You ___ bring your laptop. We have PCs in the room.",
+   "explain_vi": "Không cần → don't have to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "must",
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 1,
+   "id": "P1-10c-a2"
+  },
+  {
+   "question": "You ___ use personal email for project files.",
+   "explain_vi": "Cấm → mustn't.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "have to",
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 2,
+   "id": "P1-10c-a3"
+  },
+  {
+   "question": "Last month the team ___ work on two Saturdays.",
+   "explain_vi": "Quá khứ → had to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "had to",
+    "has to",
+    "must"
+   ],
+   "answer": 0,
+   "id": "P1-10c-a4"
+  },
+  {
+   "question": "Fill in: The PM ___ ___ report to the client every week.",
+   "explain_vi": "Ngôi 3 số ít → has to.",
+   "errorType": "modal_must",
+   "kind": "fill_blank",
+   "answers": [
+    "has to"
+   ],
+   "id": "P1-10c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 quy định của dự án: 2 câu must/mustn't, 2 câu have to/don't have to.",
+ "vocab": [
+  {
+   "en": "coding rules",
+   "vi": "quy tắc viết code",
+   "example": "All developers must follow the coding rules."
+  },
+  {
+   "en": "security",
+   "vi": "bảo mật",
+   "example": "It's a security rule."
+  },
+  {
+   "en": "optional",
+   "vi": "không bắt buộc",
+   "example": "The meeting is optional."
+  },
+  {
+   "en": "translate",
+   "vi": "dịch",
+   "example": "The BrSE has to translate the documents."
+  },
+  {
+   "en": "personal",
+   "vi": "cá nhân",
+   "example": "You mustn't use personal email."
+  }
+ ]
+}

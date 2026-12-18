@@ -1,0 +1,256 @@
+{
+ "id": "P1-09c",
+ "phase": "P1",
+ "topic": "P1-09",
+ "title": "Phân biệt will và be going to, cam kết với khách hàng",
+ "type": "lesson",
+ "theory_md": "## 1. Khi nào dùng will, khi nào dùng be going to?\nCả hai đều nói về tương lai và nhiều lúc dùng thay được cho nhau. Nhưng với PM, sự khác biệt quan trọng là **mức độ cam kết** và **thời điểm quyết định**.\n\n## 2. Bảng so sánh\n| Tiêu chí | will | be going to |\n|---|---|---|\n| Thời điểm quyết định | Ngay lúc nói | Đã quyết định từ trước |\n| Dự đoán | Theo ý kiến, cảm nhận | Có bằng chứng hiện tại |\n| Lời hứa, cam kết | Rất phù hợp | Ít dùng |\n| Thông báo chính thức | Rất phù hợp (văn bản) | Ít dùng |\n| Kế hoạch, ý định | Ít dùng | Rất phù hợp |\n\n## 3. Ví dụ đối chiếu\n- Khách hàng báo lỗi, bạn trả lời ngay: *I **will** check it right now.* (quyết định tức thì)\n- Trong buổi họp kế hoạch: *We **are going to** refactor the module next sprint.* (kế hoạch có sẵn)\n- Ý kiến cá nhân: *I think the client **will** accept this proposal.*\n- Có bằng chứng: *Velocity dropped 30%. We **are going to** be late.*\n\n## 4. Mức độ cam kết với khách hàng\n| Cách nói | Mức cam kết | Khi nào dùng |\n|---|---|---|\n| We will deliver it by Friday. | Rất cao, là lời hứa | Khi chắc chắn 100% |\n| We are going to deliver it by Friday. | Cao, là kế hoạch | Kế hoạch đã chốt nội bộ |\n| We plan to deliver it by Friday. | Trung bình | Còn phụ thuộc yếu tố khác |\n| We expect to deliver it by Friday. | Thấp hơn, kỳ vọng | Còn rủi ro |\n| We will try to deliver it by Friday. | Thấp, cố gắng | Chưa chắc chắn |\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| (Điện thoại reo) I'm going to answer it. | I'**ll** answer it. | Quyết định ngay lúc đó. |\n| We will definitely finish (khi chưa chắc). | We **expect to** finish. | Tránh hứa quá mức với khách hàng. |\n\n> Mẹo: khách hàng Nhật đánh giá cao sự chính xác. Đừng nói \"will\" rồi trễ hạn. Hãy chọn mức cam kết phù hợp với độ chắc chắn thật của bạn.\n\n## 6. Áp dụng trong công việc PM\n- Trả lời email ngay: *Thank you. I **will** confirm with the team and reply by tomorrow.*\n- Báo kế hoạch: *Next month we **are going to** start the UAT phase.*\n- Đàm phán an toàn: *We **expect to** complete the migration by the end of June.*\n",
+ "formula": "will: quyết định ngay, hứa hẹn, dự đoán chung\nbe going to: dự định có trước, dự đoán có bằng chứng\nhiện tại tiếp diễn: lịch đã sắp xếp",
+ "examples": [
+  {
+   "en": "I'll check it right away.",
+   "vi": "Tôi sẽ kiểm tra ngay."
+  },
+  {
+   "en": "We're going to refactor this module next sprint.",
+   "vi": "Sprint sau chúng tôi định refactor module này."
+  },
+  {
+   "en": "We will keep you updated.",
+   "vi": "Chúng tôi sẽ cập nhật thông tin cho bạn."
+  },
+  {
+   "en": "I will get back to you by Friday.",
+   "vi": "Tôi sẽ phản hồi bạn trước thứ Sáu."
+  },
+  {
+   "en": "It's 5 PM and 40% of the tests are failing. We're going to be late.",
+   "vi": "5 giờ chiều và 40% test lỗi. Ta sắp trễ."
+  },
+  {
+   "en": "We're meeting the client at 2 PM tomorrow.",
+   "vi": "2 giờ chiều mai chúng tôi họp khách hàng."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Client: \"The login page is broken!\" – PM: \"Sorry, we ___ check it right away.\"",
+   "explain_vi": "Quyết định ngay lúc nói → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "are going to",
+    "are checking",
+    "will"
+   ],
+   "answer": 2,
+   "id": "P1-09c-q1"
+  },
+  {
+   "question": "We decided last week. We ___ move to GitHub Actions.",
+   "explain_vi": "Dự định đã quyết trước → going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "move",
+    "are going to",
+    "will"
+   ],
+   "answer": 1,
+   "id": "P1-09c-q2"
+  },
+  {
+   "question": "Email: \"I ___ get back to you by Friday.\"",
+   "explain_vi": "Lời hứa trong email → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "am going",
+    "going to"
+   ],
+   "answer": 0,
+   "id": "P1-09c-q3"
+  },
+  {
+   "question": "Half of the tests are failing. We ___ miss the release date.",
+   "explain_vi": "Dự đoán có bằng chứng → going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "will to",
+    "going",
+    "are going to"
+   ],
+   "answer": 2,
+   "id": "P1-09c-q4"
+  },
+  {
+   "question": "Choose the best sentence for a booked meeting.",
+   "explain_vi": "Lịch đã book → hiện tại tiếp diễn.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "We meet the client tomorrow maybe.",
+    "We're meeting the client at 2 PM tomorrow.",
+    "We will meet the client at 2 PM tomorrow, maybe."
+   ],
+   "answer": 1,
+   "id": "P1-09c-q5"
+  },
+  {
+   "question": "\"We ___ keep you updated.\" (cam kết)",
+   "explain_vi": "Cam kết → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "are keeping",
+    "will",
+    "going to"
+   ],
+   "answer": 1,
+   "id": "P1-09c-q6"
+  },
+  {
+   "question": "\"Do you need help?\" – \"Yes, thanks. I think I ___ need you tomorrow.\"",
+   "explain_vi": "Dự đoán chung → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "am going",
+    "going"
+   ],
+   "answer": 0,
+   "id": "P1-09c-q7"
+  },
+  {
+   "question": "The team ___ going to refactor the payment module.",
+   "explain_vi": "The team số ít → is going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "are",
+    "is"
+   ],
+   "answer": 2,
+   "id": "P1-09c-q8"
+  },
+  {
+   "question": "Fill in: Don't worry. We ___ fix it before the demo. (hứa)",
+   "explain_vi": "Hứa hẹn → will.",
+   "errorType": "future_will",
+   "kind": "fill_blank",
+   "answers": [
+    "will",
+    "'ll"
+   ],
+   "id": "P1-09c-q9"
+  },
+  {
+   "question": "Fill in: We have already planned it. We ___ ___ ___ upgrade PHP next month.",
+   "explain_vi": "Dự định có trước → are going to.",
+   "errorType": "going_to",
+   "kind": "fill_blank",
+   "answers": [
+    "are going to",
+    "'re going to"
+   ],
+   "id": "P1-09c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Client: \"Can you send the file?\" – \"Sure, I ___ send it now.\"",
+   "explain_vi": "Quyết định ngay → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "am going to",
+    "will",
+    "sending"
+   ],
+   "answer": 1,
+   "id": "P1-09c-a1"
+  },
+  {
+   "question": "Our plan for Q3: we ___ launch the mobile app.",
+   "explain_vi": "Kế hoạch có trước → going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "launch going",
+    "will to",
+    "are going to"
+   ],
+   "answer": 2,
+   "id": "P1-09c-a2"
+  },
+  {
+   "question": "\"I ___ reply to you by tomorrow.\"",
+   "explain_vi": "Hứa trong email → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "am replying to",
+    "will",
+    "going to"
+   ],
+   "answer": 1,
+   "id": "P1-09c-a3"
+  },
+  {
+   "question": "Look at the sky. It ___ rain.",
+   "explain_vi": "Bằng chứng trước mắt → going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "rains",
+    "will to",
+    "is going to"
+   ],
+   "answer": 2,
+   "id": "P1-09c-a4"
+  },
+  {
+   "question": "Fill in: We ___ ___ the new tester on Monday. It's arranged. (meet)",
+   "explain_vi": "Lịch đã sắp xếp → are meeting.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "are meeting",
+    "'re meeting"
+   ],
+   "id": "P1-09c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết một email ngắn 3 câu trả lời khách hàng báo lỗi: xin lỗi, hứa kiểm tra (will), nêu kế hoạch đã có (going to).",
+ "vocab": [
+  {
+   "en": "right away",
+   "vi": "ngay lập tức",
+   "example": "I'll check it right away."
+  },
+  {
+   "en": "keep someone updated",
+   "vi": "cập nhật thông tin cho ai",
+   "example": "We will keep you updated."
+  },
+  {
+   "en": "get back to someone",
+   "vi": "phản hồi lại ai",
+   "example": "I will get back to you by Friday."
+  },
+  {
+   "en": "refactor",
+   "vi": "tái cấu trúc code",
+   "example": "We're going to refactor this module."
+  },
+  {
+   "en": "launch",
+   "vi": "ra mắt",
+   "example": "We are going to launch the mobile app."
+  }
+ ]
+}

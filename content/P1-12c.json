@@ -1,0 +1,402 @@
+{
+ "id": "P1-12c",
+ "phase": "P1",
+ "topic": "P1-12",
+ "title": "Kiểm tra cuối P1",
+ "type": "test",
+ "theory_md": "",
+ "formula": "",
+ "examples": [],
+ "quiz": [
+  {
+   "question": "I ___ the PM of this project.",
+   "explain_vi": "I → am.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q1"
+  },
+  {
+   "question": "The developers ___ in the meeting room now.",
+   "explain_vi": "Số nhiều → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q2"
+  },
+  {
+   "question": "We found two ___ in the API.",
+   "explain_vi": "Số nhiều → issues.",
+   "errorType": "plural_noun",
+   "kind": "single_choice",
+   "options": [
+    "issues",
+    "issue",
+    "issuees"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q3"
+  },
+  {
+   "question": "She is ___ excellent tester.",
+   "explain_vi": "excellent bắt đầu bằng nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q4"
+  },
+  {
+   "question": "Please check ___ report I sent yesterday.",
+   "explain_vi": "Đã xác định → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "—",
+    "the"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q5"
+  },
+  {
+   "question": "The client ___ English and Japanese.",
+   "explain_vi": "Ngôi 3 số ít → speaks.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "speaking",
+    "speak",
+    "speaks"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q6"
+  },
+  {
+   "question": "We ___ check the logs every morning.",
+   "explain_vi": "Trạng từ trước động từ thường.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "are usually",
+    "usually",
+    "usually are"
+   ],
+   "answer": 1,
+   "id": "P1-12c-q7"
+  },
+  {
+   "question": "The tester ___ have admin access.",
+   "explain_vi": "Số ít → doesn't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "don't",
+    "doesn't",
+    "isn't"
+   ],
+   "answer": 1,
+   "id": "P1-12c-q8"
+  },
+  {
+   "question": "___ do you deploy? – Every Friday.",
+   "explain_vi": "Hỏi thời gian → When.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "When",
+    "What",
+    "Who"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q9"
+  },
+  {
+   "question": "Be quiet. The client ___ .",
+   "explain_vi": "Đang diễn ra → is presenting.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is presenting",
+    "present",
+    "presents"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q10"
+  },
+  {
+   "question": "We ___ more time for testing.",
+   "explain_vi": "need là động từ trạng thái.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "are needing",
+    "needs",
+    "need"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q11"
+  },
+  {
+   "question": "___ a problem with the VPN.",
+   "explain_vi": "Số ít → There is.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "It has",
+    "There are",
+    "There is"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q12"
+  },
+  {
+   "question": "How ___ developers are there?",
+   "explain_vi": "Đếm được → many.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "lot",
+    "many",
+    "much"
+   ],
+   "answer": 1,
+   "id": "P1-12c-q13"
+  },
+  {
+   "question": "The demo is ___ Thursday.",
+   "explain_vi": "Thứ → on.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q14"
+  },
+  {
+   "question": "The go-live is ___ Q4.",
+   "explain_vi": "Quý → in.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q15"
+  },
+  {
+   "question": "Please reply ___ tomorrow. (chậm nhất)",
+   "explain_vi": "Deadline → by.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "on",
+    "until",
+    "by"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q16"
+  },
+  {
+   "question": "The server is down ___ 6 PM. (kéo dài)",
+   "explain_vi": "Kéo dài → until.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "by",
+    "until"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q17"
+  },
+  {
+   "question": "The servers ___ slow yesterday.",
+   "explain_vi": "Số nhiều, quá khứ → were.",
+   "errorType": "past_be",
+   "kind": "single_choice",
+   "options": [
+    "were",
+    "are",
+    "was"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q18"
+  },
+  {
+   "question": "The client ___ the design last week.",
+   "explain_vi": "Quá khứ → approved.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "approves",
+    "approve",
+    "approved"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q19"
+  },
+  {
+   "question": "Minh ___ the unit tests yesterday.",
+   "explain_vi": "write → wrote.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "write",
+    "wrote",
+    "writed"
+   ],
+   "answer": 1,
+   "id": "P1-12c-q20"
+  },
+  {
+   "question": "___ you send the invoice last month?",
+   "explain_vi": "Quá khứ → Did.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "Were",
+    "Did",
+    "Do"
+   ],
+   "answer": 1,
+   "id": "P1-12c-q21"
+  },
+  {
+   "question": "We didn't ___ the deadline.",
+   "explain_vi": "didn't + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "missed",
+    "misses",
+    "miss"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q22"
+  },
+  {
+   "question": "Don't worry, I ___ fix it today.",
+   "explain_vi": "Hứa hẹn → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "am fix",
+    "going to"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q23"
+  },
+  {
+   "question": "Look at the chart. We ___ miss the deadline.",
+   "explain_vi": "Bằng chứng → going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "going",
+    "will to",
+    "are going to"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q24"
+  },
+  {
+   "question": "___ you send us the API document, please?",
+   "explain_vi": "Nhờ lịch sự → Could.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "Should to",
+    "Do",
+    "Could"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q25"
+  },
+  {
+   "question": "I think we ___ postpone the release.",
+   "explain_vi": "Đề xuất → should.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "should",
+    "shoulds",
+    "must to"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q26"
+  },
+  {
+   "question": "You ___ share client data outside the company.",
+   "explain_vi": "Cấm → mustn't.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "should"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q27"
+  },
+  {
+   "question": "This server is ___ than the old one.",
+   "explain_vi": "So sánh hơn → faster.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "fastest",
+    "more fast",
+    "faster"
+   ],
+   "answer": 2,
+   "id": "P1-12c-q28"
+  },
+  {
+   "question": "This is ___ important risk.",
+   "explain_vi": "So sánh nhất → the most.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the most",
+    "most",
+    "the more"
+   ],
+   "answer": 0,
+   "id": "P1-12c-q29"
+  },
+  {
+   "question": "Fill in: The project ___ (begin) in January.",
+   "explain_vi": "begin → began.",
+   "errorType": "past_irregular",
+   "kind": "fill_blank",
+   "answers": [
+    "began"
+   ],
+   "id": "P1-12c-q30"
+  }
+ ],
+ "quiz_alt": [],
+ "writing_prompt_vi": "Viết đoạn 5 câu: giới thiệu dự án, việc tuần trước (quá khứ), việc đang làm (tiếp diễn), kế hoạch tuần sau (will / going to), một đề xuất (should). Dán vào project để Claude chấm.",
+ "vocab": []
+}

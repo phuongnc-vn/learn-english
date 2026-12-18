@@ -1,0 +1,253 @@
+{
+ "id": "P1-07b",
+ "phase": "P1",
+ "topic": "P1-07",
+ "title": "Hạn chót: by, until, before và giới từ nơi chốn",
+ "type": "lesson",
+ "theory_md": "## 1. Nhóm giới từ về nơi chốn và hạn chót\nBài này có 2 nhóm từ rất quan trọng với PM:\n- **Nơi chốn**: at, on, in (dùng cho địa điểm).\n- **Hạn chót và thời hạn**: **by, until, before**. Đây là nhóm dễ nhầm nhất và có thể gây hiểu lầm về deadline.\n\n## 2. Giới từ nơi chốn\n| Giới từ | Dùng cho | Ví dụ |\n|---|---|---|\n| **at** | Một điểm, địa chỉ, nơi làm việc | at the office, at the desk, at 12 Tran Phu Street |\n| **on** | Trên bề mặt; trên trang, màn hình, nền tảng | on the table, on page 3, on the screen, on GitHub, on Backlog |\n| **in** | Bên trong không gian; thành phố, quốc gia; tài liệu, thư mục | in the meeting room, in Hanoi, in Japan, in the document, in the folder |\n\nChú ý: **on GitHub, on Teams, on Slack** (trên nền tảng) nhưng **in the repository, in the spreadsheet** (bên trong một tài liệu hoặc kho).\n\n## 3. by / until / before: khác nhau thế nào?\n| Từ | Nghĩa | Ý nghĩa thực tế | Ví dụ |\n|---|---|---|---|\n| **by** | chậm nhất là, trước hoặc đúng lúc | Hoàn thành **một lần**, hạn chót | Please send the report **by Friday**. (thứ Sáu gửi vẫn được) |\n| **until** | cho đến khi | Việc **kéo dài liên tục** đến mốc đó | The server is down **until 5 PM**. (đến 5 giờ mới chạy lại) |\n| **before** | trước (không tính mốc đó) | Phải xong **trước** mốc | Fix it **before** the demo. (demo bắt đầu thì phải xong rồi) |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Please finish it until Friday. | Please finish it **by** Friday. | finish là việc một lần, dùng by. |\n| I will wait you by 5 PM. | I will wait **until** 5 PM. | wait là việc kéo dài, dùng until. |\n| The file is on the folder. | The file is **in** the folder. | Bên trong thư mục dùng in. |\n| The task is in Backlog. | The task is **on** Backlog. | Trên nền tảng/công cụ dùng on. |\n\n## 5. Cách kiểm tra nhanh by hay until\nHỏi: hành động **xảy ra một lần** hay **kéo dài liên tục**?\n1. Một lần (send, finish, submit, complete) → **by**.\n2. Kéo dài (wait, work, stay, be closed) → **until**.\n\n> Mẹo: khi giao việc cho team offshore, viết rõ \"**by** 5 PM Friday (JST)\" để cả hai bên hiểu đó là hạn chót, không phải thời gian bắt đầu.\n\n## 6. Áp dụng trong công việc PM\n- Giao deadline: *Please submit the estimation **by** Wednesday.*\n- Thông báo bảo trì: *The system is under maintenance **until** 6 AM.*\n- Nhắc nhở: *We need the client's approval **before** the release.*\n- Hướng dẫn: *The spec is **in** the shared folder **on** SharePoint.*\n",
+ "formula": "by + mốc: chậm nhất là (deadline)\nuntil + mốc: kéo dài đến (liên tục)\nbefore + mốc: trước thời điểm\nNơi chốn: at the office, in Hanoi, in the meeting room, on the server, on the page",
+ "examples": [
+  {
+   "en": "Please send the estimate by Friday.",
+   "vi": "Vui lòng gửi estimate chậm nhất thứ Sáu."
+  },
+  {
+   "en": "The server is under maintenance until 5 PM.",
+   "vi": "Server bảo trì đến 5 giờ chiều."
+  },
+  {
+   "en": "Please review the code before the release.",
+   "vi": "Vui lòng review code trước khi phát hành."
+  },
+  {
+   "en": "The bug is on the login page.",
+   "vi": "Bug ở trang đăng nhập."
+  },
+  {
+   "en": "The data is in the database.",
+   "vi": "Dữ liệu nằm trong database."
+  },
+  {
+   "en": "I am at the client site today.",
+   "vi": "Hôm nay tôi ở chỗ khách hàng."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Please submit the timesheet ___ Friday.",
+   "explain_vi": "Deadline (chậm nhất) → by.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "by",
+    "in",
+    "until"
+   ],
+   "answer": 0,
+   "id": "P1-07b-q1"
+  },
+  {
+   "question": "The system is down ___ 3 PM.",
+   "explain_vi": "Trạng thái kéo dài đến mốc → until.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "until",
+    "by",
+    "on"
+   ],
+   "answer": 0,
+   "id": "P1-07b-q2"
+  },
+  {
+   "question": "Please test it ___ you merge.",
+   "explain_vi": "Trước khi merge → before.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "before",
+    "by",
+    "until"
+   ],
+   "answer": 0,
+   "id": "P1-07b-q3"
+  },
+  {
+   "question": "We need the final spec ___ the end of this week.",
+   "explain_vi": "Deadline → by.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "by",
+    "in",
+    "until"
+   ],
+   "answer": 0,
+   "id": "P1-07b-q4"
+  },
+  {
+   "question": "I will stay in the office ___ 8 PM tonight.",
+   "explain_vi": "Kéo dài liên tục → until.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "until",
+    "at",
+    "by"
+   ],
+   "answer": 0,
+   "id": "P1-07b-q5"
+  },
+  {
+   "question": "The error appears ___ the checkout page.",
+   "explain_vi": "Trang web → on.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 1,
+   "id": "P1-07b-q6"
+  },
+  {
+   "question": "The files are ___ the shared folder.",
+   "explain_vi": "Bên trong thư mục → in.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 0,
+   "id": "P1-07b-q7"
+  },
+  {
+   "question": "We store the code ___ GitHub.",
+   "explain_vi": "Nền tảng/hệ thống trực tuyến → on.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 1,
+   "id": "P1-07b-q8"
+  },
+  {
+   "question": "Fill in: Please reply ___ tomorrow noon. (chậm nhất)",
+   "explain_vi": "Deadline → by.",
+   "errorType": "prep_deadline",
+   "kind": "fill_blank",
+   "answers": [
+    "by"
+   ],
+   "id": "P1-07b-q9"
+  },
+  {
+   "question": "Fill in: The sale continues ___ the end of the month. (kéo dài)",
+   "explain_vi": "Kéo dài → until.",
+   "errorType": "prep_deadline",
+   "kind": "fill_blank",
+   "answers": [
+    "until"
+   ],
+   "id": "P1-07b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Could you finish the task ___ Wednesday?",
+   "explain_vi": "Deadline → by.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "until",
+    "by",
+    "on until"
+   ],
+   "answer": 1,
+   "id": "P1-07b-a1"
+  },
+  {
+   "question": "We are on holiday ___ January 3.",
+   "explain_vi": "Kéo dài → until.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "by",
+    "until",
+    "in"
+   ],
+   "answer": 1,
+   "id": "P1-07b-a2"
+  },
+  {
+   "question": "Please check the logs ___ you restart the server.",
+   "explain_vi": "Trước hành động → before.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "until",
+    "by",
+    "before"
+   ],
+   "answer": 2,
+   "id": "P1-07b-a3"
+  },
+  {
+   "question": "She works ___ our Tokyo office.",
+   "explain_vi": "Văn phòng ở thành phố → in.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "on",
+    "by",
+    "in"
+   ],
+   "answer": 2,
+   "id": "P1-07b-a4"
+  },
+  {
+   "question": "Fill in: The bug is ___ the payment page.",
+   "explain_vi": "Trang → on.",
+   "errorType": "prep_deadline",
+   "kind": "fill_blank",
+   "answers": [
+    "on"
+   ],
+   "id": "P1-07b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 yêu cầu gửi team có deadline (by), một câu trạng thái kéo dài (until).",
+ "vocab": [
+  {
+   "en": "submit",
+   "vi": "nộp",
+   "example": "Please submit the timesheet by Friday."
+  },
+  {
+   "en": "timesheet",
+   "vi": "bảng chấm công",
+   "example": "Please submit the timesheet by Friday."
+  },
+  {
+   "en": "maintenance",
+   "vi": "bảo trì",
+   "example": "The server is under maintenance until 5 PM."
+  },
+  {
+   "en": "shared folder",
+   "vi": "thư mục chia sẻ",
+   "example": "The files are in the shared folder."
+  },
+  {
+   "en": "client site",
+   "vi": "địa điểm của khách hàng",
+   "example": "I am at the client site today."
+  }
+ ]
+}

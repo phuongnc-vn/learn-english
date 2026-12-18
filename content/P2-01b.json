@@ -1,0 +1,253 @@
+{
+ "id": "P2-01b",
+ "phase": "P2",
+ "topic": "P2-01",
+ "title": "Hiện tại hoàn thành với for / since",
+ "type": "lesson",
+ "theory_md": "## 1. for và since dùng để làm gì?\nKhi việc **bắt đầu trong quá khứ và vẫn tiếp tục đến bây giờ**, ta dùng hiện tại hoàn thành kèm **for** hoặc **since**.\n*I **have worked** on this project **for** 6 months.* (và vẫn đang làm)\n\n## 2. Phân biệt for và since\n| Từ | Đi với | Ví dụ |\n|---|---|---|\n| **for** | Khoảng thời gian (bao lâu) | for 3 days, for two weeks, for 6 months, for a long time |\n| **since** | Mốc bắt đầu (từ khi nào) | since Monday, since January, since 2024, since last sprint, since the release |\n\nHỏi nhanh: có **con số + đơn vị** (3 days) → **for**. Có **một mốc** (Monday, 2024) → **since**.\n\n## 3. Câu hỏi với How long\n**How long + have/has + S + V3?**\n- *How long **have** you **been** a PM?* → *I have been a PM **for** 5 years.*\n- *How long **has** the bug **existed**?* → *It has existed **since** version 1.2.*\n\n## 4. since + mệnh đề quá khứ\nsince có thể theo sau bởi một câu ở **quá khứ đơn**:\n*We **have had** many issues **since** we **changed** the server.*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| I work here since 2020. | I **have worked** here since 2020. | Kéo dài đến nay → hiện tại hoàn thành. |\n| for Monday | **since** Monday | Monday là mốc. |\n| since 3 days | **for** 3 days | 3 days là khoảng thời gian. |\n| I am here for 2 years. | I **have been** here for 2 years. | Tiếng Việt \"tôi ở đây 2 năm rồi\". |\n\n> Mẹo: người Việt hay nói \"I work here 5 years\". Hãy luyện thành phản xạ: **I have worked here for 5 years.**\n\n## 6. Áp dụng trong công việc PM\n- Giới thiệu bản thân: *I **have managed** IT projects **for** 5 years.*\n- Báo sự cố: *The server **has been** down **since** 9 AM.*\n- Leo thang vấn đề: *We **have waited** for the API **for** two weeks.*\n",
+ "formula": "for + khoảng thời gian: for 3 months, for two weeks\nsince + mốc bắt đầu: since January, since 2024, since last sprint\nHow long have you + V3?",
+ "examples": [
+  {
+   "en": "I have worked as a PM for five years.",
+   "vi": "Tôi làm PM được 5 năm."
+  },
+  {
+   "en": "The server has been down since 9 AM.",
+   "vi": "Server sập từ 9 giờ sáng."
+  },
+  {
+   "en": "We have used Backlog since 2022.",
+   "vi": "Chúng tôi dùng Backlog từ năm 2022."
+  },
+  {
+   "en": "She has been in the team for six months.",
+   "vi": "Cô ấy ở team được 6 tháng."
+  },
+  {
+   "en": "How long have you known the client?",
+   "vi": "Bạn biết khách hàng này bao lâu rồi?"
+  },
+  {
+   "en": "We haven't had a release since March.",
+   "vi": "Từ tháng Ba chúng tôi chưa có bản phát hành nào."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "I have worked here ___ 2019.",
+   "explain_vi": "2019 là mốc → since.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "from",
+    "since",
+    "for"
+   ],
+   "answer": 1,
+   "id": "P2-01b-q1"
+  },
+  {
+   "question": "We have used Laravel ___ six years.",
+   "explain_vi": "six years là khoảng → for.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "for",
+    "during",
+    "since"
+   ],
+   "answer": 0,
+   "id": "P2-01b-q2"
+  },
+  {
+   "question": "The API ___ down since this morning.",
+   "explain_vi": "Bắt đầu quá khứ, còn tiếp → has been.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "was",
+    "is",
+    "has been"
+   ],
+   "answer": 2,
+   "id": "P2-01b-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Kéo dài đến nay → have known + for.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "I know him for 3 years.",
+    "I have known him for 3 years.",
+    "I knew him since 3 years."
+   ],
+   "answer": 1,
+   "id": "P2-01b-q4"
+  },
+  {
+   "question": "She has been our BrSE ___ last April.",
+   "explain_vi": "last April là mốc → since.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "for",
+    "since",
+    "ago"
+   ],
+   "answer": 1,
+   "id": "P2-01b-q5"
+  },
+  {
+   "question": "How long ___ you worked on this project?",
+   "explain_vi": "How long + have + S + V3.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "did",
+    "do",
+    "have"
+   ],
+   "answer": 2,
+   "id": "P2-01b-q6"
+  },
+  {
+   "question": "We haven't deployed ___ two weeks.",
+   "explain_vi": "two weeks là khoảng → for.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "since",
+    "ago",
+    "for"
+   ],
+   "answer": 2,
+   "id": "P2-01b-q7"
+  },
+  {
+   "question": "The team ___ in this office since 2021.",
+   "explain_vi": "Kéo dài đến nay → has been.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "was",
+    "has been"
+   ],
+   "answer": 2,
+   "id": "P2-01b-q8"
+  },
+  {
+   "question": "Fill in: We have waited for the client's answer ___ Monday.",
+   "explain_vi": "Monday là mốc → since.",
+   "errorType": "for_since",
+   "kind": "fill_blank",
+   "answers": [
+    "since"
+   ],
+   "id": "P2-01b-q9"
+  },
+  {
+   "question": "Fill in: He has been sick ___ three days.",
+   "explain_vi": "three days là khoảng → for.",
+   "errorType": "for_since",
+   "kind": "fill_blank",
+   "answers": [
+    "for"
+   ],
+   "id": "P2-01b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The bug has existed ___ version 2.1.",
+   "explain_vi": "version 2.1 là mốc → since.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "since",
+    "from",
+    "for"
+   ],
+   "answer": 0,
+   "id": "P2-01b-a1"
+  },
+  {
+   "question": "They have worked together ___ a long time.",
+   "explain_vi": "a long time là khoảng → for.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "since",
+    "for",
+    "ago"
+   ],
+   "answer": 1,
+   "id": "P2-01b-a2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Kéo dài đến nay + since → have used.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "We use AWS since 2020.",
+    "We have used AWS since 2020.",
+    "We used AWS since 2020."
+   ],
+   "answer": 1,
+   "id": "P2-01b-a3"
+  },
+  {
+   "question": "I ___ this client for ten years.",
+   "explain_vi": "Kéo dài → have known.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "know",
+    "have known",
+    "am knowing"
+   ],
+   "answer": 1,
+   "id": "P2-01b-a4"
+  },
+  {
+   "question": "Fill in: The project has run ___ eighteen months.",
+   "explain_vi": "Khoảng → for.",
+   "errorType": "for_since",
+   "kind": "fill_blank",
+   "answers": [
+    "for"
+   ],
+   "id": "P2-01b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu giới thiệu kinh nghiệm của bạn và team (for / since).",
+ "vocab": [
+  {
+   "en": "experience",
+   "vi": "kinh nghiệm",
+   "example": "I have five years of experience as a PM."
+  },
+  {
+   "en": "exist",
+   "vi": "tồn tại",
+   "example": "The bug has existed since version 2.1."
+  },
+  {
+   "en": "work together",
+   "vi": "làm việc cùng nhau",
+   "example": "They have worked together for a long time."
+  },
+  {
+   "en": "How long",
+   "vi": "bao lâu",
+   "example": "How long have you known the client?"
+  },
+  {
+   "en": "as",
+   "vi": "với vai trò là",
+   "example": "I have worked as a PM for five years."
+  }
+ ]
+}

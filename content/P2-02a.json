@@ -1,0 +1,253 @@
+{
+ "id": "P2-02a",
+ "phase": "P2",
+ "topic": "P2-02",
+ "title": "Hiện tại hoàn thành hay quá khứ đơn: dấu hiệu thời gian",
+ "type": "lesson",
+ "theory_md": "## 1. Vấn đề\nCả hiện tại hoàn thành và quá khứ đơn đều nói về việc \"đã xảy ra\". Tiếng Việt chỉ dùng \"đã\", nên người Việt rất hay nhầm. Cách phân biệt chắc chắn nhất là nhìn vào **dấu hiệu thời gian**.\n\n## 2. Nguyên tắc cốt lõi\n| Quá khứ đơn (V2) | Hiện tại hoàn thành (have + V3) |\n|---|---|\n| Thời điểm **đã kết thúc**, xác định | **Không** nói thời điểm, hoặc thời gian **chưa kết thúc** |\n| Câu chuyện, sự việc trong quá khứ | Kết quả, trạng thái **đến hiện tại** |\n| We deployed it **yesterday**. | We **have deployed** it. (giờ đã live) |\n\n## 3. Bảng dấu hiệu thời gian\n| Quá khứ đơn | Hiện tại hoàn thành |\n|---|---|\n| yesterday | already, just, yet |\n| last week / last month / last sprint | so far, up to now |\n| two days ago | ever, never |\n| on Monday, in 2024, at 9 AM | for (đến nay), since |\n| when + quá khứ | this week / today (khi chưa hết) |\n\n## 4. Trường hợp \"this week / today\"\n- Nếu **tuần chưa kết thúc**: *We **have fixed** 10 bugs this week.* (có thể còn fix thêm)\n- Nếu nói về sự việc cụ thể đã xong: *I **met** the client this morning.* (buổi sáng đã qua)\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| I have sent it yesterday. | I **sent** it yesterday. | yesterday → quá khứ đơn. |\n| We have met the client last week. | We **met** the client last week. | last week → quá khứ đơn. |\n| Did you ever work in Japan? | **Have** you ever **worked** in Japan? | ever (kinh nghiệm) → hiện tại hoàn thành. |\n| When have you finished it? | When **did** you finish it? | When hỏi thời điểm → quá khứ đơn. |\n\n> Mẹo: câu hỏi bắt đầu bằng **When** gần như luôn dùng **quá khứ đơn**, vì nó hỏi về thời điểm cụ thể.\n\n## 6. Áp dụng trong công việc PM\n- *We **have released** version 2.0.* (tin mới, không cần ngày)\n- *We **released** version 2.0 **on Monday**.* (có ngày cụ thể)\n- *Have you **ever** used Redis? Yes, I **used** it **in my last project**.*\n",
+ "formula": "Quá khứ đơn: yesterday, last week, on Monday, in 2024, ago, when...\nHiện tại hoàn thành: already, yet, just, so far, ever, never, since, for (đến nay), this week (chưa hết)",
+ "examples": [
+  {
+   "en": "We deployed the hotfix yesterday.",
+   "vi": "Hôm qua chúng tôi đã deploy hotfix."
+  },
+  {
+   "en": "We have deployed three hotfixes this month.",
+   "vi": "Tháng này chúng tôi đã deploy 3 hotfix."
+  },
+  {
+   "en": "The client approved the spec last Friday.",
+   "vi": "Thứ Sáu tuần trước khách hàng đã duyệt đặc tả."
+  },
+  {
+   "en": "The client has approved the spec.",
+   "vi": "Khách hàng đã duyệt đặc tả (giờ đã có)."
+  },
+  {
+   "en": "When did you send the invoice?",
+   "vi": "Bạn gửi hoá đơn khi nào?"
+  },
+  {
+   "en": "Have you ever worked with a Japanese client?",
+   "vi": "Bạn đã bao giờ làm với khách Nhật chưa?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ the new version yesterday.",
+   "explain_vi": "yesterday → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "released",
+    "have released",
+    "release"
+   ],
+   "answer": 0,
+   "id": "P2-02a-q1"
+  },
+  {
+   "question": "We ___ 15 bugs so far.",
+   "explain_vi": "so far → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "fixed",
+    "have fixed",
+    "fix"
+   ],
+   "answer": 1,
+   "id": "P2-02a-q2"
+  },
+  {
+   "question": "The client ___ the contract two days ago.",
+   "explain_vi": "ago → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "signed",
+    "signs",
+    "has signed"
+   ],
+   "answer": 0,
+   "id": "P2-02a-q3"
+  },
+  {
+   "question": "When ___ the server crash?",
+   "explain_vi": "When → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "did",
+    "have",
+    "has"
+   ],
+   "answer": 0,
+   "id": "P2-02a-q4"
+  },
+  {
+   "question": "I ___ the report. Here it is.",
+   "explain_vi": "Kết quả hiện tại, không mốc → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "wrote yesterday",
+    "have written",
+    "write"
+   ],
+   "answer": 1,
+   "id": "P2-02a-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "last Monday → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "We meet the client last Monday.",
+    "We have met the client last Monday.",
+    "We met the client last Monday."
+   ],
+   "answer": 2,
+   "id": "P2-02a-q6"
+  },
+  {
+   "question": "___ you ever ___ with Scrum?",
+   "explain_vi": "ever → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "Have / work",
+    "Did / worked",
+    "Have / worked"
+   ],
+   "answer": 2,
+   "id": "P2-02a-q7"
+  },
+  {
+   "question": "This week we ___ two demos. (tuần chưa hết)",
+   "explain_vi": "this week (chưa kết thúc) → have had.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "have had",
+    "has had",
+    "had last"
+   ],
+   "answer": 0,
+   "id": "P2-02a-q8"
+  },
+  {
+   "question": "Fill in: The project ___ (start) in January 2026.",
+   "explain_vi": "in January 2026 → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "started"
+   ],
+   "id": "P2-02a-q9"
+  },
+  {
+   "question": "Fill in: We ___ ___ (finish) 70% of the work so far.",
+   "explain_vi": "so far → have finished.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "have finished"
+   ],
+   "id": "P2-02a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The tester ___ the bug on Monday.",
+   "explain_vi": "on Monday → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "found",
+    "has found",
+    "finds"
+   ],
+   "answer": 0,
+   "id": "P2-02a-a1"
+  },
+  {
+   "question": "I ___ never ___ to Japan.",
+   "explain_vi": "never (đến nay) → have been.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "did / been",
+    "have / been",
+    "have / went"
+   ],
+   "answer": 1,
+   "id": "P2-02a-a2"
+  },
+  {
+   "question": "When ___ you join the company?",
+   "explain_vi": "When → did.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "have",
+    "did",
+    "do"
+   ],
+   "answer": 1,
+   "id": "P2-02a-a3"
+  },
+  {
+   "question": "We ___ the budget yet.",
+   "explain_vi": "yet → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "haven't received",
+    "don't receive",
+    "didn't receive"
+   ],
+   "answer": 0,
+   "id": "P2-02a-a4"
+  },
+  {
+   "question": "Fill in: She ___ (leave) the company last year.",
+   "explain_vi": "last year → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "left"
+   ],
+   "id": "P2-02a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 2 cặp câu về cùng một việc: một câu có mốc quá khứ (quá khứ đơn), một câu không mốc / so far (hiện tại hoàn thành).",
+ "vocab": [
+  {
+   "en": "ever",
+   "vi": "đã từng",
+   "example": "Have you ever worked with a Japanese client?"
+  },
+  {
+   "en": "release",
+   "vi": "phát hành",
+   "example": "We released the new version yesterday."
+  },
+  {
+   "en": "crash",
+   "vi": "sập",
+   "example": "When did the server crash?"
+  },
+  {
+   "en": "sign",
+   "vi": "ký",
+   "example": "The client signed the contract."
+  },
+  {
+   "en": "leave the company",
+   "vi": "nghỉ việc",
+   "example": "She left the company last year."
+  }
+ ]
+}

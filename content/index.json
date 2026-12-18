@@ -1,0 +1,933 @@
+{
+ "version": "2026-12-18-4c83c3dc",
+ "totalLessons": 118,
+ "errorTypes": {
+  "to_be": "Chia động từ to be (am/is/are)",
+  "pronoun": "Đại từ nhân xưng",
+  "plural_noun": "Danh từ số nhiều (-s/-es, bất quy tắc)",
+  "article_a_an": "Mạo từ a / an",
+  "article_the": "Mạo từ the / không mạo từ",
+  "present_simple_s": "Thêm -s/-es ở ngôi thứ 3 số ít",
+  "adverb_freq": "Trạng từ tần suất (vị trí, nghĩa)",
+  "do_does": "Phủ định, câu hỏi với do/does",
+  "question_word": "Từ để hỏi (what/when/where/who/how)",
+  "present_continuous": "Hiện tại tiếp diễn (be + V-ing)",
+  "simple_vs_continuous": "Phân biệt hiện tại đơn / tiếp diễn",
+  "there_be": "There is / There are",
+  "prep_time": "Giới từ thời gian in/on/at",
+  "prep_deadline": "by / until / before",
+  "past_be": "was / were",
+  "past_regular": "Quá khứ có quy tắc (-ed)",
+  "past_irregular": "Quá khứ bất quy tắc",
+  "past_neg_q": "Phủ định, câu hỏi với did",
+  "future_will": "Tương lai với will",
+  "going_to": "be going to",
+  "modal_can": "can / could",
+  "modal_should": "should",
+  "modal_must": "must / have to",
+  "comparative": "So sánh hơn",
+  "superlative": "So sánh nhất",
+  "present_perfect": "Hiện tại hoàn thành (have/has + V3)",
+  "for_since": "for / since",
+  "already_yet_just": "already / yet / just",
+  "pp_vs_past": "Hiện tại hoàn thành / quá khứ đơn",
+  "cond1": "Câu điều kiện loại 1",
+  "unless": "unless",
+  "cond2": "Câu điều kiện loại 2",
+  "passive_present": "Bị động hiện tại",
+  "passive_past": "Bị động quá khứ",
+  "passive_other": "Bị động hoàn thành / tương lai / modal",
+  "relative_who": "Mệnh đề quan hệ who",
+  "relative_which_that": "Mệnh đề quan hệ which / that",
+  "relative_whose": "whose, rút gọn mệnh đề",
+  "to_v": "Động từ + to V",
+  "v_ing": "Động từ + V-ing",
+  "prep_ving": "Giới từ + V-ing",
+  "linker_cause": "because / so",
+  "linker_contrast": "although / however",
+  "linker_add_result": "therefore / in addition",
+  "reported_statement": "Tường thuật câu kể (lùi thì)",
+  "reported_question": "Tường thuật câu hỏi",
+  "reported_request": "Tường thuật yêu cầu (ask/tell + to V)",
+  "modal_perfect": "should have / could have + V3",
+  "vocab_pm": "Từ vựng IT PM"
+ },
+ "phases": [
+  {
+   "id": "P0",
+   "title": "Kiểm tra đầu vào",
+   "ready": true,
+   "unlockAfter": null,
+   "topics": [
+    {
+     "id": "P0-00",
+     "title": "Kiểm tra đầu vào",
+     "lessons": [
+      {
+       "id": "P0-00",
+       "title": "Bài kiểm tra đầu vào",
+       "type": "placement"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "title": "Ngữ pháp nền tảng A1 → A2",
+   "ready": true,
+   "unlockAfter": null,
+   "topics": [
+    {
+     "id": "P1-01",
+     "title": "Động từ to be, đại từ nhân xưng",
+     "lessons": [
+      {
+       "id": "P1-01a",
+       "title": "Động từ to be: câu khẳng định",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-01b",
+       "title": "Động từ to be: phủ định và câu hỏi",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-02",
+     "title": "Danh từ số ít/nhiều, mạo từ",
+     "lessons": [
+      {
+       "id": "P1-02a",
+       "title": "Danh từ số nhiều: -s, -es và bất quy tắc",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-02b",
+       "title": "Mạo từ a / an",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-02c",
+       "title": "Mạo từ the và khi nào không dùng mạo từ",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-03",
+     "title": "Hiện tại đơn",
+     "lessons": [
+      {
+       "id": "P1-03a",
+       "title": "Hiện tại đơn: câu khẳng định",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-03b",
+       "title": "Trạng từ tần suất: always, usually, sometimes, never",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-03c",
+       "title": "Luyện tổng hợp: mô tả quy trình làm việc của team",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-04",
+     "title": "Câu hỏi và phủ định với do/does",
+     "lessons": [
+      {
+       "id": "P1-04a",
+       "title": "Phủ định hiện tại đơn: don't / doesn't",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-04b",
+       "title": "Câu hỏi hiện tại đơn: Do / Does và Wh-",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-05",
+     "title": "Hiện tại tiếp diễn",
+     "lessons": [
+      {
+       "id": "P1-05a",
+       "title": "Hiện tại tiếp diễn: am / is / are + V-ing",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-05b",
+       "title": "Phân biệt hiện tại đơn và hiện tại tiếp diễn",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-05c",
+       "title": "Hiện tại tiếp diễn cho kế hoạch gần",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-06",
+     "title": "There is / There are",
+     "lessons": [
+      {
+       "id": "P1-06a",
+       "title": "There is / There are: khẳng định và phủ định",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-06b",
+       "title": "There is / There are: câu hỏi và How many / How much",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-07",
+     "title": "Giới từ in/on/at",
+     "lessons": [
+      {
+       "id": "P1-07a",
+       "title": "Giới từ thời gian in / on / at",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-07b",
+       "title": "Hạn chót: by, until, before và giới từ nơi chốn",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-08",
+     "title": "Quá khứ đơn",
+     "lessons": [
+      {
+       "id": "P1-08a",
+       "title": "Quá khứ của to be: was / were",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-08b",
+       "title": "Quá khứ đơn: động từ có quy tắc (-ed)",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-08c",
+       "title": "Quá khứ đơn: động từ bất quy tắc thường dùng trong IT",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-08d",
+       "title": "Quá khứ đơn: phủ định và câu hỏi với did",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-09",
+     "title": "Tương lai will / be going to",
+     "lessons": [
+      {
+       "id": "P1-09a",
+       "title": "Tương lai với will",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-09b",
+       "title": "Tương lai với be going to",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-09c",
+       "title": "Phân biệt will và be going to, cam kết với khách hàng",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-10",
+     "title": "Động từ khuyết thiếu",
+     "lessons": [
+      {
+       "id": "P1-10a",
+       "title": "can / could: khả năng, xin phép, đề nghị",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-10b",
+       "title": "should: lời khuyên, đề xuất",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-10c",
+       "title": "must / have to: bắt buộc",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-11",
+     "title": "So sánh",
+     "lessons": [
+      {
+       "id": "P1-11a",
+       "title": "So sánh hơn",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-11b",
+       "title": "So sánh nhất",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P1-12",
+     "title": "Ôn tập và kiểm tra",
+     "lessons": [
+      {
+       "id": "P1-12a",
+       "title": "Ôn tổng hợp P1-01 → P1-06",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-12b",
+       "title": "Ôn tổng hợp P1-07 → P1-11",
+       "type": "lesson"
+      },
+      {
+       "id": "P1-12c",
+       "title": "Kiểm tra cuối P1",
+       "type": "test"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "title": "Ngữ pháp A2 → B1 cho công việc",
+   "ready": true,
+   "unlockAfter": "P1-12c",
+   "topics": [
+    {
+     "id": "P2-01",
+     "title": "Hiện tại hoàn thành",
+     "lessons": [
+      {
+       "id": "P2-01a",
+       "title": "Hiện tại hoàn thành: have / has + V3",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-01b",
+       "title": "Hiện tại hoàn thành với for / since",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-01c",
+       "title": "already / yet / just",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-01d",
+       "title": "Báo cáo tiến độ bằng hiện tại hoàn thành",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-02",
+     "title": "Hiện tại hoàn thành và quá khứ đơn",
+     "lessons": [
+      {
+       "id": "P2-02a",
+       "title": "Hiện tại hoàn thành hay quá khứ đơn: dấu hiệu thời gian",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-02b",
+       "title": "Hiện tại hoàn thành và quá khứ đơn trong báo cáo tuần",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-02c",
+       "title": "Luyện tổng hợp: hiện tại hoàn thành và quá khứ đơn",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-03",
+     "title": "Câu điều kiện loại 1",
+     "lessons": [
+      {
+       "id": "P2-03a",
+       "title": "Câu điều kiện loại 1: cấu trúc",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-03b",
+       "title": "unless và as long as",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-03c",
+       "title": "Nói về rủi ro bằng câu điều kiện loại 1",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-04",
+     "title": "Câu điều kiện loại 2",
+     "lessons": [
+      {
+       "id": "P2-04a",
+       "title": "Câu điều kiện loại 2: cấu trúc",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-04b",
+       "title": "Câu điều kiện loại 2: giả định về nguồn lực",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-04c",
+       "title": "Câu điều kiện loại 2: đưa phương án cho khách hàng",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-05",
+     "title": "Câu bị động",
+     "lessons": [
+      {
+       "id": "P2-05a",
+       "title": "Bị động hiện tại đơn",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-05b",
+       "title": "Bị động quá khứ đơn",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-05c",
+       "title": "Bị động hiện tại hoàn thành, tương lai và với modal",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-05d",
+       "title": "Bị động trong báo cáo và tài liệu",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-06",
+     "title": "Mệnh đề quan hệ",
+     "lessons": [
+      {
+       "id": "P2-06a",
+       "title": "Mệnh đề quan hệ với who",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-06b",
+       "title": "Mệnh đề quan hệ với which / that",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-06c",
+       "title": "whose và rút gọn mệnh đề quan hệ",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-07",
+     "title": "To V và V-ing",
+     "lessons": [
+      {
+       "id": "P2-07a",
+       "title": "Động từ + to V: want, need, plan, decide",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-07b",
+       "title": "Động từ + V-ing: suggest, avoid, finish",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-07c",
+       "title": "Giới từ + V-ing",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-08",
+     "title": "Từ nối",
+     "lessons": [
+      {
+       "id": "P2-08a",
+       "title": "Từ nối chỉ nguyên nhân và kết quả: because / so",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-08b",
+       "title": "Từ nối chỉ sự tương phản: although / however / but",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-08c",
+       "title": "Từ nối bổ sung và kết luận: therefore / in addition",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-09",
+     "title": "Câu tường thuật",
+     "lessons": [
+      {
+       "id": "P2-09a",
+       "title": "Câu tường thuật: câu kể",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-09b",
+       "title": "Câu tường thuật: câu hỏi",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-09c",
+       "title": "Câu tường thuật: yêu cầu và đề nghị",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-10",
+     "title": "should have / could have",
+     "lessons": [
+      {
+       "id": "P2-10a",
+       "title": "should have + V3: đáng lẽ nên",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-10b",
+       "title": "could have / might have + V3 và dùng trong retrospective",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P2-11",
+     "title": "Ôn tập và kiểm tra",
+     "lessons": [
+      {
+       "id": "P2-11a",
+       "title": "Ôn tổng hợp P2-01 → P2-05",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-11b",
+       "title": "Ôn tổng hợp P2-06 → P2-10",
+       "type": "lesson"
+      },
+      {
+       "id": "P2-11c",
+       "title": "Kiểm tra cuối P2",
+       "type": "test"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "title": "Tiếng Anh IT Project Manager",
+   "ready": false,
+   "unlockAfter": "P2-11c",
+   "topics": [
+    {
+     "id": "P3-01",
+     "title": "Email báo cáo tiến độ",
+     "lessons": [
+      {
+       "id": "P3-01a",
+       "title": "Bố cục email công việc",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-01b",
+       "title": "Báo tin tốt, báo chậm tiến độ",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-01c",
+       "title": "Viết một email hoàn chỉnh",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-02",
+     "title": "Điều phối cuộc họp",
+     "lessons": [
+      {
+       "id": "P3-02a",
+       "title": "Mở đầu, agenda",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-02b",
+       "title": "Điều phối, hỏi ý kiến",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-02c",
+       "title": "Chốt action items, viết minutes",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-03",
+     "title": "Daily standup và Scrum",
+     "lessons": [
+      {
+       "id": "P3-03a",
+       "title": "Ba câu hỏi standup",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-03b",
+       "title": "Scrum events và artifacts",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-04",
+     "title": "Ước lượng và lập kế hoạch",
+     "lessons": [
+      {
+       "id": "P3-04a",
+       "title": "Thuật ngữ: effort, man-month, milestone",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-04b",
+       "title": "Trình bày estimate",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-04c",
+       "title": "Giải thích buffer và assumption",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-05",
+     "title": "Rủi ro và issue",
+     "lessons": [
+      {
+       "id": "P3-05a",
+       "title": "Phân biệt risk và issue",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-05b",
+       "title": "Mô tả impact và probability",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-05c",
+       "title": "Mitigation và escalation",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-06",
+     "title": "Change request và phạm vi",
+     "lessons": [
+      {
+       "id": "P3-06a",
+       "title": "Scope creep",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-06b",
+       "title": "Từ chối yêu cầu ngoài phạm vi",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-06c",
+       "title": "Quy trình CR",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-07",
+     "title": "Thương lượng với khách hàng",
+     "lessons": [
+      {
+       "id": "P3-07a",
+       "title": "Từ chối lịch sự",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-07b",
+       "title": "Đưa phương án thay thế",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-07c",
+       "title": "Chốt thoả thuận",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-08",
+     "title": "Giải thích kỹ thuật cho người không chuyên",
+     "lessons": [
+      {
+       "id": "P3-08a",
+       "title": "Diễn đạt đơn giản",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-08b",
+       "title": "Báo cáo sự cố và root cause",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-09",
+     "title": "Requirement",
+     "lessons": [
+      {
+       "id": "P3-09a",
+       "title": "User story",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-09b",
+       "title": "Acceptance criteria",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-09c",
+       "title": "Hỏi làm rõ requirement",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-10",
+     "title": "Retrospective",
+     "lessons": [
+      {
+       "id": "P3-10a",
+       "title": "What went well / what to improve",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-10b",
+       "title": "Báo cáo lessons learned",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P3-11",
+     "title": "Ôn tập và kiểm tra",
+     "lessons": [
+      {
+       "id": "P3-11a",
+       "title": "Ôn tổng hợp",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-11b",
+       "title": "Viết status report",
+       "type": "lesson"
+      },
+      {
+       "id": "P3-11c",
+       "title": "Kiểm tra cuối P3: mô phỏng cuộc họp + trắc nghiệm",
+       "type": "test"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "title": "Tiếng Anh PMP",
+   "ready": false,
+   "unlockAfter": "P3-11c",
+   "topics": [
+    {
+     "id": "P4-01",
+     "title": "Cấu trúc đề thi",
+     "lessons": [
+      {
+       "id": "P4-01a",
+       "title": "3 domain theo ECO từ 9/7/2026: People 33%, Process 41%, Business Environment 26%",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-01b",
+       "title": "Cách đọc một câu hỏi tình huống",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P4-02",
+     "title": "Thuật ngữ cốt lõi",
+     "lessons": [
+      {
+       "id": "P4-02a",
+       "title": "Scope và schedule: WBS, baseline, critical path",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-02b",
+       "title": "Cost và quality",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-02c",
+       "title": "Stakeholder và communication",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-02d",
+       "title": "Risk và procurement",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P4-03",
+     "title": "Agile và Hybrid",
+     "lessons": [
+      {
+       "id": "P4-03a",
+       "title": "Scrum và Kanban",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-03b",
+       "title": "Vai trò, servant leadership",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-03c",
+       "title": "Hybrid",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P4-04",
+     "title": "Câu hỏi tình huống",
+     "lessons": [
+      {
+       "id": "P4-04a",
+       "title": "Domain People",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-04b",
+       "title": "Domain Process",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-04c",
+       "title": "Domain Business Environment",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-04d",
+       "title": "Tổng hợp",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P4-05",
+     "title": "Từ khoá bẫy",
+     "lessons": [
+      {
+       "id": "P4-05a",
+       "title": "FIRST / NEXT / BEST / MOST",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-05b",
+       "title": "EXCEPT / NOT và câu phủ định",
+       "type": "lesson"
+      }
+     ]
+    },
+    {
+     "id": "P4-06",
+     "title": "Luyện đề",
+     "lessons": [
+      {
+       "id": "P4-06a",
+       "title": "Đề mini 1",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-06b",
+       "title": "Đề mini 2",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-06c",
+       "title": "Đề mini 3",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-06d",
+       "title": "Đề mini 4",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-06e",
+       "title": "Đề mini 5",
+       "type": "lesson"
+      },
+      {
+       "id": "P4-06f",
+       "title": "Kiểm tra cuối P4",
+       "type": "test"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

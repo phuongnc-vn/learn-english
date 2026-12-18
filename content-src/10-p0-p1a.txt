@@ -1,0 +1,407 @@
+@lesson P0-00
+write: Viết 3–5 câu giới thiệu bản thân và dự án hiện tại của bạn (không cần đúng hết, dùng để đánh giá đầu vào).
+q[P1-01]: I ___ the project manager of this team. | *am | is | are | I luôn đi với am. | to_be
+q[P1-01]: The developers ___ busy today. | is | *are | am | Chủ ngữ số nhiều (The developers) đi với are. | to_be
+q[P1-02]: We found three ___ in the login page. | bug | *bugs | bugses | Sau số đếm lớn hơn 1, danh từ thêm -s. | plural_noun
+q[P1-02]: She is ___ engineer. | a | *an | the | engineer bắt đầu bằng nguyên âm /e/ nên dùng an. | article_a_an
+q[P1-03]: Our team ___ a daily meeting at 9 AM. | hold | *holds | holding | Chủ ngữ số ít (Our team) ở hiện tại đơn: động từ thêm -s. | present_simple_s
+q[P1-03]: We ___ deploy on Friday. We never deploy on Monday. | *usually | never | yesterday | usually = thường xuyên; never mâu thuẫn với câu sau. | adverb_freq
+q[P1-04]: The client ___ need this feature. | don't | *doesn't | isn't | The client là ngôi thứ 3 số ít: phủ định dùng doesn't + V nguyên mẫu. | do_does
+q[P1-04]: ___ the sprint start on Monday? | Do | *Does | Is | Câu hỏi hiện tại đơn với chủ ngữ số ít (the sprint) dùng Does. | do_does
+q[P1-05]: Please wait. We ___ the payment module now. | test | *are testing | tests | now = đang diễn ra: be + V-ing. | present_continuous
+q[P1-06]: ___ three open issues in the backlog. | There is | *There are | It has | Danh từ số nhiều (three open issues) dùng There are. | there_be
+q[P1-07]: The meeting is ___ Monday. | in | *on | at | Ngày trong tuần dùng on. | prep_time
+q[P1-07]: The release is ___ 10 AM. | in | on | *at | Giờ cụ thể dùng at. | prep_time
+q[P1-08]: The client ___ the specification yesterday. | approve | *approved | approves | yesterday là quá khứ: động từ thêm -ed. | past_regular
+q[P1-08]: Last week we ___ a new server. | buy | *bought | buyed | buy là động từ bất quy tắc: buy – bought – bought. | past_irregular
+q[P1-08]: ___ you send the report yesterday? | Do | *Did | Were | Câu hỏi quá khứ đơn dùng Did + V nguyên mẫu. | past_neg_q
+q[P1-09]: Don't worry. We ___ send the report tomorrow. | *will | are | did | Hứa hẹn, quyết định về tương lai dùng will + V. | future_will
+q[P1-10]: The bug is critical. We ___ fix it first. | can't | *should | mightn't | should = nên, dùng để khuyên/đề xuất. | modal_should
+q[P1-10]: All developers ___ follow the coding rules. It is required. | can | *must | could | must = bắt buộc. | modal_must
+q[P1-11]: Option B is ___ than option A. | cheap | *cheaper | cheapest | So sánh hơn với tính từ ngắn: thêm -er + than. | comparative
+q[P1-11]: This is the ___ important task in the sprint. | more | *most | much | So sánh nhất với tính từ dài: the most + adj. | superlative
+
+@lesson P1-01a
+title: Động từ to be: câu khẳng định
+formula: I + am\nHe / She / It / danh từ số ít + is\nYou / We / They / danh từ số nhiều + are
+theory:
+**to be** nghĩa là "là", "ở", "thì". Ở hiện tại có 3 dạng: **am, is, are**.
+Tiếng Việt có thể nói "Server chậm" mà không cần động từ. Tiếng Anh **bắt buộc** có to be trước tính từ: *The server **is** slow.*
+- I → **am**
+- He, She, It, một người/vật → **is**
+- You, We, They, nhiều người/vật → **are**
+Dạng rút gọn hay dùng khi nói và viết chat: I'm, he's, she's, it's, we're, you're, they're.
+Mẹo: một **team** được xem là số ít → *The team **is** ready.*
+ex: I am the project manager. | Tôi là quản lý dự án.
+ex: The server is slow today. | Hôm nay server chạy chậm.
+ex: We are in the meeting room. | Chúng tôi đang ở phòng họp.
+ex: The developers are ready for the demo. | Các lập trình viên đã sẵn sàng cho buổi demo.
+ex: It's a critical bug. | Đó là một lỗi nghiêm trọng.
+ex: The team is very busy this week. | Tuần này team rất bận.
+q: I ___ a project manager. | *am | is | are | I luôn đi với am. | to_be
+q: The client ___ from Japan. | am | *is | are | The client là một người (số ít) → is. | to_be
+q: We ___ ready for the release. | am | is | *are | We → are. | to_be
+q: The tester ___ very careful. | are | *is | am | The tester là số ít → is. | to_be
+q: The bugs ___ in the payment module. | is | *are | am | The bugs là số nhiều → are. | to_be
+q: The team ___ ready. | are | *is | am | team là một tập thể, xem là số ít → is. | to_be
+q: Choose the correct sentence. | The server down. | *The server is down. | The server are down. | Trước tính từ/trạng thái (down) phải có to be; server số ít → is. | to_be
+q: Choose the correct sentence. | Minh and Lan is developers. | *Minh and Lan are developers. | Minh and Lan am developers. | Hai người (Minh and Lan) là số nhiều → are. | to_be
+q: ___ is our new BrSE. He speaks Japanese. | She | *He | They | Câu sau dùng He → người đàn ông → He. | pronoun
+q: Fill in: They ___ in Hanoi office. | =are / 're | They → are. | to_be
+a: You ___ the team leader. | am | is | *are | You luôn đi với are. | to_be
+a: The API ___ very fast. | are | *is | am | The API số ít → is. | to_be
+a: My colleagues ___ friendly. | is | *are | am | My colleagues số nhiều → are. | to_be
+a: Choose the correct sentence. | The deadline next Friday. | *The deadline is next Friday. | The deadline are next Friday. | Cần to be; deadline số ít → is. | to_be
+a: Fill in: I ___ busy now. | =am / 'm | I → am. | to_be
+write: Viết 3 câu giới thiệu: bạn là ai, team của bạn, dự án của bạn (dùng am/is/are).
+v: project manager | quản lý dự án | I am the project manager.
+v: client | khách hàng | The client is from Japan.
+v: team leader | trưởng nhóm | She is the team leader.
+v: ready | sẵn sàng | We are ready for the demo.
+v: busy | bận | The team is busy this week.
+
+@lesson P1-01b
+title: Động từ to be: phủ định và câu hỏi
+formula: Phủ định: S + am/is/are + not\nCâu hỏi: Am/Is/Are + S + ...?\nTrả lời ngắn: Yes, it is. / No, it isn't.
+theory:
+**Phủ định:** thêm **not** sau am/is/are.
+- is not = **isn't**, are not = **aren't**, am not (không rút gọn thành amn't, dùng **I'm not**)
+**Câu hỏi:** đảo am/is/are lên trước chủ ngữ.
+- *The server is down.* → ***Is** the server down?*
+**Trả lời ngắn:** Yes, it is. / No, it isn't. Không rút gọn khi trả lời Yes (không nói *Yes, it's*).
+Câu hỏi có từ để hỏi: **Where** is the meeting room? **Who** is the PM? **What** is the problem?
+ex: The server isn't stable. | Server không ổn định.
+ex: We aren't ready for the release yet. | Chúng tôi chưa sẵn sàng phát hành.
+ex: Is the build green? – Yes, it is. | Bản build có pass không? – Có.
+ex: Are the testers in the meeting? – No, they aren't. | Tester có trong buổi họp không? – Không.
+ex: Where is the test environment? | Môi trường test ở đâu?
+ex: I'm not sure about the deadline. | Tôi không chắc về deadline.
+q: The API ___ ready yet. | aren't | *isn't | amn't | The API số ít → is not = isn't. | to_be
+q: ___ the developers in the office today? | Is | *Are | Am | the developers số nhiều → Are. | to_be
+q: Is the server down? – Yes, ___ . | it's | *it is | is it | Trả lời ngắn khẳng định không rút gọn: Yes, it is. | to_be
+q: Are you the PM? – No, ___ . | I amn't | *I'm not | I not | am not không rút gọn thành amn't, dùng I'm not. | to_be
+q: Choose the correct question. | The meeting is at 3 PM? | *Is the meeting at 3 PM? | Are the meeting at 3 PM? | Câu hỏi: đảo is lên trước chủ ngữ. | to_be
+q: ___ is the problem? – The login page is slow. | Who | *What | Where | Hỏi "vấn đề là gì" → What. | question_word
+q: ___ is the PM of this project? – Mr. Tanaka. | What | *Who | When | Hỏi người → Who. | question_word
+q: We ___ late. The meeting starts in 10 minutes. | isn't | *aren't | not | We → are not = aren't. | to_be
+q: Fill in: ___ the test cases ready? | =Are | the test cases số nhiều → Are. | to_be
+q: Fill in: The client ___ happy with the UI. (phủ định, rút gọn) | =isn't / is not | The client số ít → isn't. | to_be
+a: ___ the build green? | Are | *Is | Am | the build số ít → Is. | to_be
+a: They ___ in the meeting. They are at lunch. | *aren't | isn't | not | They → aren't. | to_be
+a: Are the bugs fixed? – No, ___ . | they isn't | *they aren't | they not | they → aren't. | to_be
+a: ___ is the meeting? – In room 3. | What | Who | *Where | Hỏi địa điểm → Where. | question_word
+a: Fill in: I ___ sure. (phủ định, rút gọn) | ='m not / am not | I am not → I'm not. | to_be
+write: Viết 3 câu hỏi Yes/No bạn hay hỏi team trong daily meeting (dùng Is/Are).
+v: stable | ổn định | The server isn't stable.
+v: build | bản build | Is the build green?
+v: test environment | môi trường test | Where is the test environment?
+v: sure | chắc chắn | I'm not sure about the deadline.
+v: yet | vẫn (chưa) | We aren't ready yet.
+
+@lesson P1-02a
+title: Danh từ số nhiều: -s, -es và bất quy tắc
+formula: Thường: + s → bug → bugs\ns, x, ch, sh → + es → branch → branches\nphụ âm + y → ies → story → stories\nBất quy tắc: person → people
+theory:
+Tiếng Việt dùng "các, những" và không đổi danh từ. Tiếng Anh **đổi chính danh từ** khi số lượng từ 2 trở lên.
+- Thêm **-s**: bug → bugs, task → tasks, server → servers
+- Từ tận cùng **s, x, ch, sh** thêm **-es**: branch → branches, fix → fixes, process → processes
+- **Phụ âm + y** → bỏ y thêm **-ies**: story → stories, company → companies. Nhưng **nguyên âm + y** chỉ thêm -s: day → days, key → keys
+- Bất quy tắc: person → **people**, man → men, woman → women, child → children
+**Danh từ không đếm được** không thêm -s: information, feedback, software, data (thường dùng như không đếm được), advice, equipment.
+ex: We have three bugs in this module. | Chúng tôi có 3 bug trong module này.
+ex: There are five user stories in this sprint. | Sprint này có 5 user story.
+ex: Please merge both branches. | Hãy merge cả hai nhánh.
+ex: Ten people joined the meeting. | 10 người đã tham gia buổi họp.
+ex: Thank you for your feedback. | Cảm ơn phản hồi của bạn.
+ex: We need more information. | Chúng tôi cần thêm thông tin.
+q: We fixed two ___ today. | bug | *bugs | bugies | Thêm -s cho danh từ đếm được số nhiều. | plural_noun
+q: The team has three Git ___ . | branchs | *branches | branch | branch tận cùng ch → thêm -es. | plural_noun
+q: This sprint has eight user ___ . | storys | *stories | story | Phụ âm + y → ies. | plural_noun
+q: Twelve ___ attended the workshop. | persons | *people | peoples | Số nhiều của person thường dùng people. | plural_noun
+q: The client gave us a lot of ___ . | feedbacks | *feedback | a feedbacks | feedback là danh từ không đếm được, không thêm -s. | plural_noun
+q: We need more ___ about the API. | informations | *information | an information | information không đếm được. | plural_noun
+q: The project takes 20 working ___ . | daies | *days | day | Nguyên âm + y (ay) chỉ thêm -s: days. | plural_noun
+q: Two ___ joined our team this month. | developer | *developers | developeres | Thêm -s. | plural_noun
+q: Fill in: one process → two ___ | =processes | Tận cùng s → thêm -es. | plural_noun
+q: Fill in: one company → three ___ | =companies | Phụ âm + y → ies. | plural_noun
+a: We have four ___ for this release. | task | *tasks | taskes | Thêm -s. | plural_noun
+a: Please send me two ___ . | fix | *fixes | fixs | Tận cùng x → thêm -es. | plural_noun
+a: Our ___ are in Japan and Vietnam. | office | *offices | officies | Thêm -s. | plural_noun
+a: We installed new ___ on all PCs. | softwares | *software | a softwares | software không đếm được. | plural_noun
+a: Fill in: one child → two ___ | =children | Bất quy tắc: child → children. | plural_noun
+write: Viết 3 câu nói số lượng trong dự án của bạn (số bug, số task, số người...).
+v: user story | câu chuyện người dùng (yêu cầu) | There are five user stories in this sprint.
+v: branch | nhánh (Git) | Please merge both branches.
+v: feedback | phản hồi (không đếm được) | Thank you for your feedback.
+v: information | thông tin (không đếm được) | We need more information.
+v: module | phân hệ, module | We have three bugs in this module.
+
+@lesson P1-02b
+title: Mạo từ a / an
+formula: a + âm phụ âm: a bug, a user, a UI\nan + âm nguyên âm: an issue, an API, an hour
+theory:
+**a / an** = "một", chỉ dùng với **danh từ đếm được số ít**, khi nhắc đến lần đầu hoặc nói chung.
+Quan trọng: chọn theo **âm đọc**, không theo chữ cái.
+- **a** + âm phụ âm: a bug, a meeting, a **u**ser (/juː/), a **U**I (/juː-aɪ/), a **o**ne-time task (/w/)
+- **an** + âm nguyên âm: an issue, an email, an **A**PI (/eɪ/), an **h**our (h câm), an **S**QL (/es/) error
+Không dùng a/an với danh từ số nhiều hoặc không đếm được: ~~a bugs~~, ~~an information~~.
+Người Việt hay **bỏ quên** a/an: *We need ~~new server~~* → *We need **a** new server.*
+ex: We have a meeting at 10 AM. | Chúng tôi có một cuộc họp lúc 10 giờ.
+ex: I found an issue in the login API. | Tôi tìm thấy một vấn đề trong API đăng nhập.
+ex: She is an experienced tester. | Cô ấy là một tester giàu kinh nghiệm.
+ex: We need a new server. | Chúng tôi cần một server mới.
+ex: The fix takes an hour. | Việc sửa mất một tiếng.
+ex: It is a UI problem, not an API problem. | Đây là vấn đề giao diện, không phải vấn đề API.
+q: I have ___ question about the spec. | an | *a | the | question bắt đầu bằng âm phụ âm /k/ → a. | article_a_an
+q: We found ___ issue in the payment flow. | a | *an | — | issue bắt đầu bằng âm nguyên âm → an. | article_a_an
+q: This is ___ API error. | a | *an | — | API đọc /eɪ-piː-aɪ/, bắt đầu bằng âm nguyên âm → an. | article_a_an
+q: She is ___ UX designer. | an | *a | — | UX đọc /juː-eks/, bắt đầu bằng âm /j/ (phụ âm) → a. | article_a_an
+q: The deployment takes ___ hour. | a | *an | — | hour có h câm, đọc /aʊ/ → an. | article_a_an
+q: Choose the correct sentence. | We need new server. | *We need a new server. | We need an new server. | Danh từ đếm được số ít cần a; new bắt đầu bằng âm phụ âm. | article_a_an
+q: Choose the correct sentence. | He gave me an information. | *He gave me some information. | He gave me a informations. | information không đếm được, không dùng a/an. | article_a_an
+q: Our BrSE is ___ engineer from Osaka. | a | *an | — | engineer bắt đầu bằng âm nguyên âm → an. | article_a_an
+q: Fill in: I am ___ project manager. | =a | project bắt đầu bằng âm phụ âm → a. | article_a_an
+q: Fill in: Please send ___ email to the client. | =an | email bắt đầu bằng âm nguyên âm → an. | article_a_an
+a: We have ___ urgent request from the client. | a | *an | — | urgent bắt đầu bằng âm nguyên âm /ɜː/ → an. | article_a_an
+a: This is ___ user requirement. | an | *a | — | user đọc /juː/ → a. | article_a_an
+a: It is ___ SQL error. | a | *an | — | SQL đọc /es-kjuː-el/ → an. | article_a_an
+a: Choose the correct sentence. | It is critical bug. | *It is a critical bug. | It is an critical bug. | Cần a trước danh từ đếm được số ít. | article_a_an
+a: Fill in: We need ___ estimate by Friday. | =an | estimate bắt đầu bằng âm nguyên âm → an. | article_a_an
+write: Viết 3 câu dùng a/an mô tả việc trong ngày của bạn (a meeting, an email, an issue...).
+v: issue | vấn đề | I found an issue in the login API.
+v: experienced | giàu kinh nghiệm | She is an experienced tester.
+v: urgent | khẩn cấp | We have an urgent request.
+v: estimate | bản ước lượng | We need an estimate by Friday.
+v: requirement | yêu cầu | This is a user requirement.
+
+@lesson P1-02c
+title: Mạo từ the và khi nào không dùng mạo từ
+formula: a/an: nhắc lần đầu, chưa xác định\nthe: đã xác định (cả hai bên đều biết là cái nào)\nKhông mạo từ: nói chung với số nhiều / không đếm được
+theory:
+**the** dùng khi người nghe **biết rõ** đang nói về cái nào:
+- Nhắc lần thứ hai: *We found **a** bug. **The** bug is in the login API.*
+- Chỉ có một: **the** client (khách hàng của dự án này), **the** deadline, **the** CEO
+- Có cụm xác định phía sau: **the** report **for Q3**, **the** server **in Tokyo**
+**Không dùng mạo từ** khi nói chung chung với số nhiều hoặc không đếm được: *Developers like clean code. Communication is important.*
+Không dùng the trước: tên riêng (Tanaka, Backlog, GitHub), ngày tháng (on Monday), ngôn ngữ (Japanese).
+ex: We found a bug. The bug is in the login API. | Chúng tôi tìm thấy một bug. Bug đó nằm ở API đăng nhập.
+ex: The client wants a demo on Friday. | Khách hàng muốn demo vào thứ Sáu.
+ex: Please check the report for Q3. | Vui lòng kiểm tra báo cáo quý 3.
+ex: Communication is very important in projects. | Giao tiếp rất quan trọng trong dự án.
+ex: We use Backlog and GitHub. | Chúng tôi dùng Backlog và GitHub.
+ex: The server in Tokyo is down. | Server ở Tokyo đang sập.
+q: We have a new member. ___ new member is from Da Nang. | A | *The | — | Nhắc lần thứ hai → the. | article_the
+q: Please send me ___ report for last week. | a | *the | — | Có cụm xác định "for last week" → the. | article_the
+q: ___ communication is key to success. | The | A | *— | Nói chung, danh từ không đếm được → không mạo từ. | article_the
+q: We manage tasks in ___ Backlog. | the | a | *— | Tên riêng (Backlog) không dùng mạo từ. | article_the
+q: ___ deadline of this project is March 31. | A | *The | — | Chỉ có một deadline đã xác định → the. | article_the
+q: I found ___ bug yesterday. ___ bug was in the cart page. | the / A | *a / The | a / A | Lần đầu: a; lần hai: the. | article_the
+q: Our team speaks ___ Japanese. | the | a | *— | Tên ngôn ngữ không dùng mạo từ. | article_the
+q: ___ developers usually like clear requirements. | The | A | *— | Nói chung về lập trình viên → số nhiều không mạo từ. | article_the
+q: Fill in: Please check ___ server in Tokyo. | =the | Có cụm xác định "in Tokyo" → the. | article_the
+q: Fill in: We had ___ meeting this morning. | =a | Nhắc lần đầu, chưa xác định → a. | article_a_an
+a: I sent an email to the client. ___ email was about the delay. | An | *The | — | Nhắc lần hai → the. | article_the
+a: ___ testing takes a lot of time. | The | A | *— | Nói chung → không mạo từ. | article_the
+a: Please open ___ file I sent you. | a | *the | — | File đã xác định (I sent you) → the. | article_the
+a: We store code on ___ GitHub. | the | a | *— | Tên riêng → không mạo từ. | article_the
+a: Fill in: Who is ___ PM of this project? | =the | Một PM xác định của dự án → the. | article_the
+write: Viết 2 cặp câu: câu đầu dùng a/an, câu sau nhắc lại bằng the (ví dụ a bug → the bug).
+v: report | báo cáo | Please check the report for Q3.
+v: deadline | hạn chót | The deadline is March 31.
+v: communication | giao tiếp | Communication is important.
+v: member | thành viên | The new member is from Da Nang.
+v: demo | buổi trình diễn sản phẩm | The client wants a demo on Friday.
+
+@lesson P1-03a
+title: Hiện tại đơn: câu khẳng định
+formula: I / You / We / They + V\nHe / She / It / danh từ số ít + V-s / V-es
+theory:
+Hiện tại đơn dùng cho: **thói quen, lịch cố định, sự thật, quy trình**.
+*We **hold** a daily meeting at 9 AM. The server **runs** on Linux.*
+Quy tắc vàng: chủ ngữ **ngôi 3 số ít** (he, she, it, the team, the client, the system) → động từ **thêm -s/-es**.
+- Thường: work → work**s**, run → run**s**
+- Tận cùng s, x, ch, sh, o → **-es**: fix → fix**es**, watch → watch**es**, go → go**es**, do → do**es**
+- Phụ âm + y → **-ies**: try → tr**ies**, carry → carr**ies**
+- Bất quy tắc: have → **has**
+Đây là lỗi phổ biến nhất của người Việt vì tiếng Việt không chia động từ. Luôn tự hỏi: **chủ ngữ có phải số ít không?**
+ex: We hold a daily meeting at 9 AM. | Chúng tôi họp hằng ngày lúc 9 giờ.
+ex: The client sends feedback every Friday. | Khách hàng gửi phản hồi mỗi thứ Sáu.
+ex: Our team uses Scrum. | Team chúng tôi dùng Scrum.
+ex: The QA team tests every release. | Team QA kiểm thử mọi bản phát hành.
+ex: Lan fixes bugs very quickly. | Lan sửa bug rất nhanh.
+ex: The project has two phases. | Dự án có hai giai đoạn.
+q: The client ___ a weekly report. | want | *wants | wanting | The client số ít → wants. | present_simple_s
+q: Our developers ___ code reviews every day. | does | *do | doing | Our developers số nhiều → do. | present_simple_s
+q: The system ___ on AWS. | run | *runs | running | The system số ít → runs. | present_simple_s
+q: Minh ___ the bugs in the morning. | fix | *fixes | fixs | fix tận cùng x → fixes. | present_simple_s
+q: The project ___ three milestones. | have | *has | haves | have với ngôi 3 số ít → has. | present_simple_s
+q: She ___ to the office by bus. | go | *goes | gos | go → goes. | present_simple_s
+q: The PM ___ to solve every problem. | try | *tries | trys | Phụ âm + y → ies. | present_simple_s
+q: We ___ the release notes on Backlog. | writes | *write | writing | We → V nguyên mẫu. | present_simple_s
+q: Fill in: The team ___ (use) GitHub Actions for CI. | =uses | The team số ít → uses. | present_simple_s
+q: Fill in: The tester ___ (check) every ticket. | =checks | The tester số ít → checks. | present_simple_s
+a: The BrSE ___ Japanese and Vietnamese. | speak | *speaks | speakes | Ngôi 3 số ít → speaks. | present_simple_s
+a: The testers ___ the app on iOS and Android. | tests | *test | testing | The testers số nhiều → test. | present_simple_s
+a: This API ___ JSON data. | return | *returns | returnes | This API số ít → returns. | present_simple_s
+a: He ___ the daily report every evening. | do | *does | dos | do → does. | present_simple_s
+a: Fill in: The meeting ___ (start) at 9 AM. | =starts | The meeting số ít → starts. | present_simple_s
+write: Viết 4 câu mô tả quy trình làm việc của team bạn (ai làm gì, khi nào), chú ý -s/-es.
+v: daily meeting | họp hằng ngày | We hold a daily meeting at 9 AM.
+v: release | bản phát hành / phát hành | The QA team tests every release.
+v: code review | review mã nguồn | Our developers do code reviews every day.
+v: phase | giai đoạn | The project has two phases.
+v: weekly report | báo cáo tuần | The client wants a weekly report.
+
+@lesson P1-03b
+title: Trạng từ tần suất: always, usually, sometimes, never
+formula: always (100%) > usually > often > sometimes > rarely > never (0%)\nVị trí: trước động từ thường, sau to be\nWe usually deploy... / The build is always green.
+theory:
+Trạng từ tần suất cho biết **bao lâu một lần**, rất hay dùng khi mô tả quy trình dự án.
+- **always** luôn luôn · **usually** thường · **often** hay · **sometimes** thỉnh thoảng · **rarely** hiếm khi · **never** không bao giờ
+**Vị trí:**
+- **Trước động từ thường**: *We **usually** deploy on Friday.*
+- **Sau to be**: *The client **is always** on time.*
+**never** đã mang nghĩa phủ định, không dùng thêm not: ~~We don't never~~ → *We **never** skip testing.*
+Cụm chỉ tần suất đặt **cuối câu**: every day, once a week, twice a month.
+ex: We usually deploy on Friday afternoon. | Chúng tôi thường deploy chiều thứ Sáu.
+ex: The client is always on time. | Khách hàng luôn đúng giờ.
+ex: Our team never skips code review. | Team chúng tôi không bao giờ bỏ review code.
+ex: The build sometimes fails on Monday. | Build thỉnh thoảng lỗi vào thứ Hai.
+ex: We have a retrospective once a sprint. | Mỗi sprint chúng tôi có một buổi retrospective.
+ex: I rarely work on weekends. | Tôi hiếm khi làm cuối tuần.
+q: Choose the correct sentence. | We deploy usually on Friday. | *We usually deploy on Friday. | Usually we deploys on Friday. | Trạng từ tần suất đứng trước động từ thường. | adverb_freq
+q: Choose the correct sentence. | The client always is on time. | *The client is always on time. | The client is on time always. | Trạng từ tần suất đứng sau to be. | adverb_freq
+q: We ___ skip testing. It is our rule. | sometimes | *never | often | Quy tắc là luôn test → never skip. | adverb_freq
+q: The build fails once a month. It ___ fails. | always | *rarely | usually | Một lần mỗi tháng = hiếm khi. | adverb_freq
+q: Choose the correct sentence. | We don't never work late. | *We never work late. | We not never work late. | never đã là phủ định, không dùng thêm don't. | adverb_freq
+q: She checks email every morning. She ___ checks email in the morning. | *always | never | rarely | every morning = luôn luôn. | adverb_freq
+q: The tester ___ finds bugs in the payment page. | find usually | *usually finds | usually find | Trạng từ trước động từ; ngôi 3 số ít → finds. | present_simple_s
+q: We have a sprint review ___ . | every two weeks always | *every two weeks | two weeks every | Cụm tần suất đặt cuối câu. | adverb_freq
+q: Fill in: The server is down maybe once a year. It is ___ down. (hiếm khi) | =rarely | hiếm khi = rarely. | adverb_freq
+q: Fill in: The client ___ (sometimes / change) the requirements. | =sometimes changes | Trạng từ trước động từ; The client số ít → changes. | adverb_freq
+a: Choose the correct sentence. | I check always the logs. | *I always check the logs. | I check the logs always is. | Trạng từ trước động từ thường. | adverb_freq
+a: Choose the correct sentence. | Our PM late is never. | *Our PM is never late. | Our PM never is late. | Sau to be. | adverb_freq
+a: The team ___ works overtime. Maybe 2 times a year. | always | *rarely | usually | 2 lần/năm = hiếm khi. | adverb_freq
+a: We test every feature before release. We ___ test before release. | sometimes | *always | never | every feature = luôn luôn. | adverb_freq
+a: Fill in: The client ___ (usually / reply) within one day. | =usually replies | Trạng từ trước động từ; reply → replies. | adverb_freq
+write: Viết 4 câu về thói quen của team (always/usually/sometimes/never).
+v: deploy | triển khai lên môi trường | We usually deploy on Friday.
+v: skip | bỏ qua | We never skip code review.
+v: retrospective | buổi nhìn lại sprint | We have a retrospective once a sprint.
+v: on time | đúng giờ | The client is always on time.
+v: fail | lỗi, thất bại | The build sometimes fails.
+
+@lesson P1-03c
+title: Luyện tổng hợp: mô tả quy trình làm việc của team
+formula: Ai + làm gì (V / V-s) + khi nào / bao lâu một lần\nThe team holds a sprint planning every two weeks.
+theory:
+Bài này tổng hợp **to be + hiện tại đơn + trạng từ tần suất** để mô tả quy trình Scrum của một team.
+Cách viết một mô tả quy trình rõ ràng:
+- Đi theo thứ tự thời gian: **First**, ... **Then**, ... **After that**, ... **Finally**, ...
+- Mỗi câu một hành động, một người chịu trách nhiệm.
+- Kiểm tra **-s/-es** với mọi chủ ngữ số ít (the PM, the team, the client, the QA team).
+Đoạn mẫu:
+*Our team works in two-week sprints. First, the PM and the team **hold** a sprint planning. Then the developers **write** code and the tester **checks** each ticket. The BrSE **sends** a report to the client every Friday. Finally, we **have** a retrospective.*
+ex: Our team works in two-week sprints. | Team làm việc theo sprint 2 tuần.
+ex: First, we hold a sprint planning. | Đầu tiên, chúng tôi họp lập kế hoạch sprint.
+ex: Then the developers write code. | Sau đó lập trình viên viết code.
+ex: The tester checks each ticket. | Tester kiểm tra từng ticket.
+ex: The BrSE sends a report every Friday. | BrSE gửi báo cáo mỗi thứ Sáu.
+ex: Finally, we have a retrospective. | Cuối cùng, chúng tôi họp retrospective.
+q: Our team ___ in two-week sprints. | work | *works | working | Our team số ít → works. | present_simple_s
+q: ___ , we hold a sprint planning. Then we start coding. | Finally | *First | After | Bước đầu tiên → First. | vocab_pm
+q: The tester ___ each ticket before release. | check | *checks | is check | The tester số ít → checks. | present_simple_s
+q: The developers ___ code reviews before merging. | does | *do | is do | The developers số nhiều → do. | present_simple_s
+q: The BrSE ___ Japanese very well. | speak | *speaks | is speak | Ngôi 3 số ít → speaks. | present_simple_s
+q: We ___ a retrospective at the end of every sprint. | has | *have | are have | We → have. | present_simple_s
+q: The client ___ in Tokyo. | are | *is | am | The client → is. | to_be
+q: Choose the correct sentence. | The PM sends always the report. | *The PM always sends the report. | The PM always send the report. | Trạng từ trước động từ, PM số ít → sends. | adverb_freq
+q: Fill in: The QA team ___ (test) every feature on staging. | =tests | The QA team số ít → tests. | present_simple_s
+q: Fill in: There ___ five developers in my team. | =are | five developers số nhiều → are. | there_be
+a: The PM ___ the meeting minutes. | write | *writes | writting | Ngôi 3 số ít → writes. | present_simple_s
+a: Our sprints ___ two weeks long. | is | *are | am | Our sprints số nhiều → are. | to_be
+a: ___ , we deploy to production. That is the last step. | First | *Finally | Then | Bước cuối → Finally. | vocab_pm
+a: The team leader ___ the pull requests. | approve | *approves | approving | Ngôi 3 số ít → approves. | present_simple_s
+a: Fill in: The client ___ (usually / join) the sprint review. | =usually joins | Trạng từ trước động từ; client số ít → joins. | adverb_freq
+write: Viết một đoạn 5–6 câu mô tả quy trình một sprint của team bạn, dùng First/Then/After that/Finally.
+v: sprint planning | họp lập kế hoạch sprint | First, we hold a sprint planning.
+v: ticket | phiếu công việc | The tester checks each ticket.
+v: staging | môi trường staging | The QA team tests every feature on staging.
+v: production | môi trường thật (production) | We deploy to production.
+v: meeting minutes | biên bản họp | The PM writes the meeting minutes.
+
+@lesson P1-04a
+title: Phủ định hiện tại đơn: don't / doesn't
+formula: I / You / We / They + don't + V\nHe / She / It / danh từ số ít + doesn't + V (nguyên mẫu)
+theory:
+Với **động từ thường** ở hiện tại đơn, phủ định dùng trợ động từ **do/does + not**.
+- I, you, we, they, danh từ số nhiều → **don't** + V
+- he, she, it, danh từ số ít → **doesn't** + V
+Lỗi rất hay gặp: khi đã có **doesn't** thì động từ chính **trở về nguyên mẫu**, không thêm -s nữa.
+- ~~The client doesn't wants~~ → *The client doesn't **want** this feature.*
+Không dùng don't/doesn't với **to be**: ~~The server doesn't stable~~ → *The server **isn't** stable.*
+ex: The client doesn't need this feature. | Khách hàng không cần tính năng này.
+ex: We don't work on Saturdays. | Chúng tôi không làm thứ Bảy.
+ex: The API doesn't return an error code. | API không trả về mã lỗi.
+ex: Our testers don't use automation tools yet. | Tester của chúng tôi chưa dùng công cụ tự động.
+ex: This module doesn't have unit tests. | Module này không có unit test.
+ex: I don't understand this requirement. | Tôi không hiểu yêu cầu này.
+q: The client ___ want a mobile version. | don't | *doesn't | isn't | The client số ít → doesn't. | do_does
+q: We ___ deploy on Fridays. | doesn't | *don't | aren't | We → don't. | do_does
+q: The system doesn't ___ Japanese input. | supports | *support | supporting | Sau doesn't dùng V nguyên mẫu. | do_does
+q: Choose the correct sentence. | The server doesn't stable. | *The server isn't stable. | The server don't stable. | stable là tính từ → dùng to be (isn't), không dùng doesn't. | to_be
+q: My team ___ use Jira. We use Backlog. | doesn't uses | *doesn't use | don't use | My team số ít → doesn't + V nguyên mẫu. | do_does
+q: The developers ___ like long meetings. | doesn't | *don't | isn't | The developers số nhiều → don't. | do_does
+q: This page ___ load on Safari. | don't | *doesn't | isn't | This page số ít → doesn't. | do_does
+q: Choose the correct sentence. | I doesn't understand. | *I don't understand. | I not understand. | I → don't. | do_does
+q: Fill in: The tester ___ (not / have) access to production. | =doesn't have / does not have | Ngôi 3 số ít → doesn't + have. | do_does
+q: Fill in: We ___ (not / know) the root cause yet. | =don't know / do not know | We → don't + know. | do_does
+a: The app ___ work offline. | don't | *doesn't | isn't | The app số ít → doesn't. | do_does
+a: Our clients ___ read long emails. | doesn't | *don't | aren't | Our clients số nhiều → don't. | do_does
+a: The script doesn't ___ on Windows. | runs | *run | running | Sau doesn't dùng V nguyên mẫu. | do_does
+a: Choose the correct sentence. | The report isn't include costs. | *The report doesn't include costs. | The report don't include costs. | include là động từ thường → doesn't + include. | do_does
+a: Fill in: She ___ (not / attend) the daily meeting on Monday. | =doesn't attend / does not attend | Ngôi 3 số ít → doesn't + attend. | do_does
+write: Viết 3 câu phủ định về những gì team/khách hàng KHÔNG làm hoặc KHÔNG cần.
+v: support | hỗ trợ | The system doesn't support Japanese input.
+v: access | quyền truy cập | The tester doesn't have access to production.
+v: root cause | nguyên nhân gốc | We don't know the root cause yet.
+v: unit test | kiểm thử đơn vị | This module doesn't have unit tests.
+v: automation tool | công cụ tự động hoá | Our testers don't use automation tools yet.
+
+@lesson P1-04b
+title: Câu hỏi hiện tại đơn: Do / Does và Wh-
+formula: Yes/No: Do / Does + S + V?\nWh-: What / When / Where / Who / How + do / does + S + V?\nTrả lời ngắn: Yes, it does. / No, they don't.
+theory:
+**Câu hỏi Yes/No:** đặt **Do/Does** lên đầu, động từ chính về **nguyên mẫu**.
+- *Does the client **need** a demo?* (không phải ~~needs~~)
+**Câu hỏi có từ để hỏi:** Wh- + do/does + S + V?
+- **What** do you need? · **When** does the sprint start? · **Where** do we store the logs? · **How** does the system work? · **How often** do you deploy?
+**Ngoại lệ:** khi **Who/What làm chủ ngữ** thì không dùng do/does: *Who **approves** the pull requests?* (không phải ~~Who does approve~~)
+Trả lời ngắn: Yes, he **does**. / No, we **don't**.
+ex: Does the client need a demo? – Yes, he does. | Khách hàng có cần demo không? – Có.
+ex: Do you use Scrum? – No, we don't. | Các bạn có dùng Scrum không? – Không.
+ex: When does the sprint start? | Khi nào sprint bắt đầu?
+ex: Where do we store the logs? | Chúng ta lưu log ở đâu?
+ex: How often do you deploy? | Bao lâu các bạn deploy một lần?
+ex: Who approves the pull requests? | Ai duyệt pull request?
+q: ___ the tester work on weekends? | Do | *Does | Is | the tester số ít → Does. | do_does
+q: Does the API ___ XML? | returns | *return | returning | Sau Does dùng V nguyên mẫu. | do_does
+q: ___ you use GitHub or GitLab? | Does | *Do | Are | you → Do. | do_does
+q: Do the developers write unit tests? – Yes, ___ . | they does | *they do | they are | they → do. | do_does
+q: ___ does the meeting start? – At 9 AM. | Where | *When | Who | Hỏi thời gian → When. | question_word
+q: ___ do you deploy? – Twice a week. | How | *How often | When often | Hỏi tần suất → How often. | question_word
+q: Who ___ the pull requests? | does approve | *approves | approve | Who là chủ ngữ → không dùng does; động từ chia ngôi 3 số ít. | do_does
+q: Choose the correct question. | What you need from us? | *What do you need from us? | What does you need from us? | Wh- + do + you + V. | do_does
+q: Fill in: ___ the client speak English? | =Does | the client số ít → Does. | do_does
+q: Fill in: Where ___ we store the backups? | =do | we → do. | do_does
+a: ___ your team use Docker? | Do | *Does | Is | your team số ít → Does. | do_does
+a: Does the system ___ two-factor login? | supports | *support | supported | Sau Does dùng V nguyên mẫu. | do_does
+a: ___ do you write the weekly report? – On Friday. | Where | *When | What | Hỏi thời gian → When. | question_word
+a: Does the BrSE join the meeting? – No, ___ . | he don't | *he doesn't | he isn't | he → doesn't. | do_does
+a: Fill in: How ___ the deployment process work? | =does | the deployment process số ít → does. | do_does
+write: Viết 4 câu hỏi bạn muốn hỏi khách hàng ở buổi kick-off (dùng Do/Does và Wh-).
+v: store | lưu trữ | Where do we store the logs?
+v: approve | phê duyệt | Who approves the pull requests?
+v: pull request | yêu cầu merge code | Who approves the pull requests?
+v: backup | bản sao lưu | Where do we store the backups?
+v: kick-off meeting | họp khởi động dự án | We ask many questions at the kick-off meeting.

@@ -1,0 +1,258 @@
+{
+ "id": "P1-01a",
+ "phase": "P1",
+ "topic": "P1-01",
+ "title": "Động từ to be: câu khẳng định",
+ "type": "lesson",
+ "theory_md": "## 1. to be là gì?\n**to be** là động từ đặc biệt nhất trong tiếng Anh, mang nghĩa **\"là\", \"thì\", \"ở\"** tuỳ ngữ cảnh. Ở thì hiện tại, to be có **3 dạng**: **am, is, are**.\nto be dùng để nói về:\n- **Danh tính, nghề nghiệp**: *I **am** a project manager.* (Tôi là quản lý dự án)\n- **Tính chất, trạng thái** (đi với tính từ): *The server **is** slow.* (Server chậm)\n- **Vị trí** (đi với giới từ): *We **are** in the meeting room.* (Chúng tôi ở phòng họp)\n- **Tuổi, số lượng, thời gian**: *The project **is** six months long.*\n\n## 2. Bảng chia động từ to be\n| Chủ ngữ | to be | Rút gọn | Ví dụ |\n|---|---|---|---|\n| I | am | I'm | I'm the PM. |\n| He / She / It | is | he's / she's / it's | She's a tester. |\n| Một người, một vật (the client, the server, Lan) | is | the client's | The client is in Tokyo. |\n| You (bạn / các bạn) | are | you're | You're right. |\n| We / They | are | we're / they're | We're ready. |\n| Nhiều người, nhiều vật (the developers, the bugs) | are | (không rút gọn) | The bugs are critical. |\n\n## 3. Cách chọn am / is / are\n1. Xác định **chủ ngữ** của câu (ai / cái gì).\n2. Là **I** → am.\n3. Là **một** người/vật, hoặc he/she/it → is.\n4. Là **you**, hoặc **nhiều** người/vật, hoặc we/they → are.\n\nVí dụ phân tích: *The **developers** ___ ready.* → developers có -s, là số nhiều → **are**.\n\n## 4. Điểm khác biệt lớn với tiếng Việt\nTiếng Việt nói \"Server **chậm**\", \"Khách hàng **bận**\" mà không cần động từ. Tiếng Anh **bắt buộc** phải có to be giữa chủ ngữ và tính từ.\n| Sai (dịch từng chữ) | Đúng | Giải thích |\n|---|---|---|\n| The server slow. | The server **is** slow. | Trước tính từ phải có to be. |\n| The client busy today. | The client **is** busy today. | busy là tính từ. |\n| We ready. | We **are** ready. | We đi với are. |\n| Minh and Lan is developers. | Minh and Lan **are** developers. | Hai người = số nhiều. |\n\n## 5. Trường hợp đặc biệt hay gặp trong công việc\n- **Danh từ tập thể** như *team, company, client* thường xem là **số ít**: *The team **is** ready.*\n- **Tên công cụ, hệ thống**: *GitHub **is** our main tool.*\n- **Danh từ không đếm được** (data, information, feedback): dùng **is**: *The data **is** wrong.*\n- **There is / There are** dùng để nói \"có\" (học ở P1-06).\n\n> Mẹo: trong email trang trọng nên viết đầy đủ \"I am\", \"It is\". Khi chat Slack/Teams thì viết rút gọn \"I'm\", \"it's\" cho tự nhiên.\n\n## 6. Áp dụng trong công việc PM\n- Giới thiệu bản thân trong buổi kick-off: *Hello, I **am** Phuong. I **am** the project manager of this project.*\n- Báo trạng thái: *The staging server **is** ready. The test cases **are** in the shared folder.*\n- Trả lời khách hàng: *We **are** sorry for the delay.*\n",
+ "formula": "I + am\nHe / She / It / danh từ số ít + is\nYou / We / They / danh từ số nhiều + are",
+ "examples": [
+  {
+   "en": "I am the project manager.",
+   "vi": "Tôi là quản lý dự án."
+  },
+  {
+   "en": "The server is slow today.",
+   "vi": "Hôm nay server chạy chậm."
+  },
+  {
+   "en": "We are in the meeting room.",
+   "vi": "Chúng tôi đang ở phòng họp."
+  },
+  {
+   "en": "The developers are ready for the demo.",
+   "vi": "Các lập trình viên đã sẵn sàng cho buổi demo."
+  },
+  {
+   "en": "It's a critical bug.",
+   "vi": "Đó là một lỗi nghiêm trọng."
+  },
+  {
+   "en": "The team is very busy this week.",
+   "vi": "Tuần này team rất bận."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "I ___ a project manager.",
+   "explain_vi": "I luôn đi với am.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 0,
+   "id": "P1-01a-q1"
+  },
+  {
+   "question": "The client ___ from Japan.",
+   "explain_vi": "The client là một người (số ít) → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": 2,
+   "id": "P1-01a-q2"
+  },
+  {
+   "question": "We ___ ready for the release.",
+   "explain_vi": "We → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": 1,
+   "id": "P1-01a-q3"
+  },
+  {
+   "question": "The tester ___ very careful.",
+   "explain_vi": "The tester là số ít → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "id": "P1-01a-q4"
+  },
+  {
+   "question": "The bugs ___ in the payment module.",
+   "explain_vi": "The bugs là số nhiều → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": 0,
+   "id": "P1-01a-q5"
+  },
+  {
+   "question": "The team ___ ready.",
+   "explain_vi": "team là một tập thể, xem là số ít → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 2,
+   "id": "P1-01a-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Trước tính từ/trạng thái (down) phải có to be; server số ít → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "The server down.",
+    "The server are down.",
+    "The server is down."
+   ],
+   "answer": 2,
+   "id": "P1-01a-q7"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Hai người (Minh and Lan) là số nhiều → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "Minh and Lan is developers.",
+    "Minh and Lan are developers.",
+    "Minh and Lan am developers."
+   ],
+   "answer": 1,
+   "id": "P1-01a-q8"
+  },
+  {
+   "question": "___ is our new BrSE. He speaks Japanese.",
+   "explain_vi": "Câu sau dùng He → người đàn ông → He.",
+   "errorType": "pronoun",
+   "kind": "single_choice",
+   "options": [
+    "They",
+    "She",
+    "He"
+   ],
+   "answer": 2,
+   "id": "P1-01a-q9"
+  },
+  {
+   "question": "Fill in: They ___ in Hanoi office.",
+   "explain_vi": "They → are.",
+   "errorType": "to_be",
+   "kind": "fill_blank",
+   "answers": [
+    "are",
+    "'re"
+   ],
+   "id": "P1-01a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "You ___ the team leader.",
+   "explain_vi": "You luôn đi với are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": 1,
+   "id": "P1-01a-a1"
+  },
+  {
+   "question": "The API ___ very fast.",
+   "explain_vi": "The API số ít → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "id": "P1-01a-a2"
+  },
+  {
+   "question": "My colleagues ___ friendly.",
+   "explain_vi": "My colleagues số nhiều → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": 0,
+   "id": "P1-01a-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Cần to be; deadline số ít → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "The deadline are next Friday.",
+    "The deadline next Friday.",
+    "The deadline is next Friday."
+   ],
+   "answer": 2,
+   "id": "P1-01a-a4"
+  },
+  {
+   "question": "Fill in: I ___ busy now.",
+   "explain_vi": "I → am.",
+   "errorType": "to_be",
+   "kind": "fill_blank",
+   "answers": [
+    "am",
+    "'m"
+   ],
+   "id": "P1-01a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu giới thiệu: bạn là ai, team của bạn, dự án của bạn (dùng am/is/are).",
+ "vocab": [
+  {
+   "en": "project manager",
+   "vi": "quản lý dự án",
+   "example": "I am the project manager."
+  },
+  {
+   "en": "client",
+   "vi": "khách hàng",
+   "example": "The client is from Japan."
+  },
+  {
+   "en": "team leader",
+   "vi": "trưởng nhóm",
+   "example": "She is the team leader."
+  },
+  {
+   "en": "ready",
+   "vi": "sẵn sàng",
+   "example": "We are ready for the demo."
+  },
+  {
+   "en": "busy",
+   "vi": "bận",
+   "example": "The team is busy this week."
+  }
+ ]
+}

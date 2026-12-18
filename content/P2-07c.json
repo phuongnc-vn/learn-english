@@ -1,0 +1,253 @@
+{
+ "id": "P2-07c",
+ "phase": "P2",
+ "topic": "P2-07",
+ "title": "Giới từ + V-ing",
+ "type": "lesson",
+ "theory_md": "## 1. Quy tắc: sau giới từ là V-ing\nSau **giới từ** (about, for, of, in, on, without, before, after, by, at...), động từ **luôn** ở dạng **V-ing**.\n*Thank you **for sending** the report.*\n\n## 2. Các cụm hay dùng\n| Cụm | Nghĩa | Ví dụ |\n|---|---|---|\n| thank you for + V-ing | cảm ơn vì | Thank you for joining the meeting. |\n| be interested in + V-ing | quan tâm | We are interested in using AI tools. |\n| be responsible for + V-ing | chịu trách nhiệm | Lan is responsible for testing. |\n| be good at + V-ing | giỏi | He is good at solving problems. |\n| before / after + V-ing | trước / sau khi | Please test it before merging. |\n| without + V-ing | mà không | Don't deploy without testing. |\n| by + V-ing | bằng cách | We saved time by automating the test. |\n| instead of + V-ing | thay vì | Use Teams instead of sending emails. |\n| think about + V-ing | nghĩ về | We are thinking about changing the tool. |\n\n## 3. Trường hợp đặc biệt: \"to\" là giới từ\nTrong một số cụm, **to** là **giới từ**, không phải \"to V\", nên sau nó dùng **V-ing**:\n| Cụm | Ví dụ |\n|---|---|\n| look forward to + V-ing | I look forward to **hearing** from you. |\n| be used to + V-ing | I am used to **working** with Japanese clients. |\n| object to + V-ing | The client objected to **changing** the design. |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Thank you for send the report. | Thank you for **sending**... | Sau for dùng V-ing. |\n| I look forward to hear from you. | I look forward to **hearing**... | to là giới từ. |\n| Test it before merge. | Test it before **merging**. | Sau before dùng V-ing. |\n| He is responsible for test. | He is responsible for **testing**. | Sau for dùng V-ing. |\n\n> Mẹo: câu kết email **I look forward to hearing from you.** là câu chuẩn nhất. Học thuộc nguyên câu để không bao giờ viết sai.\n\n## 5. Áp dụng trong công việc PM\n- Mở email: *Thank you **for confirming** the schedule.*\n- Kết email: *I look forward to **receiving** your feedback.*\n- Phân công: *Minh is responsible **for deploying** the hotfix.*\n- Quy định: *Please do not merge **without getting** approval.*\n",
+ "formula": "Giới từ (about, for, of, in, on, without, before, after, by) + V-ing\nThank you for sending the report.\nlook forward to + V-ing · be used to + V-ing",
+ "examples": [
+  {
+   "en": "Thank you for sending the report.",
+   "vi": "Cảm ơn bạn đã gửi báo cáo."
+  },
+  {
+   "en": "I look forward to hearing from you.",
+   "vi": "Mong sớm nhận phản hồi của bạn."
+  },
+  {
+   "en": "Please read the spec before starting the task.",
+   "vi": "Hãy đọc đặc tả trước khi làm task."
+  },
+  {
+   "en": "We improved the speed by adding a cache.",
+   "vi": "Chúng tôi tăng tốc độ bằng cách thêm cache."
+  },
+  {
+   "en": "The team is used to working with Japanese clients.",
+   "vi": "Team đã quen làm với khách Nhật."
+  },
+  {
+   "en": "We are interested in using your API.",
+   "vi": "Chúng tôi quan tâm đến việc dùng API của các bạn."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Thank you for ___ the meeting.",
+   "explain_vi": "for + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "to join",
+    "joining",
+    "join"
+   ],
+   "answer": 1,
+   "id": "P2-07c-q1"
+  },
+  {
+   "question": "I look forward to ___ from you.",
+   "explain_vi": "look forward to + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "hear",
+    "hearing",
+    "heard"
+   ],
+   "answer": 1,
+   "id": "P2-07c-q2"
+  },
+  {
+   "question": "Please test it before ___ .",
+   "explain_vi": "before + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "merge",
+    "to merge",
+    "merging"
+   ],
+   "answer": 2,
+   "id": "P2-07c-q3"
+  },
+  {
+   "question": "We reduced the cost by ___ open-source tools.",
+   "explain_vi": "by + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "to use",
+    "using",
+    "use"
+   ],
+   "answer": 1,
+   "id": "P2-07c-q4"
+  },
+  {
+   "question": "The team is used to ___ overtime.",
+   "explain_vi": "be used to + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "worked",
+    "working",
+    "work"
+   ],
+   "answer": 1,
+   "id": "P2-07c-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "look forward to + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "I look forward to meeting you.",
+    "I look forward to meet you.",
+    "I look forward meet you."
+   ],
+   "answer": 0,
+   "id": "P2-07c-q6"
+  },
+  {
+   "question": "He deployed the code without ___ it.",
+   "explain_vi": "without + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "test",
+    "to test",
+    "testing"
+   ],
+   "answer": 2,
+   "id": "P2-07c-q7"
+  },
+  {
+   "question": "We are interested in ___ a long-term contract.",
+   "explain_vi": "in + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "sign",
+    "to sign",
+    "signing"
+   ],
+   "answer": 2,
+   "id": "P2-07c-q8"
+  },
+  {
+   "question": "Fill in: Thank you for ___ (reply) so quickly.",
+   "explain_vi": "for + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "fill_blank",
+   "answers": [
+    "replying"
+   ],
+   "id": "P2-07c-q9"
+  },
+  {
+   "question": "Fill in: After ___ (finish) the test, please update the ticket.",
+   "explain_vi": "after + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "fill_blank",
+   "answers": [
+    "finishing"
+   ],
+   "id": "P2-07c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We are thinking about ___ the framework.",
+   "explain_vi": "about + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "to change",
+    "change",
+    "changing"
+   ],
+   "answer": 2,
+   "id": "P2-07c-a1"
+  },
+  {
+   "question": "I look forward to ___ with you.",
+   "explain_vi": "look forward to + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "worked",
+    "work",
+    "working"
+   ],
+   "answer": 2,
+   "id": "P2-07c-a2"
+  },
+  {
+   "question": "She is good at ___ problems.",
+   "explain_vi": "at + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "to solve",
+    "solving",
+    "solve"
+   ],
+   "answer": 1,
+   "id": "P2-07c-a3"
+  },
+  {
+   "question": "We fixed the bug by ___ the library.",
+   "explain_vi": "by + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "update",
+    "to update",
+    "updating"
+   ],
+   "answer": 2,
+   "id": "P2-07c-a4"
+  },
+  {
+   "question": "Fill in: Thank you for ___ (approve) the change request.",
+   "explain_vi": "for + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "fill_blank",
+   "answers": [
+    "approving"
+   ],
+   "id": "P2-07c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết phần kết email 2–3 câu: cảm ơn (Thank you for + V-ing) và mong phản hồi (I look forward to + V-ing).",
+ "vocab": [
+  {
+   "en": "look forward to",
+   "vi": "mong đợi",
+   "example": "I look forward to hearing from you."
+  },
+  {
+   "en": "be used to",
+   "vi": "quen với",
+   "example": "The team is used to working with Japanese clients."
+  },
+  {
+   "en": "interested in",
+   "vi": "quan tâm đến",
+   "example": "We are interested in using your API."
+  },
+  {
+   "en": "cache",
+   "vi": "bộ nhớ đệm",
+   "example": "We improved the speed by adding a cache."
+  },
+  {
+   "en": "long-term",
+   "vi": "dài hạn",
+   "example": "We are interested in a long-term contract."
+  }
+ ]
+}

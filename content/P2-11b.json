@@ -1,0 +1,275 @@
+{
+ "id": "P2-11b",
+ "phase": "P2",
+ "topic": "P2-11",
+ "title": "Ôn tổng hợp P2-06 → P2-10",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu bài ôn\nBài này ôn lại kiến thức từ **P2-06 đến P2-10**: mệnh đề quan hệ, to V và V-ing, từ nối, câu tường thuật, should have / could have.\n\n## 2. Bảng tóm tắt\n| Chủ đề | Công thức | Ví dụ |\n|---|---|---|\n| who | Người + who + V | The tester who found the bug... |\n| which / that | Vật + which/that + V | The feature that you requested... |\n| whose | whose + N | The client whose system we maintain... |\n| V + to V | want, need, plan, decide, hope, agree + to V | We need to update the plan. |\n| V + V-ing | suggest, avoid, finish, consider, mind + V-ing | I suggest adding a buffer. |\n| Giới từ + V-ing | for, before, without, look forward to + V-ing | Thank you for sending it. |\n| Nguyên nhân / kết quả | because + mệnh đề / so + kết quả | We are late because the API is not ready. |\n| Tương phản | although + mệnh đề / However, + câu | Although it was hard, we finished. |\n| Bổ sung / kết luận | In addition, / Therefore, | Therefore, we recommend option B. |\n| Tường thuật câu kể | said (that) + lùi thì | He said that it was ready. |\n| Tường thuật câu hỏi | asked if / wh- + S + V | She asked when we would finish. |\n| Tường thuật yêu cầu | asked + O + (not) to V | They asked us to send it. |\n| Rút kinh nghiệm | should have / could have + V3 | We should have tested it earlier. |\n\n## 3. Lỗi tổng hợp hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The developer which wrote it | The developer **who** wrote it | Người dùng who. |\n| I suggest to add a buffer. | I suggest **adding** a buffer. | suggest + V-ing. |\n| I look forward to hear from you. | I look forward to **hearing** from you. | to là giới từ. |\n| Because it rained, so we stopped. | Because it rained, we stopped. | Chỉ dùng một từ nối. |\n| Although it was late, but we finished. | Although it was late, we finished. | Không dùng cả although và but. |\n| He said me that... | He **told** me that... | told + người. |\n| She asked when will we finish. | She asked when **we would** finish. | Không đảo ngữ. |\n| We should tested it. | We should **have tested** it. | should have + V3. |\n\n## 4. Quy trình viết email chuyên nghiệp\n1. Mở đầu: *Thank you for + V-ing* / *I would like to + V*.\n2. Thân bài: dùng **because, however, in addition, therefore** để nối ý.\n3. Kể lại ý kiến: dùng **said that / asked us to**.\n4. Kết thúc: *I look forward to hearing from you.*\n\n> Mẹo: trước khi làm bài kiểm tra cuối P2 (P2-11c), hãy chắc chắn bạn đạt từ 80% ở cả P2-11a và P2-11b, và đã xử lý hết các lỗi trong sổ lỗi.\n\n## 5. Ví dụ email hoàn chỉnh\n*Dear Mr. Tanaka,*\n*Thank you **for joining** the review meeting yesterday. As you **asked us to do**, we have updated the design. **In addition,** we fixed the issues **which** your team reported. **However,** the payment API is still delayed **because** the vendor **hasn't sent** the document. We **should have escalated** this earlier. **Therefore,** we suggest **moving** this feature to the next sprint.*\n*I look forward **to hearing** from you.*",
+ "formula": "who / which / that / whose · to V / V-ing · giới từ + V-ing · because / although / therefore · câu tường thuật · should have / could have",
+ "examples": [
+  {
+   "en": "The developer who wrote this module suggested adding a cache.",
+   "vi": "Dev viết module này đề xuất thêm cache."
+  },
+  {
+   "en": "Although we tested it, the client found a bug. Therefore, we added more test cases.",
+   "vi": "Dù đã test, khách vẫn thấy bug. Vì vậy chúng tôi thêm test case."
+  },
+  {
+   "en": "The client asked us to send a new estimate.",
+   "vi": "Khách yêu cầu gửi estimate mới."
+  },
+  {
+   "en": "We should have involved the BrSE earlier.",
+   "vi": "Đáng lẽ nên cho BrSE tham gia sớm hơn."
+  },
+  {
+   "en": "I look forward to hearing from you.",
+   "vi": "Mong nhận phản hồi của bạn."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The tester ___ found the bug is Lan.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": 1,
+   "id": "P2-11b-q1"
+  },
+  {
+   "question": "This is the tool ___ we use for CI.",
+   "explain_vi": "Vật → that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": 0,
+   "id": "P2-11b-q2"
+  },
+  {
+   "question": "The client ___ system we maintain is in Osaka.",
+   "explain_vi": "Sở hữu → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": 0,
+   "id": "P2-11b-q3"
+  },
+  {
+   "question": "We need ___ the plan.",
+   "explain_vi": "need + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "update",
+    "updating",
+    "to update"
+   ],
+   "answer": 2,
+   "id": "P2-11b-q4"
+  },
+  {
+   "question": "I suggest ___ a short call.",
+   "explain_vi": "suggest + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "to have",
+    "have",
+    "having"
+   ],
+   "answer": 2,
+   "id": "P2-11b-q5"
+  },
+  {
+   "question": "Thank you for ___ the data.",
+   "explain_vi": "for + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "send",
+    "to send",
+    "sending"
+   ],
+   "answer": 2,
+   "id": "P2-11b-q6"
+  },
+  {
+   "question": "___ the delay, the client was happy.",
+   "explain_vi": "Danh từ → Despite.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "Although",
+    "Despite",
+    "However"
+   ],
+   "answer": 1,
+   "id": "P2-11b-q7"
+  },
+  {
+   "question": "The API was late. ___ , we need two more days.",
+   "explain_vi": "Kết quả → Therefore.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Therefore",
+    "Although",
+    "However"
+   ],
+   "answer": 0,
+   "id": "P2-11b-q8"
+  },
+  {
+   "question": "\"Is the build ready?\" → He asked ___ the build was ready.",
+   "explain_vi": "Yes/No → if.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "that",
+    "if",
+    "what"
+   ],
+   "answer": 1,
+   "id": "P2-11b-q9"
+  },
+  {
+   "question": "\"Please check the logs.\" → She asked me ___ the logs.",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "to check",
+    "checking",
+    "check"
+   ],
+   "answer": 0,
+   "id": "P2-11b-q10"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ (test) it earlier. (đáng lẽ nên)",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "should have tested"
+   ],
+   "id": "P2-11b-q11"
+  },
+  {
+   "question": "Fill in: \"The spec is final.\" → The client said the spec ___ final.",
+   "explain_vi": "is → was.",
+   "errorType": "reported_statement",
+   "kind": "fill_blank",
+   "answers": [
+    "was"
+   ],
+   "id": "P2-11b-q12"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The feature ___ the client requested is ready.",
+   "explain_vi": "Vật → that/which.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": 0,
+   "id": "P2-11b-a1"
+  },
+  {
+   "question": "We decided ___ the release.",
+   "explain_vi": "decide + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "postpone",
+    "to postpone",
+    "postponing"
+   ],
+   "answer": 1,
+   "id": "P2-11b-a2"
+  },
+  {
+   "question": "The release was delayed ___ a security issue.",
+   "explain_vi": "Danh từ → due to.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "so",
+    "because",
+    "due to"
+   ],
+   "answer": 2,
+   "id": "P2-11b-a3"
+  },
+  {
+   "question": "\"When will you finish?\" → He asked when we ___ .",
+   "explain_vi": "Không đảo; will → would.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "finish would",
+    "would finish",
+    "will finish"
+   ],
+   "answer": 1,
+   "id": "P2-11b-a4"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ (finish) earlier if we had had the data.",
+   "explain_vi": "could have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "could have finished"
+   ],
+   "id": "P2-11b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết email 5 câu cho khách: cảm ơn (for + V-ing), kể lại yêu cầu của họ (asked us to), giải thích (because/although), đề xuất (suggest + V-ing), kết thư (look forward to).",
+ "vocab": [
+  {
+   "en": "maintain",
+   "vi": "bảo trì",
+   "example": "We maintain the client's system."
+  },
+  {
+   "en": "postpone",
+   "vi": "hoãn",
+   "example": "We decided to postpone the release."
+  },
+  {
+   "en": "security issue",
+   "vi": "vấn đề bảo mật",
+   "example": "The release was delayed due to a security issue."
+  },
+  {
+   "en": "involve",
+   "vi": "cho tham gia",
+   "example": "We should have involved the BrSE earlier."
+  },
+  {
+   "en": "estimate",
+   "vi": "bản ước lượng",
+   "example": "The client asked us to send a new estimate."
+  }
+ ]
+}

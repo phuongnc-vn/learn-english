@@ -1,0 +1,254 @@
+{
+ "id": "P2-02b",
+ "phase": "P2",
+ "topic": "P2-02",
+ "title": "Hiện tại hoàn thành và quá khứ đơn trong báo cáo tuần",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu\nBáo cáo tuần chuyên nghiệp thường kết hợp **cả hai thì** theo quy luật: câu **tổng kết** dùng hiện tại hoàn thành, câu **chi tiết có ngày** dùng quá khứ đơn.\n\n## 2. Quy luật \"tổng → chi tiết\"\n| Vai trò câu | Thì | Ví dụ |\n|---|---|---|\n| Tổng kết, kết quả đến nay | have/has + V3 | We **have completed** sprint 5. |\n| Chi tiết: khi nào, thế nào | V2 | We **demoed** it to the client **on Friday**. |\n| Tổng kết số liệu | have/has + V3 | QA **has found** 12 bugs so far. |\n| Chi tiết sự việc | V2 | They **found** 3 critical bugs **on Tuesday**. |\n\n## 3. Ví dụ đoạn báo cáo\n*We **have completed** the API integration. We **finished** the last endpoint **on Wednesday** and **ran** the regression test **on Thursday**. So far, we **have fixed** 18 bugs. The client **approved** the UI design **last Monday**.*\n\n## 4. Lỗi hay gặp trong báo cáo\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We have demoed it on Friday. | We **demoed** it on Friday. | Có ngày → quá khứ đơn. |\n| So far we fixed 18 bugs. | So far we **have fixed** 18 bugs. | so far → hiện tại hoàn thành. |\n| The client has approved it last week. | The client **approved** it last week. | last week → quá khứ đơn. |\n\n## 5. Mẫu câu theo mục báo cáo\n| Mục | Câu mẫu |\n|---|---|\n| Achievements | We have completed... / We have delivered... |\n| Details | On Monday, we released... / On Wednesday, the client confirmed... |\n| Issues | We haven't received... yet. The server went down on Tuesday. |\n| Next steps | Next week, we will... |\n\n> Mẹo: khi đọc lại báo cáo, gạch chân mọi từ chỉ thời gian. Nếu có ngày cụ thể mà động từ là have + V3, hãy sửa thành V2.\n\n## 6. Áp dụng trong công việc PM\n- Weekly report gửi khách hàng Nhật thường có mục \"今週の実績\" (kết quả tuần này): mở đầu bằng *We have completed...* rồi liệt kê chi tiết bằng quá khứ đơn có ngày.\n",
+ "formula": "Tổng kết đến nay: have / has + V3\nChi tiết sự việc có ngày: V2 (quá khứ đơn)\nWe have completed sprint 5. We demoed it on Friday.",
+ "examples": [
+  {
+   "en": "We have completed sprint 5.",
+   "vi": "Chúng tôi đã hoàn thành sprint 5."
+  },
+  {
+   "en": "We demoed the new features on Friday.",
+   "vi": "Chúng tôi đã demo tính năng mới vào thứ Sáu."
+  },
+  {
+   "en": "There has been an incident this week.",
+   "vi": "Tuần này đã có một sự cố."
+  },
+  {
+   "en": "The database stopped at 3 AM on Tuesday.",
+   "vi": "Database ngừng lúc 3 giờ sáng thứ Ba."
+  },
+  {
+   "en": "We restarted it and the service came back at 3:40 AM.",
+   "vi": "Chúng tôi khởi động lại và dịch vụ trở lại lúc 3:40."
+  },
+  {
+   "en": "Since then, we have added more monitoring.",
+   "vi": "Từ đó đến nay chúng tôi đã thêm giám sát."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "\"We ___ sprint 6. Here is the summary.\"",
+   "explain_vi": "Tổng kết, không mốc → have completed.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "completed last",
+    "complete",
+    "have completed"
+   ],
+   "answer": 2,
+   "id": "P2-02b-q1"
+  },
+  {
+   "question": "\"We ___ it to the client on Thursday.\"",
+   "explain_vi": "on Thursday → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "have demoed",
+    "demo",
+    "demoed"
+   ],
+   "answer": 2,
+   "id": "P2-02b-q2"
+  },
+  {
+   "question": "\"There ___ two incidents this month.\"",
+   "explain_vi": "this month (chưa hết) → have been.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "were last",
+    "are",
+    "have been"
+   ],
+   "answer": 2,
+   "id": "P2-02b-q3"
+  },
+  {
+   "question": "\"The server ___ at 2 AM on Sunday.\"",
+   "explain_vi": "Mốc cụ thể → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "has stopped",
+    "stopped",
+    "stops"
+   ],
+   "answer": 1,
+   "id": "P2-02b-q4"
+  },
+  {
+   "question": "\"We ___ the server and it ___ normally.\"",
+   "explain_vi": "Chuỗi sự việc quá khứ → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "restarted / worked",
+    "restart / works",
+    "have restarted / worked"
+   ],
+   "answer": 0,
+   "id": "P2-02b-q5"
+  },
+  {
+   "question": "\"Since then, we ___ monitoring alerts.\"",
+   "explain_vi": "Since then (đến nay) → have added.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "add",
+    "have added",
+    "added"
+   ],
+   "answer": 1,
+   "id": "P2-02b-q6"
+  },
+  {
+   "question": "\"The client ___ positive feedback after the demo yesterday.\"",
+   "explain_vi": "yesterday → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "gave",
+    "gives",
+    "has given"
+   ],
+   "answer": 0,
+   "id": "P2-02b-q7"
+  },
+  {
+   "question": "\"So far, no other users ___ the problem.\"",
+   "explain_vi": "So far → have reported.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "have reported",
+    "report",
+    "reported"
+   ],
+   "answer": 0,
+   "id": "P2-02b-q8"
+  },
+  {
+   "question": "Fill in: \"We ___ (find) the root cause on Wednesday.\"",
+   "explain_vi": "on Wednesday → found.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "found"
+   ],
+   "id": "P2-02b-q9"
+  },
+  {
+   "question": "Fill in: \"The issue ___ ___ (not / happen) again since Wednesday.\"",
+   "explain_vi": "since → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "hasn't happened",
+    "has not happened"
+   ],
+   "id": "P2-02b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "\"We ___ 12 user stories in this sprint.\"",
+   "explain_vi": "Sprint đang tổng kết → have finished.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "finished last",
+    "have finished",
+    "finish"
+   ],
+   "answer": 1,
+   "id": "P2-02b-a1"
+  },
+  {
+   "question": "\"The tester ___ a security bug on May 3.\"",
+   "explain_vi": "Ngày cụ thể → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "reports",
+    "reported",
+    "has reported"
+   ],
+   "answer": 1,
+   "id": "P2-02b-a2"
+  },
+  {
+   "question": "\"We ___ a hotfix the same day.\"",
+   "explain_vi": "Chuỗi sự việc có mốc → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "released",
+    "have released",
+    "release"
+   ],
+   "answer": 0,
+   "id": "P2-02b-a3"
+  },
+  {
+   "question": "\"Since the fix, the error rate ___ to 0.1%.\"",
+   "explain_vi": "Since → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "has dropped",
+    "drops",
+    "dropped"
+   ],
+   "answer": 0,
+   "id": "P2-02b-a4"
+  },
+  {
+   "question": "Fill in: \"We ___ (meet) the client last Tuesday to discuss the scope.\"",
+   "explain_vi": "last Tuesday → met.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "met"
+   ],
+   "id": "P2-02b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết một incident report ngắn 4–5 câu: tổng kết (hiện tại hoàn thành), diễn biến có giờ (quá khứ đơn), biện pháp từ đó đến nay (since then).",
+ "vocab": [
+  {
+   "en": "incident",
+   "vi": "sự cố",
+   "example": "There has been an incident this week."
+  },
+  {
+   "en": "summary",
+   "vi": "tóm tắt",
+   "example": "Here is the summary."
+  },
+  {
+   "en": "monitoring",
+   "vi": "giám sát",
+   "example": "We have added more monitoring."
+  },
+  {
+   "en": "alert",
+   "vi": "cảnh báo",
+   "example": "We have added monitoring alerts."
+  },
+  {
+   "en": "error rate",
+   "vi": "tỉ lệ lỗi",
+   "example": "The error rate has dropped to 0.1%."
+  }
+ ]
+}

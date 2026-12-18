@@ -1,0 +1,252 @@
+{
+ "id": "P2-06b",
+ "phase": "P2",
+ "topic": "P2-06",
+ "title": "Mệnh đề quan hệ với which / that",
+ "type": "lesson",
+ "theory_md": "## 1. which / that dùng cho vật\n- **which**: dùng cho **vật, sự việc**.\n- **that**: dùng cho **cả người và vật** (trong mệnh đề xác định).\n*The feature **which / that** the client requested is ready.*\n\n## 2. Cấu trúc\n| Vai trò | Cấu trúc | Ví dụ |\n|---|---|---|\n| Chủ ngữ của mệnh đề | Vật + which/that + V | The bug **that causes** the crash is fixed. |\n| Tân ngữ của mệnh đề | Vật + (which/that) + S + V | The report **(that) you sent** is very clear. |\n\nKhi which/that là **tân ngữ**, bạn có thể **bỏ** nó: *The report **you sent** is very clear.*\n\n## 3. Mệnh đề xác định và không xác định\n| Loại | Dấu phẩy | Từ dùng | Ví dụ |\n|---|---|---|---|\n| Xác định (cần thiết để biết vật nào) | Không | which / that | The server **that we use for testing** is slow. |\n| Không xác định (thông tin thêm) | Có | which (không dùng that) | Backlog, **which we use every day**, is very useful. |\n\n## 4. which thay cho cả câu\n**, which** có thể thay cho **toàn bộ ý phía trước**:\n*The vendor delayed the API, **which** caused a one-week delay.*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The feature who the client requested... | The feature **which/that**... | Vật dùng which/that. |\n| Backlog, that we use, is useful. | Backlog, **which** we use, is useful. | Sau dấu phẩy không dùng that. |\n| The bug that it causes the crash... | The bug that causes the crash... | Không lặp chủ ngữ. |\n| The tasks which is open... | The tasks which **are** open... | tasks số nhiều. |\n\n> Mẹo: trong email, nếu không chắc chọn which hay that, hãy dùng **that** cho mệnh đề không có dấu phẩy. Đây là cách an toàn và tự nhiên.\n\n## 6. Áp dụng trong công việc PM\n- Xác nhận yêu cầu: *The changes **that you requested** have been completed.*\n- Báo vấn đề: *We found an issue **which affects** the login function.*\n- Giải thích nguyên nhân: *The server was down for 2 hours, **which** delayed the test.*\n",
+ "formula": "Vật + which / that + V ...\nThe feature which / that the client requested is ready.\nthat dùng được cho cả người và vật",
+ "examples": [
+  {
+   "en": "The feature which the client requested is ready.",
+   "vi": "Tính năng khách yêu cầu đã xong."
+  },
+  {
+   "en": "This is the server that crashed last night.",
+   "vi": "Đây là server bị sập đêm qua."
+  },
+  {
+   "en": "The tool we use for tasks is Backlog.",
+   "vi": "Công cụ chúng tôi dùng quản lý task là Backlog."
+  },
+  {
+   "en": "Bugs that block the release must be fixed first.",
+   "vi": "Bug chặn phát hành phải sửa trước."
+  },
+  {
+   "en": "The document that you sent is very clear.",
+   "vi": "Tài liệu bạn gửi rất rõ ràng."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The module ___ handles payments is very complex.",
+   "explain_vi": "Vật → which.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "what",
+    "which",
+    "who"
+   ],
+   "answer": 1,
+   "id": "P2-06b-q1"
+  },
+  {
+   "question": "This is the bug ___ the client reported.",
+   "explain_vi": "Vật → that/which.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "what",
+    "that"
+   ],
+   "answer": 2,
+   "id": "P2-06b-q2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không dùng what; vật → that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "The API who we use is slow.",
+    "The API that we use is slow.",
+    "The API what we use is slow."
+   ],
+   "answer": 1,
+   "id": "P2-06b-q3"
+  },
+  {
+   "question": "Bugs which ___ the release must be fixed first.",
+   "explain_vi": "Bugs số nhiều → block.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "blocks",
+    "blocking",
+    "block"
+   ],
+   "answer": 2,
+   "id": "P2-06b-q4"
+  },
+  {
+   "question": "In which sentence can \"that\" be removed?",
+   "explain_vi": "that là tân ngữ (you wrote) → có thể bỏ.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "The server that crashed is old.",
+    "The report that you wrote is good.",
+    "The bug that blocks us is serious."
+   ],
+   "answer": 1,
+   "id": "P2-06b-q5"
+  },
+  {
+   "question": "The library ___ we chose is open source.",
+   "explain_vi": "Vật → which.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": 0,
+   "id": "P2-06b-q6"
+  },
+  {
+   "question": "The meeting ___ was planned for today is cancelled.",
+   "explain_vi": "Vật → that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "what",
+    "that",
+    "who"
+   ],
+   "answer": 1,
+   "id": "P2-06b-q7"
+  },
+  {
+   "question": "I read the email ___ you sent me.",
+   "explain_vi": "Vật → that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "that",
+    "who",
+    "what"
+   ],
+   "answer": 0,
+   "id": "P2-06b-q8"
+  },
+  {
+   "question": "Fill in: The tool ___ we use for CI is GitHub Actions.",
+   "explain_vi": "Vật → that/which.",
+   "errorType": "relative_which_that",
+   "kind": "fill_blank",
+   "answers": [
+    "that",
+    "which"
+   ],
+   "id": "P2-06b-q9"
+  },
+  {
+   "question": "Fill in: This is the test case ___ failed yesterday.",
+   "explain_vi": "Vật, làm chủ ngữ → that/which.",
+   "errorType": "relative_which_that",
+   "kind": "fill_blank",
+   "answers": [
+    "that",
+    "which"
+   ],
+   "id": "P2-06b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The screen ___ shows the orders is slow.",
+   "explain_vi": "Vật → that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "what",
+    "that"
+   ],
+   "answer": 2,
+   "id": "P2-06b-a1"
+  },
+  {
+   "question": "The requirements ___ the client changed are in the new spec.",
+   "explain_vi": "Vật → which.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "what",
+    "which",
+    "who"
+   ],
+   "answer": 1,
+   "id": "P2-06b-a2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Tân ngữ → có thể bỏ that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "The task what I am doing is urgent.",
+    "The task who I am doing is urgent.",
+    "The task I am doing is urgent."
+   ],
+   "answer": 2,
+   "id": "P2-06b-a3"
+  },
+  {
+   "question": "Features that ___ high risk need more testing.",
+   "explain_vi": "Features số nhiều → have.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "have",
+    "having",
+    "has"
+   ],
+   "answer": 0,
+   "id": "P2-06b-a4"
+  },
+  {
+   "question": "Fill in: The bug ___ blocks the payment must be fixed today.",
+   "explain_vi": "Vật → that/which.",
+   "errorType": "relative_which_that",
+   "kind": "fill_blank",
+   "answers": [
+    "that",
+    "which"
+   ],
+   "id": "P2-06b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu mô tả task, tính năng, công cụ trong dự án dùng which/that.",
+ "vocab": [
+  {
+   "en": "handle",
+   "vi": "xử lý",
+   "example": "The module handles payments."
+  },
+  {
+   "en": "library",
+   "vi": "thư viện",
+   "example": "The library we chose is open source."
+  },
+  {
+   "en": "open source",
+   "vi": "mã nguồn mở",
+   "example": "The library is open source."
+  },
+  {
+   "en": "block",
+   "vi": "chặn",
+   "example": "Bugs that block the release must be fixed."
+  },
+  {
+   "en": "clear",
+   "vi": "rõ ràng",
+   "example": "The document you sent is very clear."
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "id": "P0-00",
+ "phase": "P0",
+ "topic": "P0-00",
+ "title": "Bài kiểm tra đầu vào",
+ "type": "placement",
+ "theory_md": "",
+ "formula": "",
+ "examples": [],
+ "quiz": [
+  {
+   "question": "I ___ the project manager of this team.",
+   "explain_vi": "I luôn đi với am.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 0,
+   "topic": "P1-01",
+   "id": "P0-00-q1"
+  },
+  {
+   "question": "The developers ___ busy today.",
+   "explain_vi": "Chủ ngữ số nhiều (The developers) đi với are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "topic": "P1-01",
+   "id": "P0-00-q2"
+  },
+  {
+   "question": "We found three ___ in the login page.",
+   "explain_vi": "Sau số đếm lớn hơn 1, danh từ thêm -s.",
+   "errorType": "plural_noun",
+   "kind": "single_choice",
+   "options": [
+    "bug",
+    "bugses",
+    "bugs"
+   ],
+   "answer": 2,
+   "topic": "P1-02",
+   "id": "P0-00-q3"
+  },
+  {
+   "question": "She is ___ engineer.",
+   "explain_vi": "engineer bắt đầu bằng nguyên âm /e/ nên dùng an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": 1,
+   "topic": "P1-02",
+   "id": "P0-00-q4"
+  },
+  {
+   "question": "Our team ___ a daily meeting at 9 AM.",
+   "explain_vi": "Chủ ngữ số ít (Our team) ở hiện tại đơn: động từ thêm -s.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "holds",
+    "hold",
+    "holding"
+   ],
+   "answer": 0,
+   "topic": "P1-03",
+   "id": "P0-00-q5"
+  },
+  {
+   "question": "We ___ deploy on Friday. We never deploy on Monday.",
+   "explain_vi": "usually = thường xuyên; never mâu thuẫn với câu sau.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "yesterday",
+    "usually",
+    "never"
+   ],
+   "answer": 1,
+   "topic": "P1-03",
+   "id": "P0-00-q6"
+  },
+  {
+   "question": "The client ___ need this feature.",
+   "explain_vi": "The client là ngôi thứ 3 số ít: phủ định dùng doesn't + V nguyên mẫu.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 0,
+   "topic": "P1-04",
+   "id": "P0-00-q7"
+  },
+  {
+   "question": "___ the sprint start on Monday?",
+   "explain_vi": "Câu hỏi hiện tại đơn với chủ ngữ số ít (the sprint) dùng Does.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": 0,
+   "topic": "P1-04",
+   "id": "P0-00-q8"
+  },
+  {
+   "question": "Please wait. We ___ the payment module now.",
+   "explain_vi": "now = đang diễn ra: be + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "test",
+    "tests",
+    "are testing"
+   ],
+   "answer": 2,
+   "topic": "P1-05",
+   "id": "P0-00-q9"
+  },
+  {
+   "question": "___ three open issues in the backlog.",
+   "explain_vi": "Danh từ số nhiều (three open issues) dùng There are.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There are",
+    "There is",
+    "It has"
+   ],
+   "answer": 0,
+   "topic": "P1-06",
+   "id": "P0-00-q10"
+  },
+  {
+   "question": "The meeting is ___ Monday.",
+   "explain_vi": "Ngày trong tuần dùng on.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "topic": "P1-07",
+   "id": "P0-00-q11"
+  },
+  {
+   "question": "The release is ___ 10 AM.",
+   "explain_vi": "Giờ cụ thể dùng at.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 2,
+   "topic": "P1-07",
+   "id": "P0-00-q12"
+  },
+  {
+   "question": "The client ___ the specification yesterday.",
+   "explain_vi": "yesterday là quá khứ: động từ thêm -ed.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "approves",
+    "approved",
+    "approve"
+   ],
+   "answer": 1,
+   "topic": "P1-08",
+   "id": "P0-00-q13"
+  },
+  {
+   "question": "Last week we ___ a new server.",
+   "explain_vi": "buy là động từ bất quy tắc: buy – bought – bought.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "bought",
+    "buy",
+    "buyed"
+   ],
+   "answer": 0,
+   "topic": "P1-08",
+   "id": "P0-00-q14"
+  },
+  {
+   "question": "___ you send the report yesterday?",
+   "explain_vi": "Câu hỏi quá khứ đơn dùng Did + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "Did",
+    "Were",
+    "Do"
+   ],
+   "answer": 0,
+   "topic": "P1-08",
+   "id": "P0-00-q15"
+  },
+  {
+   "question": "Don't worry. We ___ send the report tomorrow.",
+   "explain_vi": "Hứa hẹn, quyết định về tương lai dùng will + V.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "are",
+    "did"
+   ],
+   "answer": 0,
+   "topic": "P1-09",
+   "id": "P0-00-q16"
+  },
+  {
+   "question": "The bug is critical. We ___ fix it first.",
+   "explain_vi": "should = nên, dùng để khuyên/đề xuất.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "can't",
+    "should",
+    "mightn't"
+   ],
+   "answer": 1,
+   "topic": "P1-10",
+   "id": "P0-00-q17"
+  },
+  {
+   "question": "All developers ___ follow the coding rules. It is required.",
+   "explain_vi": "must = bắt buộc.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "could",
+    "can",
+    "must"
+   ],
+   "answer": 2,
+   "topic": "P1-10",
+   "id": "P0-00-q18"
+  },
+  {
+   "question": "Option B is ___ than option A.",
+   "explain_vi": "So sánh hơn với tính từ ngắn: thêm -er + than.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "cheapest",
+    "cheap",
+    "cheaper"
+   ],
+   "answer": 2,
+   "topic": "P1-11",
+   "id": "P0-00-q19"
+  },
+  {
+   "question": "This is the ___ important task in the sprint.",
+   "explain_vi": "So sánh nhất với tính từ dài: the most + adj.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "most",
+    "more",
+    "much"
+   ],
+   "answer": 0,
+   "topic": "P1-11",
+   "id": "P0-00-q20"
+  }
+ ],
+ "quiz_alt": [],
+ "writing_prompt_vi": "Viết 3–5 câu giới thiệu bản thân và dự án hiện tại của bạn (không cần đúng hết, dùng để đánh giá đầu vào).",
+ "vocab": []
+}

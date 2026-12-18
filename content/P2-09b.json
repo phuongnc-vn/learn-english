@@ -1,0 +1,249 @@
+{
+ "id": "P2-09b",
+ "phase": "P2",
+ "topic": "P2-09",
+ "title": "Câu tường thuật: câu hỏi",
+ "type": "lesson",
+ "theory_md": "## 1. Tường thuật câu hỏi\nKhi kể lại một câu hỏi, câu tường thuật trở thành **câu khẳng định** (không đảo ngữ, không dùng do/does/did, không có dấu hỏi).\n\n## 2. Hai loại câu hỏi\n| Loại | Cấu trúc | Ví dụ trực tiếp → tường thuật |\n|---|---|---|\n| Yes/No | asked + if / whether + S + V (lùi thì) | \"**Is** it ready?\" → He asked **if it was** ready. |\n| Wh- | asked + wh- + S + V (lùi thì) | \"When **will** you **finish**?\" → She asked **when we would finish**. |\n\n## 3. Các bước chuyển đổi\n1. Dùng **asked** (hoặc wanted to know).\n2. Yes/No: thêm **if/whether**. Wh-: giữ nguyên từ hỏi.\n3. Đưa về **trật tự câu khẳng định**: S + V.\n4. Bỏ **do/does/did**, lùi thì động từ.\n5. Đổi đại từ và từ chỉ thời gian.\n\nVí dụ: *\"Did you test the API?\"* → *He asked **if I had tested** the API.*\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| He asked when will we finish. | He asked when **we would** finish. | Không đảo ngữ. |\n| She asked did we test it. | She asked **if we had** tested it. | Yes/No dùng if; bỏ did. |\n| He asked where is the file. | He asked where **the file was**. | Không đảo ngữ. |\n| They asked if was it ready? | They asked if **it was** ready. | Không dấu hỏi, không đảo. |\n\n## 5. Câu hỏi gián tiếp lịch sự\nCấu trúc tương tự dùng để **hỏi lịch sự** ở hiện tại (không lùi thì):\n- *Could you tell me **when the meeting starts**?*\n- *Do you know **if the server is** ready?*\n\n> Mẹo: câu hỏi gián tiếp lịch sự hơn câu hỏi trực tiếp, rất phù hợp khi hỏi khách hàng Nhật.\n\n## 6. Áp dụng trong công việc PM\n- Biên bản: *The client **asked whether** we **could** deliver the demo earlier.*\n- Hỏi lịch sự: *Could you let me know **when** you **will send** the feedback?*\n",
+ "formula": "Yes/No: asked + if / whether + S + V (lùi thì)\nWh-: asked + wh- + S + V (không đảo ngữ)\n\"Is it ready?\" → He asked if it was ready.",
+ "examples": [
+  {
+   "en": "The client asked if the build was ready.",
+   "vi": "Khách hỏi build đã sẵn sàng chưa."
+  },
+  {
+   "en": "He asked when we would finish.",
+   "vi": "Anh ấy hỏi khi nào chúng tôi xong."
+  },
+  {
+   "en": "They asked if we used Docker.",
+   "vi": "Họ hỏi chúng tôi có dùng Docker không."
+  },
+  {
+   "en": "She asked why the test had failed.",
+   "vi": "Cô ấy hỏi tại sao test lỗi."
+  },
+  {
+   "en": "The PM asked whether the client had approved the change.",
+   "vi": "PM hỏi khách đã duyệt thay đổi chưa."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "\"Is the server ready?\" → He asked ___ the server was ready.",
+   "explain_vi": "Câu hỏi Yes/No → if.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "if",
+    "that",
+    "what"
+   ],
+   "answer": 0,
+   "id": "P2-09b-q1"
+  },
+  {
+   "question": "\"When will you deploy?\" → She asked when we ___ .",
+   "explain_vi": "Không đảo ngữ; will → would.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "will deploy",
+    "would deploy",
+    "deploy would"
+   ],
+   "answer": 1,
+   "id": "P2-09b-q2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không đảo ngữ trong câu tường thuật.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "He asked where did the file be.",
+    "He asked where the file was.",
+    "He asked where was the file."
+   ],
+   "answer": 1,
+   "id": "P2-09b-q3"
+  },
+  {
+   "question": "\"Do you use Laravel?\" → They asked if we ___ Laravel.",
+   "explain_vi": "Bỏ do, lùi thì → used.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "do use",
+    "used",
+    "did use"
+   ],
+   "answer": 1,
+   "id": "P2-09b-q4"
+  },
+  {
+   "question": "\"Why did the build fail?\" → She asked why the build ___ .",
+   "explain_vi": "Quá khứ → had failed, không dùng did.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "had failed",
+    "did fail",
+    "fails"
+   ],
+   "answer": 0,
+   "id": "P2-09b-q5"
+  },
+  {
+   "question": "\"Can you join tomorrow?\" → He asked if I ___ join the next day.",
+   "explain_vi": "can → could.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "could",
+    "can",
+    "will"
+   ],
+   "answer": 0,
+   "id": "P2-09b-q6"
+  },
+  {
+   "question": "\"What do you need?\" → The client asked what we ___ .",
+   "explain_vi": "Bỏ do, lùi thì → needed.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "needed",
+    "need did",
+    "do need"
+   ],
+   "answer": 0,
+   "id": "P2-09b-q7"
+  },
+  {
+   "question": "\"Have you sent the invoice?\" → She asked ___ I had sent the invoice.",
+   "explain_vi": "Yes/No → whether/if.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "whether",
+    "that",
+    "what"
+   ],
+   "answer": 0,
+   "id": "P2-09b-q8"
+  },
+  {
+   "question": "Fill in: \"Are the testers ready?\" → He asked if the testers ___ ready.",
+   "explain_vi": "are → were.",
+   "errorType": "reported_question",
+   "kind": "fill_blank",
+   "answers": [
+    "were"
+   ],
+   "id": "P2-09b-q9"
+  },
+  {
+   "question": "Fill in: \"Where is the meeting room?\" → She asked where the meeting room ___ .",
+   "explain_vi": "Không đảo; is → was.",
+   "errorType": "reported_question",
+   "kind": "fill_blank",
+   "answers": [
+    "was"
+   ],
+   "id": "P2-09b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "\"Is the price final?\" → The client asked ___ the price was final.",
+   "explain_vi": "Yes/No → if.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "if",
+    "that",
+    "what"
+   ],
+   "answer": 0,
+   "id": "P2-09b-a1"
+  },
+  {
+   "question": "\"How long will it take?\" → He asked how long it ___ .",
+   "explain_vi": "will → would.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "took would",
+    "would take",
+    "will take"
+   ],
+   "answer": 1,
+   "id": "P2-09b-a2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "if + S + V; không dùng did.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "She asked did we finish.",
+    "She asked if we had finished.",
+    "She asked if had we finished."
+   ],
+   "answer": 1,
+   "id": "P2-09b-a3"
+  },
+  {
+   "question": "\"Who approved this?\" → He asked who ___ that.",
+   "explain_vi": "Quá khứ → had approved.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "had approved",
+    "did approve",
+    "approves"
+   ],
+   "answer": 0,
+   "id": "P2-09b-a4"
+  },
+  {
+   "question": "Fill in: \"Do you have a test plan?\" → They asked if we ___ a test plan.",
+   "explain_vi": "have → had.",
+   "errorType": "reported_question",
+   "kind": "fill_blank",
+   "answers": [
+    "had"
+   ],
+   "id": "P2-09b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Kể lại 3 câu hỏi khách hàng đã hỏi trong buổi họp (The client asked if / when / why...).",
+ "vocab": [
+  {
+   "en": "whether",
+   "vi": "liệu (có ... không)",
+   "example": "She asked whether I had sent the invoice."
+  },
+  {
+   "en": "test plan",
+   "vi": "kế hoạch kiểm thử",
+   "example": "They asked if we had a test plan."
+  },
+  {
+   "en": "ask",
+   "vi": "hỏi",
+   "example": "The client asked if the build was ready."
+  },
+  {
+   "en": "take (time)",
+   "vi": "mất (thời gian)",
+   "example": "He asked how long it would take."
+  },
+  {
+   "en": "next day",
+   "vi": "ngày hôm sau",
+   "example": "He asked if I could join the next day."
+  }
+ ]
+}

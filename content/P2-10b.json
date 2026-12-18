@@ -1,0 +1,250 @@
+{
+ "id": "P2-10b",
+ "phase": "P2",
+ "topic": "P2-10",
+ "title": "could have / might have + V3 và dùng trong retrospective",
+ "type": "lesson",
+ "theory_md": "## 1. could have, might have, must have\nCùng cấu trúc **modal + have + V3**, nói về **quá khứ**, nhưng mang ý nghĩa khác nhau:\n| Cấu trúc | Nghĩa | Ví dụ |\n|---|---|---|\n| could have + V3 | đáng lẽ đã có thể (nhưng không) | We **could have finished** earlier. |\n| might have + V3 | có lẽ đã (phỏng đoán, không chắc) | The user **might have entered** wrong data. |\n| must have + V3 | chắc hẳn đã (phỏng đoán chắc chắn) | Someone **must have changed** the config. |\n| should have + V3 | đáng lẽ nên | We **should have tested** it. |\n| couldn't have + V3 | không thể nào đã | He **couldn't have deleted** it. He was on leave. |\n\n## 2. Mức độ chắc chắn khi phỏng đoán\n| Mức độ | Cấu trúc | Ví dụ |\n|---|---|---|\n| Gần như chắc chắn (95%) | must have + V3 | The server must have run out of memory. |\n| Có thể (50%) | might / may / could have + V3 | The cache might have caused the issue. |\n| Không thể (0%) | can't / couldn't have + V3 | It can't have been the network. |\n\n## 3. Dùng trong retrospective\nRetrospective (họp nhìn lại sprint) thường có 3 câu hỏi. Mỗi câu hợp với một cấu trúc:\n| Câu hỏi | Cấu trúc hay dùng | Ví dụ |\n|---|---|---|\n| What went well? | Quá khứ đơn | We delivered all stories on time. |\n| What could we have done better? | could have / should have | We could have split the tasks better. |\n| What will we do next time? | will | We will review estimates with the whole team. |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We could finished earlier. | We could **have finished** earlier. | Thiếu have. |\n| He must deleted the file. | He must **have deleted** the file. | Thiếu have. |\n| It might have cause the bug. | It might have **caused** the bug. | Phải dùng V3. |\n| Someone must has changed it. | Someone must **have** changed it. | Sau modal luôn là have. |\n\n> Mẹo: trong phân tích nguyên nhân (root cause analysis), dùng **might have** khi chưa xác minh, **must have** khi có bằng chứng, và **was caused by** (bị động) khi đã kết luận.\n\n## 5. Áp dụng trong công việc PM\n- Retrospective: *We **could have avoided** this delay if we **had** clarified the requirements earlier.*\n- Phân tích lỗi: *The batch job **might have failed** because of the timeout.*\n- Kết luận: *The data **must have been** deleted by the cleanup script.*\n",
+ "formula": "could have + V3: đáng lẽ đã có thể (nhưng không)\nmight have + V3: có lẽ đã (phỏng đoán quá khứ)\nmust have + V3: chắc hẳn đã",
+ "examples": [
+  {
+   "en": "We could have finished earlier with the right data.",
+   "vi": "Có dữ liệu đúng thì đã xong sớm hơn."
+  },
+  {
+   "en": "The client might have misunderstood the spec.",
+   "vi": "Có lẽ khách đã hiểu sai đặc tả."
+  },
+  {
+   "en": "The server must have run out of memory.",
+   "vi": "Chắc hẳn server đã hết bộ nhớ."
+  },
+  {
+   "en": "What could we have done better?",
+   "vi": "Chúng ta đã có thể làm gì tốt hơn?"
+  },
+  {
+   "en": "We could have communicated more often.",
+   "vi": "Đáng lẽ chúng ta đã có thể trao đổi thường xuyên hơn."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ earlier, but the data came late.",
+   "explain_vi": "Khả năng trong quá khứ không xảy ra → could have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "could finish",
+    "could has finished",
+    "could have finished"
+   ],
+   "answer": 2,
+   "id": "P2-10b-q1"
+  },
+  {
+   "question": "I'm not sure, but the email ___ to spam.",
+   "explain_vi": "Phỏng đoán không chắc → might have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "might gone",
+    "might have gone",
+    "must go"
+   ],
+   "answer": 1,
+   "id": "P2-10b-q2"
+  },
+  {
+   "question": "All logs stopped at 3 AM. The server ___ .",
+   "explain_vi": "Phỏng đoán khá chắc → must have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "might crash",
+    "must have crashed",
+    "must crashed"
+   ],
+   "answer": 1,
+   "id": "P2-10b-q3"
+  },
+  {
+   "question": "Retrospective question: \"What could we ___ better?\"",
+   "explain_vi": "could + have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "do",
+    "have done",
+    "did"
+   ],
+   "answer": 1,
+   "id": "P2-10b-q4"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "could have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "We could avoided this.",
+    "We could have avoided this.",
+    "We could have avoid this."
+   ],
+   "answer": 1,
+   "id": "P2-10b-q5"
+  },
+  {
+   "question": "The client didn't reply. He ___ our email. (có lẽ chưa thấy)",
+   "explain_vi": "Phỏng đoán không chắc, phủ định → might not have seen.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "must not see",
+    "might not have seen",
+    "mightn't saw"
+   ],
+   "answer": 1,
+   "id": "P2-10b-q6"
+  },
+  {
+   "question": "\"We could have communicated more\" means:",
+   "explain_vi": "could have = đã có thể nhưng không.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "We communicated a lot.",
+    "We didn't communicate enough.",
+    "We will communicate more."
+   ],
+   "answer": 1,
+   "id": "P2-10b-q7"
+  },
+  {
+   "question": "Everyone is smiling. The demo ___ well.",
+   "explain_vi": "Khá chắc → must have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "might go",
+    "must have gone",
+    "must went"
+   ],
+   "answer": 1,
+   "id": "P2-10b-q8"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ (save) a week if we had used the old library.",
+   "explain_vi": "could have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "could have saved"
+   ],
+   "id": "P2-10b-q9"
+  },
+  {
+   "question": "Fill in: The tester ___ ___ ___ (miss) this case. I'm not sure.",
+   "explain_vi": "Không chắc → might have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "might have missed"
+   ],
+   "id": "P2-10b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We ___ the bug if we had had more tests.",
+   "explain_vi": "could have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "could have found",
+    "could find",
+    "could found"
+   ],
+   "answer": 0,
+   "id": "P2-10b-a1"
+  },
+  {
+   "question": "The file is missing. Someone ___ it. (chắc hẳn)",
+   "explain_vi": "Khá chắc → must have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "must deleted",
+    "might delete",
+    "must have deleted"
+   ],
+   "answer": 2,
+   "id": "P2-10b-a2"
+  },
+  {
+   "question": "The client ___ the meeting time. Maybe that's why he was late.",
+   "explain_vi": "Không chắc → might have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "might forgot",
+    "must forget",
+    "might have forgotten"
+   ],
+   "answer": 2,
+   "id": "P2-10b-a3"
+  },
+  {
+   "question": "Retrospective: \"We could ___ the risk earlier.\"",
+   "explain_vi": "could + have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "have reported",
+    "report",
+    "reported"
+   ],
+   "answer": 0,
+   "id": "P2-10b-a4"
+  },
+  {
+   "question": "Fill in: The deployment ___ ___ ___ (fail) because of the new config. (có lẽ)",
+   "explain_vi": "Không chắc → might have failed.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "might have failed",
+    "may have failed"
+   ],
+   "id": "P2-10b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu cho buổi retrospective: 1 câu What went well, 2 câu could have, 1 câu might/must have phỏng đoán nguyên nhân.",
+ "vocab": [
+  {
+   "en": "misunderstand",
+   "vi": "hiểu sai",
+   "example": "The client might have misunderstood the spec."
+  },
+  {
+   "en": "run out of",
+   "vi": "hết, cạn",
+   "example": "The server must have run out of memory."
+  },
+  {
+   "en": "spam",
+   "vi": "thư rác",
+   "example": "The email might have gone to spam."
+  },
+  {
+   "en": "what went well",
+   "vi": "điều đã làm tốt",
+   "example": "What went well in this sprint?"
+  },
+  {
+   "en": "config",
+   "vi": "cấu hình",
+   "example": "The deployment failed because of the new config."
+  }
+ ]
+}

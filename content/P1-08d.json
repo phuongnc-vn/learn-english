@@ -1,0 +1,254 @@
+{
+ "id": "P1-08d",
+ "phase": "P1",
+ "topic": "P1-08",
+ "title": "Quá khứ đơn: phủ định và câu hỏi với did",
+ "type": "lesson",
+ "theory_md": "## 1. Phủ định và câu hỏi ở quá khứ\nVới động từ thường ở quá khứ, tiếng Anh dùng trợ động từ **did** (quá khứ của do). Khi đã có **did**, động từ chính **quay về nguyên mẫu** (V1).\n*We **didn't finish** the task.* (không phải ~~didn't finished~~)\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + V2/V-ed | We **fixed** the bug. |\n| Phủ định | S + did not (didn't) + V1 | We **didn't fix** the bug. |\n| Câu hỏi Yes/No | Did + S + V1? | **Did** you **fix** the bug? |\n| Câu hỏi Wh- | Wh- + did + S + V1? | When **did** you **fix** the bug? |\n\nTrả lời ngắn: *Yes, I did. / No, I didn't.*\n\n## 3. Câu hỏi Wh- hay dùng\n| Từ hỏi | Nghĩa | Ví dụ |\n|---|---|---|\n| What | cái gì | What did the client say? |\n| When | khi nào | When did you send the report? |\n| Why | tại sao | Why did the build fail? |\n| Who | ai | Who reviewed the code? (who làm chủ ngữ: không dùng did) |\n| How long | bao lâu | How long did the test take? |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We didn't finished it. | We didn't **finish** it. | Sau did dùng V1. |\n| Did you sent the email? | Did you **send** the email? | Sau did dùng V1. |\n| Why the build failed? | Why **did** the build **fail**? | Câu hỏi cần did. |\n| Who did fix the bug? | Who **fixed** the bug? | Who là chủ ngữ thì không dùng did. |\n| I not received it. | I **didn't receive** it. | Phủ định phải có didn't. |\n\n## 5. Phủ định với was/were khác với did\n- Với to be: *It **wasn't** ready.* (không dùng did)\n- Với động từ thường: *We **didn't** test it.*\n\n> Mẹo: chỉ có **một** chỗ được \"chia quá khứ\" trong câu. Nếu did đã ở đó thì động từ chính phải về nguyên mẫu.\n\n## 6. Áp dụng trong công việc PM\n- Hỏi tiến độ: ***Did** you **update** the ticket on Backlog?*\n- Phân tích sự cố: *Why **did** the deployment **fail**? We **didn't check** the config file.*\n- Báo cáo trung thực: *We **didn't meet** the deadline because of the API delay.*\n",
+ "formula": "Phủ định: S + didn't + V (nguyên mẫu)\nCâu hỏi: Did + S + V (nguyên mẫu)?\nWh-: What / When / Why + did + S + V?",
+ "examples": [
+  {
+   "en": "We didn't finish the task on time.",
+   "vi": "Chúng tôi không xong task đúng hạn."
+  },
+  {
+   "en": "Did you send the invoice? – Yes, I did.",
+   "vi": "Bạn đã gửi hoá đơn chưa? – Rồi."
+  },
+  {
+   "en": "What did the client say?",
+   "vi": "Khách hàng đã nói gì?"
+  },
+  {
+   "en": "Why did the build fail?",
+   "vi": "Vì sao build lỗi?"
+  },
+  {
+   "en": "The tester didn't find any bugs.",
+   "vi": "Tester không tìm thấy bug nào."
+  },
+  {
+   "en": "When did the issue start?",
+   "vi": "Vấn đề bắt đầu khi nào?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ the deadline last sprint.",
+   "explain_vi": "didn't + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "not missed",
+    "didn't miss",
+    "didn't missed"
+   ],
+   "answer": 1,
+   "id": "P1-08d-q1"
+  },
+  {
+   "question": "___ you test the API yesterday?",
+   "explain_vi": "Câu hỏi quá khứ → Did.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "Did",
+    "Were",
+    "Do"
+   ],
+   "answer": 0,
+   "id": "P1-08d-q2"
+  },
+  {
+   "question": "Did the client ___ the change request?",
+   "explain_vi": "Did + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "approve",
+    "approves",
+    "approved"
+   ],
+   "answer": 0,
+   "id": "P1-08d-q3"
+  },
+  {
+   "question": "What did the PM ___ in the meeting?",
+   "explain_vi": "did + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "says",
+    "say",
+    "said"
+   ],
+   "answer": 1,
+   "id": "P1-08d-q4"
+  },
+  {
+   "question": "Why ___ the server crash?",
+   "explain_vi": "Câu hỏi quá khứ với động từ thường crash → did.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "does",
+    "did",
+    "was"
+   ],
+   "answer": 1,
+   "id": "P1-08d-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "down là trạng thái → dùng was, không dùng did.",
+   "errorType": "past_be",
+   "kind": "single_choice",
+   "options": [
+    "Was the server down?",
+    "Did the server was down?",
+    "Did the server down?"
+   ],
+   "answer": 0,
+   "id": "P1-08d-q6"
+  },
+  {
+   "question": "Did you find the root cause? – No, I ___ .",
+   "explain_vi": "Did → No, I didn't.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "don't",
+    "didn't",
+    "wasn't"
+   ],
+   "answer": 1,
+   "id": "P1-08d-q7"
+  },
+  {
+   "question": "The tester ___ any bugs in the new module.",
+   "explain_vi": "didn't + find.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "didn't find",
+    "didn't found",
+    "not find"
+   ],
+   "answer": 0,
+   "id": "P1-08d-q8"
+  },
+  {
+   "question": "Fill in: When ___ the issue start?",
+   "explain_vi": "Câu hỏi quá khứ → did.",
+   "errorType": "past_neg_q",
+   "kind": "fill_blank",
+   "answers": [
+    "did"
+   ],
+   "id": "P1-08d-q9"
+  },
+  {
+   "question": "Fill in: We ___ (not / receive) the files from the client.",
+   "explain_vi": "didn't + receive.",
+   "errorType": "past_neg_q",
+   "kind": "fill_blank",
+   "answers": [
+    "didn't receive",
+    "did not receive"
+   ],
+   "id": "P1-08d-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "She ___ the meeting yesterday.",
+   "explain_vi": "didn't + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "not joined",
+    "didn't join",
+    "didn't joined"
+   ],
+   "answer": 1,
+   "id": "P1-08d-a1"
+  },
+  {
+   "question": "___ the team finish the sprint goal?",
+   "explain_vi": "Quá khứ → Did.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "Does",
+    "Did",
+    "Was"
+   ],
+   "answer": 1,
+   "id": "P1-08d-a2"
+  },
+  {
+   "question": "How did you ___ the problem?",
+   "explain_vi": "did + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "solve",
+    "solved",
+    "solves"
+   ],
+   "answer": 0,
+   "id": "P1-08d-a3"
+  },
+  {
+   "question": "Did you call the client? – Yes, I ___ .",
+   "explain_vi": "Trả lời ngắn → Yes, I did.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "did",
+    "was",
+    "called"
+   ],
+   "answer": 0,
+   "id": "P1-08d-a4"
+  },
+  {
+   "question": "Fill in: What ___ the client want in the last meeting?",
+   "explain_vi": "Câu hỏi quá khứ → did.",
+   "errorType": "past_neg_q",
+   "kind": "fill_blank",
+   "answers": [
+    "did"
+   ],
+   "id": "P1-08d-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu hỏi điều tra sự cố (What happened? When did...? Why did...?).",
+ "vocab": [
+  {
+   "en": "invoice",
+   "vi": "hoá đơn",
+   "example": "Did you send the invoice?"
+  },
+  {
+   "en": "crash",
+   "vi": "sập, treo",
+   "example": "Why did the server crash?"
+  },
+  {
+   "en": "receive",
+   "vi": "nhận",
+   "example": "We didn't receive the files."
+  },
+  {
+   "en": "sprint goal",
+   "vi": "mục tiêu sprint",
+   "example": "Did the team finish the sprint goal?"
+  },
+  {
+   "en": "happen",
+   "vi": "xảy ra",
+   "example": "What happened yesterday?"
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "id": "P2-04c",
+ "phase": "P2",
+ "topic": "P2-04",
+ "title": "Câu điều kiện loại 2: đưa phương án cho khách hàng",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu\nKhi đưa phương án cho khách hàng (đặc biệt là khách hàng Nhật), nói quá thẳng sẽ bị coi là thiếu lịch sự. Câu điều kiện loại 2 giúp **gợi ý mềm**, cho khách hàng cảm giác **họ quyết định**.\n\n## 2. Mẫu câu đề xuất mềm\n| Mẫu | Ví dụ |\n|---|---|\n| If we + V2, + would + V | If we **moved** the release to July, we **would** have more time for testing. |\n| What would happen if we + V2? | What **would** happen if we **reduced** the scope of phase 1? |\n| It would be better if + S + V2 | It **would be** better if we **started** UAT earlier. |\n| Would it be possible to + V? | **Would it be possible to** extend the deadline by one week? |\n| How would you feel if we + V2? | How **would** you feel if we **split** the release into two parts? |\n\n## 3. So sánh mức độ trực tiếp\n| Cách nói | Mức độ |\n|---|---|\n| We must move the release to July. | Rất thẳng, áp đặt |\n| We will move the release to July. | Thẳng, thông báo |\n| If we moved the release to July, we would have more time. | Mềm, gợi ý |\n| Would it be possible to move the release to July? | Rất mềm, lịch sự |\n\n## 4. Trình bày nhiều phương án\n*We have two options.*\n- *Option A: If we **kept** the deadline, we **would** need to reduce the scope.*\n- *Option B: If we **moved** the deadline by two weeks, we **could** deliver all features.*\n*Which option **would** you prefer?*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| It would be better if we start earlier. | ..., if we **started** earlier. | Sau It would be better if dùng V2. |\n| What would happen if we reduce...? | ... if we **reduced**...? | Loại 2 dùng V2. |\n| Would it possible to...? | Would it **be** possible to...? | Thiếu be. |\n\n> Mẹo: khách hàng Nhật thường không nói \"No\" trực tiếp. Khi bạn hỏi \"Would it be possible...?\" mà nhận được \"It is difficult\" (難しい), đó thường là lời từ chối.\n\n## 6. Áp dụng trong công việc PM\n*Thank you for your request. **If we added** this feature to phase 1, the release **would be** delayed by two weeks. **Would it be possible to** include it in phase 2 instead?*\n",
+ "formula": "If we + V2, + would + V (gợi ý mềm)\nWhat would happen if we + V2?\nIt would be better if + S + V2",
+ "examples": [
+  {
+   "en": "If we moved the release to June, we would have time for full testing.",
+   "vi": "Nếu dời phát hành sang tháng Sáu, chúng tôi đủ thời gian test."
+  },
+  {
+   "en": "What would happen if we removed the export feature?",
+   "vi": "Điều gì xảy ra nếu bỏ tính năng export?"
+  },
+  {
+   "en": "It would be better if we had a short call.",
+   "vi": "Sẽ tốt hơn nếu chúng ta có một cuộc gọi ngắn."
+  },
+  {
+   "en": "Would it be possible to extend the deadline?",
+   "vi": "Có thể gia hạn deadline không?"
+  },
+  {
+   "en": "If we used the existing library, we would save two weeks.",
+   "vi": "Nếu dùng thư viện có sẵn, chúng tôi tiết kiệm 2 tuần."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "If we ___ the release to July, we would have more time.",
+   "explain_vi": "Loại 2 → moved.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "moved",
+    "move",
+    "will move"
+   ],
+   "answer": 0,
+   "id": "P2-04c-q1"
+  },
+  {
+   "question": "What would happen if we ___ this feature?",
+   "explain_vi": "Loại 2 → removed.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "remove",
+    "removed",
+    "will remove"
+   ],
+   "answer": 1,
+   "id": "P2-04c-q2"
+  },
+  {
+   "question": "It would be better if we ___ a meeting.",
+   "explain_vi": "It would be better if + quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "had",
+    "have",
+    "will have"
+   ],
+   "answer": 0,
+   "id": "P2-04c-q3"
+  },
+  {
+   "question": "___ it be possible to change the date?",
+   "explain_vi": "Hỏi lịch sự → Would it be possible.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "Would",
+    "Will",
+    "Does"
+   ],
+   "answer": 0,
+   "id": "P2-04c-q4"
+  },
+  {
+   "question": "If we used the existing API, we ___ save time.",
+   "explain_vi": "Loại 2 → would.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "would",
+    "did"
+   ],
+   "answer": 1,
+   "id": "P2-04c-q5"
+  },
+  {
+   "question": "Which sentence is the most polite proposal?",
+   "explain_vi": "Loại 2 nghe mềm, lịch sự.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "Move the release.",
+    "You must move the release.",
+    "If we moved the release, we would reduce the risk."
+   ],
+   "answer": 2,
+   "id": "P2-04c-q6"
+  },
+  {
+   "question": "If the client ___ the scope, we would finish on time.",
+   "explain_vi": "Loại 2 → reduced.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will reduce",
+    "reduced",
+    "reduce"
+   ],
+   "answer": 1,
+   "id": "P2-04c-q7"
+  },
+  {
+   "question": "If we split the release into two phases, the risk ___ lower.",
+   "explain_vi": "Loại 2 → would be.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will be being",
+    "was",
+    "would be"
+   ],
+   "answer": 2,
+   "id": "P2-04c-q8"
+  },
+  {
+   "question": "Fill in: It would be better if you ___ (send) the data by Friday.",
+   "explain_vi": "It would be better if + quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "sent"
+   ],
+   "id": "P2-04c-q9"
+  },
+  {
+   "question": "Fill in: ___ it be possible to have the meeting online?",
+   "explain_vi": "Hỏi lịch sự → Would.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "Would"
+   ],
+   "id": "P2-04c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "If we ___ a cloud server, we would save cost.",
+   "explain_vi": "Loại 2 → used.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "used",
+    "use",
+    "will use"
+   ],
+   "answer": 0,
+   "id": "P2-04c-a1"
+  },
+  {
+   "question": "What would you think if we ___ the design?",
+   "explain_vi": "Loại 2 → changed.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "change",
+    "changed",
+    "will change"
+   ],
+   "answer": 1,
+   "id": "P2-04c-a2"
+  },
+  {
+   "question": "It would be better if the testers ___ earlier.",
+   "explain_vi": "It would be better if + quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will join",
+    "joined",
+    "join"
+   ],
+   "answer": 1,
+   "id": "P2-04c-a3"
+  },
+  {
+   "question": "If we postponed the demo, we ___ fix more bugs.",
+   "explain_vi": "Loại 2 → could.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "can",
+    "will",
+    "could"
+   ],
+   "answer": 2,
+   "id": "P2-04c-a4"
+  },
+  {
+   "question": "Fill in: If we ___ (hire) a contractor, we would finish earlier.",
+   "explain_vi": "Loại 2 → hired.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "hired"
+   ],
+   "id": "P2-04c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết email 3 câu đề xuất khách hàng một phương án thay thế, dùng If we..., we would... và Would it be possible...?",
+ "vocab": [
+  {
+   "en": "propose",
+   "vi": "đề xuất",
+   "example": "We would like to propose a new plan."
+  },
+  {
+   "en": "extend",
+   "vi": "gia hạn",
+   "example": "Would it be possible to extend the deadline?"
+  },
+  {
+   "en": "existing",
+   "vi": "có sẵn",
+   "example": "If we used the existing library, we would save time."
+  },
+  {
+   "en": "contractor",
+   "vi": "nhà thầu, người làm thuê ngoài",
+   "example": "If we hired a contractor, we would finish earlier."
+  },
+  {
+   "en": "phase",
+   "vi": "giai đoạn",
+   "example": "We split the release into two phases."
+  }
+ ]
+}

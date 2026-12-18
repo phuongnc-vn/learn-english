@@ -1,0 +1,253 @@
+{
+ "id": "P2-05d",
+ "phase": "P2",
+ "topic": "P2-05",
+ "title": "Bị động trong báo cáo và tài liệu",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu\nBị động xuất hiện nhiều nhất trong **3 loại văn bản** của PM: **tài liệu đặc tả**, **báo cáo**, và **email trả lời khách hàng**. Bài này giúp bạn chọn đúng thì bị động cho từng loại.\n\n## 2. Bị động theo loại văn bản\n| Loại văn bản | Thì bị động hay dùng | Ví dụ |\n|---|---|---|\n| Đặc tả (spec) | Hiện tại đơn, modal | The data **is validated** before it **is saved**. The field **must be filled**. |\n| Báo cáo test, tiến độ | Quá khứ đơn, hiện tại hoàn thành | 45 test cases **were executed**, and 3 bugs **were found**. |\n| Email cập nhật | Hiện tại hoàn thành, tương lai | The issue **has been fixed** and **will be deployed** tonight. |\n| Biên bản họp | Quá khứ đơn | It **was decided** that the release **would be moved** to July. |\n\n## 3. Mẫu câu bị động hữu ích\n| Mục đích | Mẫu câu |\n|---|---|\n| Đính kèm file | Please find the report **attached**. / The file **is attached**. |\n| Thông báo quyết định | It **has been decided** that... |\n| Xác nhận đã làm | Your request **has been received**. |\n| Lên lịch | The meeting **is scheduled** for Monday at 10 AM. |\n| Yêu cầu | Your confirmation **is required** by Friday. |\n\n## 4. Khi nào KHÔNG nên dùng bị động?\n- Khi cần thể hiện **trách nhiệm** rõ ràng: *We **will fix** it by tomorrow.* (rõ ai cam kết)\n- Khi lời xin lỗi cần chân thành: *We **made** a mistake.* (tốt hơn *A mistake was made.*)\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The meeting is schedule on Monday. | The meeting is **scheduled for** Monday. | V3; scheduled for. |\n| Please find attach the file. | Please find the file **attached**. | Cụm cố định. |\n| 45 test cases executed. | 45 test cases **were** executed. | Thiếu to be. |\n\n> Mẹo: báo cáo cho khách hàng Nhật thiên về khách quan, nên bị động rất phù hợp. Nhưng lời xin lỗi và cam kết thì dùng chủ động với **We**.\n\n## 6. Ví dụ email hoàn chỉnh\n*Dear Mr. Tanaka, Your request **has been received**. The issue **was caused** by a wrong configuration. It **has been fixed** on the staging server and **will be deployed** to production tonight. The test report **is attached**. We apologize for the inconvenience.*",
+ "formula": "Đặc tả: The data is validated before it is saved.\nBáo cáo: 45 test cases were executed, and 3 bugs were found.\nEmail: The issue has been fixed and will be deployed tonight.",
+ "examples": [
+  {
+   "en": "The input is validated before it is saved.",
+   "vi": "Dữ liệu nhập được kiểm tra trước khi lưu."
+  },
+  {
+   "en": "An email is sent when the order is confirmed.",
+   "vi": "Email được gửi khi đơn hàng được xác nhận."
+  },
+  {
+   "en": "45 test cases were executed and 3 bugs were found.",
+   "vi": "Đã chạy 45 test case và tìm thấy 3 bug."
+  },
+  {
+   "en": "Two bugs have been fixed.",
+   "vi": "2 bug đã được sửa."
+  },
+  {
+   "en": "The fix will be deployed tonight.",
+   "vi": "Bản sửa sẽ được deploy tối nay."
+  },
+  {
+   "en": "The remaining bug will be fixed in the next sprint.",
+   "vi": "Bug còn lại sẽ được sửa ở sprint sau."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Spec: \"The password ___ before it is saved.\"",
+   "explain_vi": "Quy trình hệ thống → is + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is encrypted",
+    "encrypts",
+    "was encrypt"
+   ],
+   "answer": 0,
+   "id": "P2-05d-q1"
+  },
+  {
+   "question": "Spec: \"A notification ___ when the status changes.\"",
+   "explain_vi": "is + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is send",
+    "sends",
+    "is sent"
+   ],
+   "answer": 2,
+   "id": "P2-05d-q2"
+  },
+  {
+   "question": "Test report: \"50 test cases ___ yesterday.\"",
+   "explain_vi": "Quá khứ, số nhiều → were executed.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "were executed",
+    "executed",
+    "are executed"
+   ],
+   "answer": 0,
+   "id": "P2-05d-q3"
+  },
+  {
+   "question": "Test report: \"Four bugs ___ during the test.\"",
+   "explain_vi": "Số nhiều, quá khứ → were found.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "found",
+    "was found",
+    "were found"
+   ],
+   "answer": 2,
+   "id": "P2-05d-q4"
+  },
+  {
+   "question": "Email: \"The issue ___ and the system is working now.\"",
+   "explain_vi": "Đã xong, số ít → has been fixed.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "fixed",
+    "have been fixed",
+    "has been fixed"
+   ],
+   "answer": 2,
+   "id": "P2-05d-q5"
+  },
+  {
+   "question": "Email: \"The patch ___ tonight at 10 PM.\"",
+   "explain_vi": "Tương lai bị động → will be deployed.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "will deploy",
+    "deploys",
+    "will be deployed"
+   ],
+   "answer": 2,
+   "id": "P2-05d-q6"
+  },
+  {
+   "question": "Spec: \"The report can ___ as PDF.\"",
+   "explain_vi": "can be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "download",
+    "be downloaded",
+    "downloaded"
+   ],
+   "answer": 1,
+   "id": "P2-05d-q7"
+  },
+  {
+   "question": "\"The remaining two bugs ___ in the next sprint.\"",
+   "explain_vi": "will be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "will fix",
+    "are fix",
+    "will be fixed"
+   ],
+   "answer": 2,
+   "id": "P2-05d-q8"
+  },
+  {
+   "question": "Fill in: Spec: \"Old logs ___ ___ (delete) after 30 days.\"",
+   "explain_vi": "Quy trình, số nhiều → are deleted.",
+   "errorType": "passive_present",
+   "kind": "fill_blank",
+   "answers": [
+    "are deleted"
+   ],
+   "id": "P2-05d-q9"
+  },
+  {
+   "question": "Fill in: Report: \"The root cause ___ ___ (identify) on Tuesday.\"",
+   "explain_vi": "Quá khứ → was identified.",
+   "errorType": "passive_past",
+   "kind": "fill_blank",
+   "answers": [
+    "was identified"
+   ],
+   "id": "P2-05d-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Spec: \"The user ___ to the home page after login.\"",
+   "explain_vi": "is + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is redirected",
+    "redirects",
+    "redirected"
+   ],
+   "answer": 0,
+   "id": "P2-05d-a1"
+  },
+  {
+   "question": "Report: \"The performance test ___ last week.\"",
+   "explain_vi": "Quá khứ → was completed.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "completed",
+    "was completed",
+    "is completed"
+   ],
+   "answer": 1,
+   "id": "P2-05d-a2"
+  },
+  {
+   "question": "Email: \"Your request ___ and we are working on it.\"",
+   "explain_vi": "Số ít, đã xong → has been received.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "has been received",
+    "have been received",
+    "received"
+   ],
+   "answer": 0,
+   "id": "P2-05d-a3"
+  },
+  {
+   "question": "Spec: \"Inactive accounts must ___ after 90 days.\"",
+   "explain_vi": "must be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "lock",
+    "be locked",
+    "locked"
+   ],
+   "answer": 1,
+   "id": "P2-05d-a4"
+  },
+  {
+   "question": "Fill in: Report: \"Two bugs ___ ___ (report) by the client last week.\"",
+   "explain_vi": "Số nhiều, quá khứ → were reported.",
+   "errorType": "passive_past",
+   "kind": "fill_blank",
+   "answers": [
+    "were reported"
+   ],
+   "id": "P2-05d-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết một đoạn test report 4 câu bằng bị động: số test case đã chạy, số bug tìm thấy, đã sửa, sẽ sửa.",
+ "vocab": [
+  {
+   "en": "validate",
+   "vi": "kiểm tra hợp lệ",
+   "example": "The input is validated before it is saved."
+  },
+  {
+   "en": "execute",
+   "vi": "thực thi, chạy",
+   "example": "45 test cases were executed."
+  },
+  {
+   "en": "notification",
+   "vi": "thông báo",
+   "example": "A notification is sent when the status changes."
+  },
+  {
+   "en": "identify",
+   "vi": "xác định",
+   "example": "The root cause was identified on Tuesday."
+  },
+  {
+   "en": "remaining",
+   "vi": "còn lại",
+   "example": "The remaining bug will be fixed next sprint."
+  }
+ ]
+}

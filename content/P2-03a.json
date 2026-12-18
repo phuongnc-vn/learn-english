@@ -1,0 +1,254 @@
+{
+ "id": "P2-03a",
+ "phase": "P2",
+ "topic": "P2-03",
+ "title": "Câu điều kiện loại 1: cấu trúc",
+ "type": "lesson",
+ "theory_md": "## 1. Câu điều kiện loại 1 là gì?\nCâu điều kiện loại 1 diễn tả điều **có thể xảy ra thật** ở hiện tại hoặc tương lai và **kết quả** của nó.\n*If the API **is** late, we **will miss** the deadline.*\nĐây là cấu trúc PM dùng hàng ngày khi nói về **rủi ro, phụ thuộc, điều kiện**.\n\n## 2. Cấu trúc\n| Vế | Thì | Ví dụ |\n|---|---|---|\n| Vế If (điều kiện) | Hiện tại đơn | If the client **approves** the design, |\n| Vế chính (kết quả) | will + V1 | we **will start** coding next week. |\n\nHai cách sắp xếp:\n- **If** đứng đầu → có **dấu phẩy**: *If it rains, we will cancel the event.*\n- **If** đứng giữa → **không** dấu phẩy: *We will cancel the event if it rains.*\n\n## 3. Biến thể ở vế chính\n| Thay will bằng | Ý nghĩa | Ví dụ |\n|---|---|---|\n| may / might | Có thể (không chắc) | If the server is slow, users **might** complain. |\n| can | Có khả năng | If you finish early, you **can** help QA. |\n| should | Nên | If you find a bug, you **should** report it on Backlog. |\n| Mệnh lệnh | Yêu cầu | If you have any questions, **please contact** me. |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| If the API will be late, ... | If the API **is** late, ... | Vế If không dùng will. |\n| If he finish it, ... | If he **finishes** it, ... | he + V-s ở hiện tại đơn. |\n| If we start now we finish on time. | If we start now, we **will** finish on time. | Vế chính cần will; có dấu phẩy. |\n\n> Mẹo: câu cuối email chuẩn nhất: *If you have any questions, please let me know.* Hãy học thuộc nguyên câu.\n\n## 5. Áp dụng trong công việc PM\n- Phụ thuộc: *If the vendor **sends** the data on Monday, we **will finish** the import by Wednesday.*\n- Cảnh báo: *If we **don't fix** this bug, the release **will be** delayed.*\n- Hướng dẫn: *If the build **fails**, please **check** the log first.*\n",
+ "formula": "If + S + V (hiện tại đơn), S + will + V\nS + will + V + if + S + V (hiện tại đơn)",
+ "examples": [
+  {
+   "en": "If the API is late, we will miss the deadline.",
+   "vi": "Nếu API trễ, chúng ta sẽ trễ deadline."
+  },
+  {
+   "en": "If you have any questions, please contact me.",
+   "vi": "Nếu có câu hỏi, vui lòng liên hệ tôi."
+  },
+  {
+   "en": "If we get the data today, we can start tomorrow.",
+   "vi": "Nếu hôm nay có dữ liệu, mai chúng tôi bắt đầu được."
+  },
+  {
+   "en": "We will add two developers if the scope increases.",
+   "vi": "Chúng tôi sẽ thêm 2 dev nếu phạm vi tăng."
+  },
+  {
+   "en": "If the test fails, the pipeline stops.",
+   "vi": "Nếu test lỗi, pipeline dừng."
+  },
+  {
+   "en": "If the client agrees, we will start next week.",
+   "vi": "Nếu khách đồng ý, tuần sau chúng tôi bắt đầu."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "If the client ___ the spec today, we will start coding tomorrow.",
+   "explain_vi": "Mệnh đề If loại 1 → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "approved",
+    "approves",
+    "will approve"
+   ],
+   "answer": 1,
+   "id": "P2-03a-q1"
+  },
+  {
+   "question": "If the server goes down, we ___ the backup.",
+   "explain_vi": "Kết quả → will + V.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "use",
+    "will use",
+    "used"
+   ],
+   "answer": 1,
+   "id": "P2-03a-q2"
+  },
+  {
+   "question": "If you ___ any problems, please call me.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "had",
+    "have",
+    "will have"
+   ],
+   "answer": 1,
+   "id": "P2-03a-q3"
+  },
+  {
+   "question": "We ___ the deadline if the API is late.",
+   "explain_vi": "Kết quả → will + V.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "miss",
+    "missed",
+    "will miss"
+   ],
+   "answer": 2,
+   "id": "P2-03a-q4"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "If + hiện tại đơn, will + V.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "If it rains, we cancel will.",
+    "If it will rain, we will cancel.",
+    "If it rains, we will cancel."
+   ],
+   "answer": 2,
+   "id": "P2-03a-q5"
+  },
+  {
+   "question": "If we ___ more testers, we can finish UAT earlier.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "got",
+    "get",
+    "will get"
+   ],
+   "answer": 1,
+   "id": "P2-03a-q6"
+  },
+  {
+   "question": "If the budget ___ , we will reduce the scope.",
+   "explain_vi": "budget số ít → decreases.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will decrease",
+    "decreases",
+    "decrease"
+   ],
+   "answer": 1,
+   "id": "P2-03a-q7"
+  },
+  {
+   "question": "The client will be angry if we ___ the release again.",
+   "explain_vi": "Mệnh đề if → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will delay",
+    "delayed",
+    "delay"
+   ],
+   "answer": 2,
+   "id": "P2-03a-q8"
+  },
+  {
+   "question": "Fill in: If the test ___ (pass), we will deploy tonight.",
+   "explain_vi": "Mệnh đề If, số ít → passes.",
+   "errorType": "cond1",
+   "kind": "fill_blank",
+   "answers": [
+    "passes"
+   ],
+   "id": "P2-03a-q9"
+  },
+  {
+   "question": "Fill in: If you send the data, we ___ ___ (check) it today.",
+   "explain_vi": "Kết quả → will check.",
+   "errorType": "cond1",
+   "kind": "fill_blank",
+   "answers": [
+    "will check",
+    "'ll check"
+   ],
+   "id": "P2-03a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "If the build ___ , the team will get an alert.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will fail",
+    "fails",
+    "failed"
+   ],
+   "answer": 1,
+   "id": "P2-03a-a1"
+  },
+  {
+   "question": "If we start late, we ___ overtime.",
+   "explain_vi": "Kết quả → will need.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "need",
+    "needed",
+    "will need"
+   ],
+   "answer": 2,
+   "id": "P2-03a-a2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "If + hiện tại đơn; kết quả là mệnh lệnh.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "If the client will call, tell me.",
+    "If the client called, tell me.",
+    "If the client calls, tell me."
+   ],
+   "answer": 2,
+   "id": "P2-03a-a3"
+  },
+  {
+   "question": "We will finish on time if nothing ___ .",
+   "explain_vi": "Mệnh đề if → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "changes",
+    "changed",
+    "will change"
+   ],
+   "answer": 0,
+   "id": "P2-03a-a4"
+  },
+  {
+   "question": "Fill in: If the client ___ (agree), we will sign the contract next week.",
+   "explain_vi": "Số ít → agrees.",
+   "errorType": "cond1",
+   "kind": "fill_blank",
+   "answers": [
+    "agrees"
+   ],
+   "id": "P2-03a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu điều kiện loại 1 về các tình huống có thể xảy ra trong dự án và hệ quả.",
+ "vocab": [
+  {
+   "en": "contact",
+   "vi": "liên hệ",
+   "example": "Please contact me if you have questions."
+  },
+  {
+   "en": "pipeline",
+   "vi": "quy trình CI/CD",
+   "example": "If the test fails, the pipeline stops."
+  },
+  {
+   "en": "reduce",
+   "vi": "giảm",
+   "example": "We will reduce the scope."
+  },
+  {
+   "en": "overtime",
+   "vi": "làm thêm giờ",
+   "example": "If we start late, we will need overtime."
+  },
+  {
+   "en": "agree",
+   "vi": "đồng ý",
+   "example": "If the client agrees, we will start."
+  }
+ ]
+}

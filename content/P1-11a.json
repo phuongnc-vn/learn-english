@@ -1,0 +1,253 @@
+{
+ "id": "P1-11a",
+ "phase": "P1",
+ "topic": "P1-11",
+ "title": "So sánh hơn",
+ "type": "lesson",
+ "theory_md": "## 1. So sánh hơn là gì?\nSo sánh hơn (comparative) dùng để so sánh **hai** đối tượng: cái này **hơn** cái kia.\n*Option B is **cheaper than** option A.*\nCấu trúc chung: **A + be + tính từ so sánh hơn + than + B**.\n\n## 2. Quy tắc tạo dạng so sánh hơn\n| Loại tính từ | Cách tạo | Ví dụ |\n|---|---|---|\n| Ngắn (1 âm tiết) | + er | fast → faster, cheap → cheaper, small → smaller |\n| Kết thúc bằng -e | + r | late → later, safe → safer |\n| Một nguyên âm + một phụ âm | gấp đôi phụ âm + er | big → bigger, hot → hotter |\n| Kết thúc bằng -y | đổi y → i + er | easy → easier, busy → busier, risky → riskier |\n| Dài (2 âm tiết trở lên) | more + tính từ | more expensive, more stable, more efficient |\n\n## 3. Tính từ bất quy tắc\n| Tính từ | So sánh hơn | Ví dụ |\n|---|---|---|\n| good | better | This solution is better. |\n| bad | worse | The performance is worse than before. |\n| far | further / farther | We need further discussion. |\n| many / much | more | We need more time. |\n| little | less | This option costs less. |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| more cheaper | **cheaper** | Không dùng more với -er. |\n| expensiver | **more expensive** | Tính từ dài dùng more. |\n| gooder | **better** | Bất quy tắc. |\n| faster that | faster **than** | Dùng than, không phải that. |\n| more easy | **easier** | easy là tính từ ngắn kết thúc -y. |\n\n## 5. Nhấn mạnh mức độ chênh lệch\n- **much / far** + so sánh hơn = hơn nhiều: *Option B is **much cheaper**.*\n- **a bit / slightly** = hơn một chút: *It is **slightly slower**.*\n- So sánh kém: **less + tính từ + than**: *Option A is **less risky** than option B.*\n\n> Mẹo: khi trình bày phương án cho khách hàng, so sánh theo 3 tiêu chí **cost, time, risk**: *Option B is cheaper and faster, but it is riskier.*\n\n## 6. Áp dụng trong công việc PM\n- So sánh phương án: *Option A is **more expensive than** option B, but it is **more stable**.*\n- Báo cáo hiệu năng: *The new API is **twice as fast** and **much faster than** the old one.*\n- Đánh giá: *This sprint was **better than** the last one.*\n",
+ "formula": "Tính từ ngắn: adj + -er + than → cheaper than, faster than\nTính từ dài: more + adj + than → more expensive than\nBất quy tắc: good → better, bad → worse, far → farther",
+ "examples": [
+  {
+   "en": "Option B is cheaper than option A.",
+   "vi": "Phương án B rẻ hơn A."
+  },
+  {
+   "en": "The new server is faster than the old one.",
+   "vi": "Server mới nhanh hơn server cũ."
+  },
+  {
+   "en": "Microservices are more flexible but more complex.",
+   "vi": "Microservices linh hoạt hơn nhưng phức tạp hơn."
+  },
+  {
+   "en": "This sprint was busier than the last one.",
+   "vi": "Sprint này bận hơn sprint trước."
+  },
+  {
+   "en": "The new version is better than the old one.",
+   "vi": "Bản mới tốt hơn bản cũ."
+  },
+  {
+   "en": "The situation is worse than we expected.",
+   "vi": "Tình hình tệ hơn chúng tôi dự đoán."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Option A is ___ than option B.",
+   "explain_vi": "Tính từ ngắn + er + than.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "more cheaper",
+    "cheaper",
+    "cheap"
+   ],
+   "answer": 1,
+   "id": "P1-11a-q1"
+  },
+  {
+   "question": "AWS is ___ than our on-premise server.",
+   "explain_vi": "Tính từ dài → more + adj.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "most flexible",
+    "flexibler",
+    "more flexible"
+   ],
+   "answer": 2,
+   "id": "P1-11a-q2"
+  },
+  {
+   "question": "The new design is ___ than the old one.",
+   "explain_vi": "good → better.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "more good",
+    "gooder",
+    "better"
+   ],
+   "answer": 2,
+   "id": "P1-11a-q3"
+  },
+  {
+   "question": "This bug is ___ than the last one.",
+   "explain_vi": "bad → worse.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "badder",
+    "worse",
+    "more bad"
+   ],
+   "answer": 1,
+   "id": "P1-11a-q4"
+  },
+  {
+   "question": "Laravel is ___ to learn than Symfony for our team.",
+   "explain_vi": "easy → easier.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "easyer",
+    "more easy",
+    "easier"
+   ],
+   "answer": 2,
+   "id": "P1-11a-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "fast → faster than; không dùng more + er.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "Plan B is fast than plan A.",
+    "Plan B is more faster.",
+    "Plan B is faster than plan A."
+   ],
+   "answer": 2,
+   "id": "P1-11a-q6"
+  },
+  {
+   "question": "The new API is ___ stable than the old one.",
+   "explain_vi": "Tính từ dài → more stable.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "more",
+    "most",
+    "much"
+   ],
+   "answer": 0,
+   "id": "P1-11a-q7"
+  },
+  {
+   "question": "This project is ___ than our last project.",
+   "explain_vi": "big → bigger (gấp đôi g).",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "biger",
+    "big",
+    "bigger"
+   ],
+   "answer": 2,
+   "id": "P1-11a-q8"
+  },
+  {
+   "question": "Fill in: The new server is ___ (fast) than the old one.",
+   "explain_vi": "fast → faster.",
+   "errorType": "comparative",
+   "kind": "fill_blank",
+   "answers": [
+    "faster"
+   ],
+   "id": "P1-11a-q9"
+  },
+  {
+   "question": "Fill in: Option C is ___ ___ (expensive) than option B.",
+   "explain_vi": "Tính từ dài → more expensive.",
+   "errorType": "comparative",
+   "kind": "fill_blank",
+   "answers": [
+    "more expensive"
+   ],
+   "id": "P1-11a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Our new process is ___ than before.",
+   "explain_vi": "simple → simpler.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "simple more",
+    "simpler",
+    "more simpler"
+   ],
+   "answer": 1,
+   "id": "P1-11a-a1"
+  },
+  {
+   "question": "This solution is ___ secure than the old one.",
+   "explain_vi": "Tính từ dài → more secure.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "most",
+    "more",
+    "much"
+   ],
+   "answer": 1,
+   "id": "P1-11a-a2"
+  },
+  {
+   "question": "The results this month are ___ than last month.",
+   "explain_vi": "good → better.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "gooder",
+    "more better",
+    "better"
+   ],
+   "answer": 2,
+   "id": "P1-11a-a3"
+  },
+  {
+   "question": "This week is ___ than last week.",
+   "explain_vi": "busy → busier.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "busier",
+    "more busy than",
+    "busyer"
+   ],
+   "answer": 0,
+   "id": "P1-11a-a4"
+  },
+  {
+   "question": "Fill in: The delay is ___ (bad) than we expected.",
+   "explain_vi": "bad → worse.",
+   "errorType": "comparative",
+   "kind": "fill_blank",
+   "answers": [
+    "worse"
+   ],
+   "id": "P1-11a-a5"
+  }
+ ],
+ "writing_prompt_vi": "So sánh 2 phương án kỹ thuật cho khách hàng trong 3 câu (giá, tốc độ, độ phức tạp).",
+ "vocab": [
+  {
+   "en": "option",
+   "vi": "phương án",
+   "example": "Option B is cheaper than option A."
+  },
+  {
+   "en": "flexible",
+   "vi": "linh hoạt",
+   "example": "Microservices are more flexible."
+  },
+  {
+   "en": "complex",
+   "vi": "phức tạp",
+   "example": "Microservices are more complex."
+  },
+  {
+   "en": "on-premise",
+   "vi": "máy chủ tại chỗ",
+   "example": "AWS is more flexible than our on-premise server."
+  },
+  {
+   "en": "expect",
+   "vi": "dự đoán, mong đợi",
+   "example": "The situation is worse than we expected."
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+@lesson P1-05a
+title: Hiện tại tiếp diễn: am / is / are + V-ing
+formula: S + am / is / are + V-ing\nPhủ định: S + am / is / are + not + V-ing\nCâu hỏi: Am / Is / Are + S + V-ing?
+theory:
+Hiện tại tiếp diễn diễn tả việc **đang xảy ra ngay lúc nói** hoặc **trong giai đoạn này** (this week, this sprint).
+*We **are testing** the payment module now. She **is working** on the login API this sprint.*
+Cách thêm -ing:
+- Thường: work → work**ing**, test → test**ing**
+- Tận cùng **e** câm: bỏ e → write → writ**ing**, make → mak**ing**
+- Một nguyên âm + một phụ âm ở âm tiết nhấn: gấp đôi phụ âm → run → ru**nn**ing, plan → pla**nn**ing, stop → sto**pp**ing
+Dấu hiệu: **now, right now, at the moment, currently, this week, this sprint**.
+Đừng quên **to be**: ~~We testing~~ → *We **are** testing.*
+ex: We are testing the payment module now. | Chúng tôi đang test module thanh toán.
+ex: Minh is fixing the login bug at the moment. | Minh đang sửa bug đăng nhập.
+ex: The team is working on sprint 5. | Team đang làm sprint 5.
+ex: I'm writing the weekly report. | Tôi đang viết báo cáo tuần.
+ex: The server is running slowly today. | Hôm nay server đang chạy chậm.
+ex: We are planning the next release. | Chúng tôi đang lên kế hoạch cho bản phát hành tới.
+q: Please wait. Lan ___ the database now. | update | *is updating | updating | now → be + V-ing; Lan số ít → is. | present_continuous
+q: We ___ on the new dashboard this sprint. | works | *are working | is working | this sprint → tiếp diễn; We → are. | present_continuous
+q: Choose the correct sentence. | I writing the report. | *I'm writing the report. | I'm writeing the report. | Cần to be (am) và write → writing (bỏ e). | present_continuous
+q: The tester ___ the app on iPhone right now. | check | *is checking | are checking | The tester số ít → is checking. | present_continuous
+q: The PM is ___ the next sprint. | planing | *planning | plan | plan → planning (gấp đôi n). | present_continuous
+q: The build ___ . Please don't push now. | runs | *is running | running | Đang chạy ngay lúc nói → is running. | present_continuous
+q: They ___ (not) the old API any more. They use v2. | don't using | *aren't using | not using | Phủ định: aren't + V-ing. | present_continuous
+q: ___ you working on the CR now? | Do | *Are | Is | Câu hỏi: Are + you + V-ing. | present_continuous
+q: Fill in: Minh ___ (fix) the bug at the moment. | =is fixing / 's fixing | Minh số ít → is fixing. | present_continuous
+q: Fill in: We ___ (migrate) the data this week. | =are migrating / 're migrating | We → are; migrate → migrating. | present_continuous
+a: The developers ___ the code right now. | review | *are reviewing | is reviewing | Số nhiều → are + V-ing. | present_continuous
+a: Choose the correct sentence. | She is make the slides. | *She is making the slides. | She making the slides. | be + V-ing; make → making. | present_continuous
+a: The deployment ___ (stop). Something is wrong. | is stoping | *is stopping | stopping | stop → stopping (gấp đôi p). | present_continuous
+a: ___ the server running now? | Does | *Is | Are | the server số ít → Is. | present_continuous
+a: Fill in: I ___ (prepare) the demo now. | =am preparing / 'm preparing | I → am preparing. | present_continuous
+write: Viết 3 câu mô tả team bạn đang làm gì tuần này (this week / this sprint).
+v: currently | hiện tại, hiện đang | We are currently testing the app.
+v: migrate | chuyển đổi (dữ liệu, hệ thống) | We are migrating the data this week.
+v: dashboard | màn hình tổng quan | We are working on the new dashboard.
+v: at the moment | lúc này | Minh is fixing the bug at the moment.
+v: slowly | chậm | The server is running slowly.
+
+@lesson P1-05b
+title: Phân biệt hiện tại đơn và hiện tại tiếp diễn
+formula: Hiện tại đơn: thói quen, lịch, sự thật → usually, every day\nHiện tại tiếp diễn: đang xảy ra, tạm thời → now, this week\nĐộng từ trạng thái (know, need, want, like, understand) không dùng V-ing
+theory:
+So sánh:
+- *We **deploy** on Friday.* → thói quen, lịch cố định
+- *We **are deploying** now.* → đang làm ngay lúc này
+- *Lan usually **works** in Hanoi, but this month she **is working** in Tokyo.* → thường xuyên vs tạm thời
+**Động từ trạng thái** (chỉ suy nghĩ, cảm xúc, sở hữu) thường **không** dùng tiếp diễn:
+know, understand, need, want, like, believe, mean, own, belong
+- ~~I am understanding~~ → *I **understand** the requirement.*
+- ~~We are needing~~ → *We **need** more time.*
+ex: We usually deploy on Friday, but today we are deploying on Thursday. | Chúng tôi thường deploy thứ Sáu, nhưng hôm nay deploy thứ Năm.
+ex: Lan works in Hanoi. This month she is working in Tokyo. | Lan làm ở Hà Nội. Tháng này cô ấy làm ở Tokyo.
+ex: I understand your concern. | Tôi hiểu mối lo ngại của bạn.
+ex: We need more time for testing. | Chúng tôi cần thêm thời gian để test.
+ex: The client is reviewing the spec now. | Khách hàng đang review đặc tả.
+ex: The client reviews specs carefully. | Khách hàng review đặc tả rất kỹ.
+q: We ___ a demo every two weeks. | are having | *have | having | every two weeks → thói quen → hiện tại đơn. | simple_vs_continuous
+q: Look! The build ___ again. | fails | *is failing | fail | Look! → đang xảy ra. | simple_vs_continuous
+q: I ___ what you mean. | am understanding | *understand | understanding | understand là động từ trạng thái. | simple_vs_continuous
+q: We ___ two more testers for this phase. | are needing | *need | needing | need là động từ trạng thái. | simple_vs_continuous
+q: Minh usually ___ backend, but this sprint he ___ frontend. | works / works | *works / is working | is working / works | usually → đơn; this sprint (tạm thời) → tiếp diễn. | simple_vs_continuous
+q: The client ___ the new design. | is liking | *likes | like | like là động từ trạng thái; client số ít → likes. | simple_vs_continuous
+q: Quiet, please. The PM ___ with the client. | talks | *is talking | talk | Đang diễn ra → is talking. | simple_vs_continuous
+q: The server ___ on Linux. | is running always | *runs | running | Sự thật cố định → hiện tại đơn. | simple_vs_continuous
+q: Fill in: Who ___ (know) the admin password? | =knows | know là động từ trạng thái; Who làm chủ ngữ → knows. | simple_vs_continuous
+q: Fill in: At the moment we ___ (wait) for the client's answer. | =are waiting / 're waiting | at the moment → tiếp diễn. | simple_vs_continuous
+a: The team ___ retrospectives every sprint. | is having | *has | have | every sprint → thói quen. | simple_vs_continuous
+a: Right now the testers ___ the release. | check | *are checking | checks | right now → tiếp diễn. | simple_vs_continuous
+a: This repository ___ to the client. | is belonging | *belongs | belong | belong là động từ trạng thái. | simple_vs_continuous
+a: We ___ a new CI tool this month. | try | *are trying | tries | this month (tạm thời) → tiếp diễn. | simple_vs_continuous
+a: Fill in: I ___ (want) a short meeting with you. | =want | want là động từ trạng thái. | simple_vs_continuous
+write: Viết 2 cặp câu: một câu thói quen (usually) và một câu đang xảy ra (now / this week).
+v: concern | mối lo ngại | I understand your concern.
+v: repository | kho mã nguồn | This repository belongs to the client.
+v: carefully | cẩn thận | The client reviews specs carefully.
+v: temporary | tạm thời | This is a temporary solution.
+v: CI tool | công cụ tích hợp liên tục | We are trying a new CI tool.
+
+@lesson P1-05c
+title: Hiện tại tiếp diễn cho kế hoạch gần
+formula: S + am / is / are + V-ing + thời gian tương lai\nWe are meeting the client tomorrow.
+theory:
+Hiện tại tiếp diễn còn dùng cho **kế hoạch đã sắp xếp sẵn** trong tương lai gần (đã có lịch, đã book phòng, đã hẹn).
+*We **are meeting** the client **tomorrow** at 10.* (đã đặt lịch)
+*The team **is releasing** version 2.0 **next Monday**.*
+Bắt buộc có **mốc thời gian tương lai** (tomorrow, next week, on Friday) để không nhầm với "đang làm".
+So với **will**: will dùng cho quyết định tức thời, dự đoán; tiếp diễn dùng cho lịch đã chốt. (Sẽ học kỹ ở P1-09.)
+ex: We are meeting the client tomorrow at 10 AM. | Ngày mai 10 giờ chúng tôi họp khách hàng.
+ex: The team is releasing version 2.0 next Monday. | Thứ Hai tới team phát hành bản 2.0.
+ex: I'm flying to Osaka next week. | Tuần tới tôi bay đi Osaka.
+ex: Are you joining the workshop on Friday? | Thứ Sáu bạn có tham gia workshop không?
+ex: We aren't working this Saturday. | Thứ Bảy này chúng tôi không làm.
+ex: The new tester is starting on Monday. | Tester mới bắt đầu vào thứ Hai.
+q: We ___ the client tomorrow. The meeting room is booked. | meet | *are meeting | meets | Kế hoạch đã sắp xếp + tomorrow → tiếp diễn. | present_continuous
+q: Which sentence is about a future plan? | We are testing the app now. | *We are testing the app next week. | We test the app every day. | next week → kế hoạch tương lai. | present_continuous
+q: The new developer ___ on January 5. | start | *is starting | are starting | Lịch đã chốt; số ít → is starting. | present_continuous
+q: ___ you joining the retrospective this afternoon? | Do | *Are | Is | Câu hỏi tiếp diễn với you → Are. | present_continuous
+q: I ___ to Tokyo next Tuesday for the kick-off. | fly | *am flying | flying | Kế hoạch đã book → am flying. | present_continuous
+q: We ___ this Saturday. It's a holiday. | don't working | *aren't working | not working | Phủ định tiếp diễn: aren't + V-ing. | present_continuous
+q: The client ___ our office next month. | visit | *is visiting | visiting | Kế hoạch đã sắp xếp; client số ít → is visiting. | present_continuous
+q: What ___ you doing tomorrow afternoon? | do | *are | is | What + are + you + V-ing. | present_continuous
+q: Fill in: We ___ (release) the hotfix tonight. | =are releasing / 're releasing | Kế hoạch đã chốt → are releasing. | present_continuous
+q: Fill in: The BrSE ___ (have) a call with the client at 3 PM. | =is having / 's having | have trong "have a call" là hành động, dùng được tiếp diễn. | present_continuous
+a: The team ___ a demo on Friday. Everything is prepared. | do | *is doing | are doing | Kế hoạch đã chuẩn bị; team số ít → is doing. | present_continuous
+a: I ___ leave next Monday. My manager approved it. | take | *am taking | taking | Kế hoạch đã duyệt → am taking. | present_continuous
+a: Are they ___ the server next week? | upgrade | *upgrading | upgrades | Are + S + V-ing. | present_continuous
+a: Which sentence is a future plan? | She is writing the spec now. | *She is presenting the spec on Thursday. | She writes specs. | on Thursday → kế hoạch tương lai. | present_continuous
+a: Fill in: We ___ (not / deploy) today. We are deploying tomorrow. | =aren't deploying / are not deploying | Phủ định tiếp diễn. | present_continuous
+write: Viết 3 câu về lịch tuần tới của bạn (đã chốt): họp, demo, release...
+v: book | đặt (phòng, lịch) | The meeting room is booked.
+v: hotfix | bản sửa lỗi khẩn | We are releasing the hotfix tonight.
+v: workshop | hội thảo, buổi làm việc | Are you joining the workshop on Friday?
+v: take leave | nghỉ phép | I'm taking leave next Monday.
+v: upgrade | nâng cấp | They are upgrading the server next week.
+
+@lesson P1-06a
+title: There is / There are: khẳng định và phủ định
+formula: There is + danh từ số ít / không đếm được\nThere are + danh từ số nhiều\nPhủ định: There isn't (any) / There aren't any / There is no
+theory:
+**There is / There are** = "có" (tồn tại). Người Việt hay dịch "có" thành **have**: ~~It has three bugs~~ → *There are three bugs.*
+- **There is** + số ít / không đếm được: *There is a bug in the cart page. There is some information.*
+- **There are** + số nhiều: *There are three open issues.*
+Phủ định:
+- *There isn't any free space.* = *There is no free space.*
+- *There aren't any blockers.* = *There are no blockers.*
+Rút gọn: There's (= There is). Không rút gọn There are thành ~~There're~~ khi viết.
+ex: There is a bug in the cart page. | Có một bug ở trang giỏ hàng.
+ex: There are three open issues. | Có 3 issue đang mở.
+ex: There are no blockers today. | Hôm nay không có vướng mắc nào.
+ex: There isn't enough time for UAT. | Không đủ thời gian cho UAT.
+ex: There is some feedback from the client. | Có một số phản hồi từ khách hàng.
+ex: There are 12 people in the project. | Dự án có 12 người.
+q: ___ a problem with the VPN. | There are | *There is | It has | a problem số ít → There is. | there_be
+q: ___ five tasks in the backlog. | There is | *There are | It has | five tasks số nhiều → There are. | there_be
+q: Choose the correct sentence. | It has two bugs in this page. | *There are two bugs on this page. | There is two bugs on this page. | "Có" (tồn tại) → There are + số nhiều. | there_be
+q: There ___ any blockers. | isn't | *aren't | not | blockers số nhiều → aren't any. | there_be
+q: There is ___ time left. We must hurry. | no any | *no | not | There is no + danh từ. | there_be
+q: ___ some new information about the API. | There are | *There is | It is | information không đếm được → There is. | there_be
+q: There ___ a lot of feedback from users. | are | *is | have | feedback không đếm được → is. | there_be
+q: There aren't ___ test cases for this feature. | no | *any | some | Phủ định aren't + any. | there_be
+q: Fill in: ___ ___ two meetings today. (Có 2 cuộc họp) | =There are | Số nhiều → There are. | there_be
+q: Fill in: There ___ no budget for overtime. | =is | budget không đếm được → is. | there_be
+a: ___ a new request from the client. | There are | *There is | It has | Số ít → There is. | there_be
+a: ___ 20 screens in this app. | There is | *There are | It is | Số nhiều → There are. | there_be
+a: There isn't ___ space on the server. | no | *any | a | isn't + any. | there_be
+a: Choose the correct sentence. | There is many risks. | *There are many risks. | It has many risks. | many risks số nhiều → There are. | there_be
+a: Fill in: There ___ no issues in this release. | =are | issues số nhiều → are. | there_be
+write: Viết 3 câu mô tả tình trạng dự án hôm nay (There is / There are / There are no...).
+v: blocker | vướng mắc chặn tiến độ | There are no blockers today.
+v: backlog | danh sách công việc tồn | There are five tasks in the backlog.
+v: UAT | kiểm thử chấp nhận người dùng | There isn't enough time for UAT.
+v: budget | ngân sách | There is no budget for overtime.
+v: open issue | vấn đề đang mở | There are three open issues.
+
+@lesson P1-06b
+title: There is / There are: câu hỏi và How many / How much
+formula: Is there + số ít / không đếm được?\nAre there + số nhiều?\nHow many + danh từ số nhiều + are there?\nHow much + danh từ không đếm được + is there?
+theory:
+**Câu hỏi:** đảo is/are lên trước there.
+- ***Is there** a meeting today?* – Yes, there is. / No, there isn't.
+- ***Are there** any questions?* – Yes, there are. / No, there aren't.
+**How many** + danh từ đếm được số nhiều: ***How many** bugs **are there**?*
+**How much** + danh từ không đếm được: ***How much** time **is there** before the deadline?*
+Câu PM hay dùng cuối buổi họp: ***Are there any** questions?* / ***Is there anything** else?*
+ex: Are there any questions? | Có câu hỏi nào không?
+ex: Is there a meeting this afternoon? – Yes, there is. | Chiều nay có họp không? – Có.
+ex: How many bugs are there in this release? | Bản phát hành này có bao nhiêu bug?
+ex: How much time is there before the deadline? | Còn bao nhiêu thời gian trước deadline?
+ex: Is there anything else? | Còn gì nữa không?
+ex: Are there any risks for this plan? | Kế hoạch này có rủi ro nào không?
+q: ___ any questions? | Is there | *Are there | There are | questions số nhiều → Are there. | there_be
+q: ___ a test server for UAT? | Are there | *Is there | Has it | Số ít → Is there. | there_be
+q: How ___ bugs are there? | much | *many | lot | bugs đếm được → many. | there_be
+q: How ___ budget is there for Q2? | many | *much | lot | budget không đếm được → much. | there_be
+q: Is there a meeting today? – No, ___ . | there aren't | *there isn't | it isn't | Is there → No, there isn't. | there_be
+q: How many developers ___ in your team? | is there | *are there | there are | How many + số nhiều + are there. | there_be
+q: ___ anything else? | Are there | *Is there | Is it | anything → số ít → Is there. | there_be
+q: Choose the correct question. | There is a risk? | *Is there a risk? | Has there a risk? | Đảo Is lên trước there. | there_be
+q: Fill in: ___ ___ any blockers today? | =Are there | blockers số nhiều → Are there. | there_be
+q: Fill in: How ___ information is there in the spec? | =much | information không đếm được → much. | there_be
+a: ___ any changes in the scope? | Is there | *Are there | There are | changes số nhiều → Are there. | there_be
+a: How ___ screens are there? | much | *many | lot of | screens đếm được → many. | there_be
+a: Are there any risks? – Yes, ___ . | there is | *there are | they are | Are there → Yes, there are. | there_be
+a: ___ a problem with the build? | Are there | *Is there | Does it | Số ít → Is there. | there_be
+a: Fill in: How ___ time is there before the release? | =much | time không đếm được → much. | there_be
+write: Viết 4 câu hỏi bạn dùng để kết thúc cuộc họp hoặc kiểm tra tình trạng dự án.
+v: question | câu hỏi | Are there any questions?
+v: risk | rủi ro | Are there any risks for this plan?
+v: scope | phạm vi | Are there any changes in the scope?
+v: anything else | còn gì khác | Is there anything else?
+v: screen | màn hình | How many screens are there?
+
+@lesson P1-07a
+title: Giới từ thời gian in / on / at
+formula: at + giờ: at 10 AM, at noon\non + ngày / thứ / ngày tháng: on Monday, on March 5\nin + tháng / năm / quý / buổi: in May, in 2026, in Q3, in the morning
+theory:
+Quy tắc "từ nhỏ đến lớn": **at** (giờ) → **on** (ngày) → **in** (tháng, năm, quý, khoảng dài).
+- **at**: at 9 AM, at noon, at night, at the end of the sprint
+- **on**: on Monday, on March 31, on Friday morning, on the weekend (Anh-Mỹ)
+- **in**: in April, in 2027, in Q3, in the morning, in two weeks (sau 2 tuần nữa)
+Không dùng giới từ trước: **this, next, last, every, tomorrow, yesterday**: ~~on next Monday~~ → *next Monday*.
+ex: The daily meeting is at 9 AM. | Họp hằng ngày lúc 9 giờ.
+ex: We release on Friday. | Chúng tôi phát hành vào thứ Sáu.
+ex: The project starts in April. | Dự án bắt đầu vào tháng Tư.
+ex: We plan the go-live in Q3. | Chúng tôi dự kiến go-live trong quý 3.
+ex: The deadline is on March 31. | Deadline là ngày 31 tháng 3.
+ex: We will finish in two weeks. | Chúng tôi sẽ xong sau 2 tuần nữa.
+q: The meeting starts ___ 10 AM. | in | on | *at | Giờ cụ thể → at. | prep_time
+q: We deploy ___ Thursday. | in | *on | at | Thứ trong tuần → on. | prep_time
+q: The contract ends ___ December. | on | at | *in | Tháng → in. | prep_time
+q: The go-live is ___ Q2 2027. | on | at | *in | Quý → in. | prep_time
+q: The demo is ___ March 15. | in | *on | at | Ngày tháng cụ thể → on. | prep_time
+q: We have a review ___ the end of each sprint. | in | on | *at | at the end of → cố định. | prep_time
+q: Choose the correct sentence. | We meet on next Monday. | *We meet next Monday. | We meet in next Monday. | Không dùng giới từ trước next. | prep_time
+q: I check emails ___ the morning. | on | at | *in | in the morning. | prep_time
+q: Fill in: The client replies ___ Friday afternoon. | =on | Ngày cụ thể (Friday afternoon) → on. | prep_time
+q: Fill in: We started this project ___ 2025. | =in | Năm → in. | prep_time
+a: Lunch is ___ noon. | in | on | *at | at noon. | prep_time
+a: The kick-off is ___ June. | on | at | *in | Tháng → in. | prep_time
+a: The server restarts ___ midnight. | in | on | *at | at midnight. | prep_time
+a: Choose the correct sentence. | See you on tomorrow. | *See you tomorrow. | See you in tomorrow. | Không dùng giới từ trước tomorrow. | prep_time
+a: Fill in: The release is ___ April 10. | =on | Ngày cụ thể → on. | prep_time
+write: Viết lịch tuần này của dự án bằng 4 câu có in/on/at.
+v: go-live | chính thức vận hành | We plan the go-live in Q3.
+v: contract | hợp đồng | The contract ends in December.
+v: restart | khởi động lại | The server restarts at midnight.
+v: noon | buổi trưa (12 giờ) | Lunch is at noon.
+v: end of the sprint | cuối sprint | We have a review at the end of the sprint.
+
+@lesson P1-07b
+title: Hạn chót: by, until, before và giới từ nơi chốn
+formula: by + mốc: chậm nhất là (deadline)\nuntil + mốc: kéo dài đến (liên tục)\nbefore + mốc: trước thời điểm\nNơi chốn: at the office, in Hanoi, in the meeting room, on the server, on the page
+theory:
+Ba từ PM dùng hằng ngày, rất hay nhầm:
+- **by**: hạn chót, *chậm nhất là*. *Please send the report **by** Friday.* (thứ Sáu hoặc sớm hơn)
+- **until**: việc **kéo dài liên tục** đến mốc. *The server is down **until** 5 PM.* / *We work **until** 7 PM.*
+- **before**: trước mốc. *Please test it **before** the release.*
+Mẹo: hành động một lần có deadline → **by**; trạng thái kéo dài → **until**.
+Giới từ nơi chốn thường gặp:
+- **at** địa điểm cụ thể: at the office, at the client site
+- **in** không gian/thành phố: in Hanoi, in the meeting room, in the database
+- **on** bề mặt / trang / hệ thống: on the server, on the login page, on GitHub, on Backlog
+ex: Please send the estimate by Friday. | Vui lòng gửi estimate chậm nhất thứ Sáu.
+ex: The server is under maintenance until 5 PM. | Server bảo trì đến 5 giờ chiều.
+ex: Please review the code before the release. | Vui lòng review code trước khi phát hành.
+ex: The bug is on the login page. | Bug ở trang đăng nhập.
+ex: The data is in the database. | Dữ liệu nằm trong database.
+ex: I am at the client site today. | Hôm nay tôi ở chỗ khách hàng.
+q: Please submit the timesheet ___ Friday. | until | *by | in | Deadline (chậm nhất) → by. | prep_deadline
+q: The system is down ___ 3 PM. | by | *until | on | Trạng thái kéo dài đến mốc → until. | prep_deadline
+q: Please test it ___ you merge. | until | by | *before | Trước khi merge → before. | prep_deadline
+q: We need the final spec ___ the end of this week. | until | *by | in | Deadline → by. | prep_deadline
+q: I will stay in the office ___ 8 PM tonight. | by | *until | at | Kéo dài liên tục → until. | prep_deadline
+q: The error appears ___ the checkout page. | in | at | *on | Trang web → on. | prep_deadline
+q: The files are ___ the shared folder. | on | at | *in | Bên trong thư mục → in. | prep_deadline
+q: We store the code ___ GitHub. | in | at | *on | Nền tảng/hệ thống trực tuyến → on. | prep_deadline
+q: Fill in: Please reply ___ tomorrow noon. (chậm nhất) | =by | Deadline → by. | prep_deadline
+q: Fill in: The sale continues ___ the end of the month. (kéo dài) | =until | Kéo dài → until. | prep_deadline
+a: Could you finish the task ___ Wednesday? | until | *by | on until | Deadline → by. | prep_deadline
+a: We are on holiday ___ January 3. | by | *until | in | Kéo dài → until. | prep_deadline
+a: Please check the logs ___ you restart the server. | by | until | *before | Trước hành động → before. | prep_deadline
+a: She works ___ our Tokyo office. | on | *in | by | Văn phòng ở thành phố → in. | prep_deadline
+a: Fill in: The bug is ___ the payment page. | =on | Trang → on. | prep_deadline
+write: Viết 3 yêu cầu gửi team có deadline (by), một câu trạng thái kéo dài (until).
+v: submit | nộp | Please submit the timesheet by Friday.
+v: timesheet | bảng chấm công | Please submit the timesheet by Friday.
+v: maintenance | bảo trì | The server is under maintenance until 5 PM.
+v: shared folder | thư mục chia sẻ | The files are in the shared folder.
+v: client site | địa điểm của khách hàng | I am at the client site today.
+
+@lesson P1-08a
+title: Quá khứ của to be: was / were
+formula: I / He / She / It / số ít + was\nYou / We / They / số nhiều + were\nPhủ định: wasn't / weren't · Câu hỏi: Was / Were + S ...?
+theory:
+**was / were** là quá khứ của am/is/are, dùng với mốc quá khứ: **yesterday, last week, last sprint, in 2025, ago**.
+- I, he, she, it, số ít → **was**: *The server **was** down yesterday.*
+- you, we, they, số nhiều → **were**: *We **were** busy last week.*
+Phủ định: **wasn't, weren't**. Câu hỏi: ***Was** the demo OK? – Yes, it was.*
+Rất hay dùng trong báo cáo: *The release **was** successful. There **were** two critical bugs.*
+ex: The server was down yesterday. | Hôm qua server bị sập.
+ex: We were very busy last sprint. | Sprint trước chúng tôi rất bận.
+ex: The demo was successful. | Buổi demo thành công.
+ex: There were two critical bugs in the last release. | Bản trước có 2 bug nghiêm trọng.
+ex: The client wasn't happy with the UI. | Khách hàng không hài lòng với giao diện.
+ex: Were you in the meeting this morning? | Sáng nay bạn có ở buổi họp không?
+q: The release ___ successful. | were | *was | is been | The release số ít, quá khứ → was. | past_be
+q: We ___ in Tokyo last week. | was | *were | are | We → were. | past_be
+q: There ___ three blockers yesterday. | was | *were | are | three blockers số nhiều, quá khứ → were. | past_be
+q: The client ___ happy with the delay. | weren't | *wasn't | didn't | client số ít → wasn't. | past_be
+q: ___ the testers at the office on Saturday? | Was | *Were | Did | testers số nhiều → Were. | past_be
+q: Was the demo OK? – Yes, it ___ . | were | *was | did | Was → Yes, it was. | past_be
+q: I ___ sick yesterday, so I missed the meeting. | were | *was | am | I → was. | past_be
+q: Choose the correct sentence. | Yesterday the server is down. | *Yesterday the server was down. | Yesterday the server were down. | yesterday → quá khứ; số ít → was. | past_be
+q: Fill in: The meeting ___ very long yesterday. | =was | Số ít, quá khứ → was. | past_be
+q: Fill in: There ___ no issues last sprint. | =were | issues số nhiều → were. | past_be
+a: The tests ___ green last night. | was | *were | are | tests số nhiều → were. | past_be
+a: She ___ the PM of that project in 2024. | were | *was | is | She → was. | past_be
+a: ___ there any problems with the migration? | Was | *Were | Did | problems số nhiều → Were. | past_be
+a: We ___ ready on time. We needed two more days. | wasn't | *weren't | didn't | We → weren't. | past_be
+a: Fill in: The API ___ slow this morning. | =was | Số ít → was. | past_be
+write: Viết 3 câu báo cáo kết quả sprint vừa rồi (dùng was / were / There were).
+v: successful | thành công | The demo was successful.
+v: critical | nghiêm trọng | There were two critical bugs.
+v: delay | sự chậm trễ | The client wasn't happy with the delay.
+v: on time | đúng hạn | We weren't ready on time.
+v: last sprint | sprint trước | We were very busy last sprint.
+
+@lesson P1-08b
+title: Quá khứ đơn: động từ có quy tắc (-ed)
+formula: S + V-ed (mọi ngôi giống nhau)\nwork → worked · update → updated · plan → planned · try → tried
+theory:
+Quá khứ đơn diễn tả việc **đã xong** tại thời điểm xác định trong quá khứ: yesterday, last week, two days ago, in May.
+Động từ có quy tắc thêm **-ed**, **mọi ngôi giống nhau** (không có -s):
+- Thường: deploy → deploy**ed**, fix → fix**ed**, test → test**ed**
+- Tận cùng e: thêm **-d**: update → update**d**, merge → merge**d**
+- Phụ âm + y → **-ied**: try → tr**ied**, apply → appl**ied**; nhưng nguyên âm + y: deploy → deploy**ed**
+- Một nguyên âm + một phụ âm (âm nhấn): gấp đôi: plan → pla**nn**ed, stop → sto**pp**ed
+Người Việt hay quên đổi thì vì tiếng Việt chỉ thêm "đã". Thấy **yesterday / last / ago** → nhớ **-ed**.
+ex: We deployed the new version yesterday. | Hôm qua chúng tôi deploy bản mới.
+ex: The client approved the spec last week. | Tuần trước khách hàng duyệt đặc tả.
+ex: Minh fixed three bugs this morning. | Sáng nay Minh sửa 3 bug.
+ex: We planned the sprint on Monday. | Thứ Hai chúng tôi lên kế hoạch sprint.
+ex: The tester tried every case. | Tester đã thử mọi trường hợp.
+ex: The server stopped two hours ago. | Server ngừng chạy từ 2 tiếng trước.
+q: We ___ the hotfix last night. | deploy | *deployed | deploied | deploy (nguyên âm + y) → deployed. | past_regular
+q: The client ___ the estimate yesterday. | approve | *approved | approveed | approve tận cùng e → thêm d. | past_regular
+q: Yesterday Lan ___ two bugs. | fix | *fixed | fixes | yesterday → quá khứ. | past_regular
+q: We ___ the release carefully. | planed | *planned | plan | plan → planned (gấp đôi n). | past_regular
+q: The tester ___ to log in, but it failed. | tryed | *tried | try | Phụ âm + y → ied. | past_regular
+q: The build ___ at 3 PM because of a test error. | stop | *stopped | stoped | stop → stopped. | past_regular
+q: Choose the correct sentence. | Last week we test the app. | *Last week we tested the app. | Last week we tests the app. | last week → V-ed. | past_regular
+q: He ___ the meeting minutes after the call. | share | *shared | shareed | share → shared. | past_regular
+q: Fill in: We ___ (update) the database two days ago. | =updated | update → updated. | past_regular
+q: Fill in: The client ___ (call) me this morning. | =called | call → called. | past_regular
+a: The team ___ the user stories last Monday. | review | *reviewed | reviews | Quá khứ → reviewed. | past_regular
+a: We ___ the new rule in April. | applyed | *applied | apply | apply → applied. | past_regular
+a: The tests ___ last night. | pass | *passed | passes | Quá khứ → passed. | past_regular
+a: Choose the correct sentence. | Two days ago she merges the branch. | *Two days ago she merged the branch. | Two days ago she merge the branch. | ago → quá khứ. | past_regular
+a: Fill in: I ___ (ask) the BrSE about the spec yesterday. | =asked | ask → asked. | past_regular
+write: Viết 3 câu báo cáo việc team đã làm hôm qua (động từ có quy tắc).
+v: approve | phê duyệt | The client approved the spec.
+v: merge | gộp (code) | She merged the branch.
+v: apply | áp dụng | We applied the new rule in April.
+v: ago | trước đây (cách đây) | The server stopped two hours ago.
+v: hotfix | bản vá khẩn | We deployed the hotfix last night.
+
+@lesson P1-08c
+title: Quá khứ đơn: động từ bất quy tắc thường dùng trong IT
+formula: write → wrote · send → sent · find → found · build → built\nmake → made · get → got · do → did · have → had · go → went\nbegin → began · take → took · tell → told · meet → met · give → gave
+theory:
+Động từ bất quy tắc không thêm -ed mà **đổi dạng**. Chỉ cần thuộc nhóm hay dùng trong công việc trước:
+- write → **wrote** · send → **sent** · find → **found** · build → **built**
+- make → **made** · get → **got** · do → **did** · have → **had** · go → **went**
+- begin → **began** · take → **took** · tell → **told** · meet → **met** · give → **gave**
+- know → **knew** · think → **thought** · buy → **bought** · leave → **left** · choose → **chose**
+- Giữ nguyên: put → **put**, set → **set**, cut → **cut**, run → **ran** (chú ý: ran)
+Lỗi hay gặp: ~~sended, finded, buyed~~.
+Mẹo học: đưa 5 động từ/ngày vào Anki theo cặp "send – sent".
+ex: I sent the report to the client yesterday. | Hôm qua tôi gửi báo cáo cho khách hàng.
+ex: The tester found a critical bug. | Tester tìm thấy một bug nghiêm trọng.
+ex: We built the first version in two months. | Chúng tôi xây bản đầu tiên trong 2 tháng.
+ex: The project began in January. | Dự án bắt đầu vào tháng Một.
+ex: We had a long meeting this morning. | Sáng nay chúng tôi có một cuộc họp dài.
+ex: The client told us about the new requirement. | Khách hàng nói với chúng tôi về yêu cầu mới.
+q: I ___ the email to the client an hour ago. | sended | *sent | send | send → sent. | past_irregular
+q: The tester ___ two bugs yesterday. | finded | *found | find | find → found. | past_irregular
+q: We ___ the MVP in three months. | builded | *built | build | build → built. | past_irregular
+q: The sprint ___ last Monday. | begined | *began | begin | begin → began. | past_irregular
+q: We ___ a retrospective on Friday. | haved | *had | has | have → had. | past_irregular
+q: The PM ___ the client in Osaka last month. | meeted | *met | meet | meet → met. | past_irregular
+q: Minh ___ the unit tests for this module. | writed | *wrote | write | write → wrote. | past_irregular
+q: The script ___ for 10 minutes and then stopped. | runned | *ran | run | run → ran. | past_irregular
+q: Fill in: The client ___ (give) us positive feedback. | =gave | give → gave. | past_irregular
+q: Fill in: We ___ (choose) Laravel for the backend. | =chose | choose → chose. | past_irregular
+a: She ___ the meeting early because she was sick. | leaved | *left | leave | leave → left. | past_irregular
+a: We ___ a new license last week. | buyed | *bought | buy | buy → bought. | past_irregular
+a: I ___ the answer, but I forgot to reply. | knowed | *knew | know | know → knew. | past_irregular
+a: The deployment ___ two hours. | taked | *took | take | take → took. | past_irregular
+a: Fill in: The team ___ (do) a great job last sprint. | =did | do → did. | past_irregular
+write: Viết 4 câu về tuần trước, dùng ít nhất 4 động từ bất quy tắc khác nhau.
+v: MVP | sản phẩm khả dụng tối thiểu | We built the MVP in three months.
+v: license | giấy phép phần mềm | We bought a new license.
+v: positive feedback | phản hồi tích cực | The client gave us positive feedback.
+v: script | đoạn mã chạy tự động | The script ran for 10 minutes.
+v: choose | lựa chọn | We chose Laravel for the backend.
+
+@lesson P1-08d
+title: Quá khứ đơn: phủ định và câu hỏi với did
+formula: Phủ định: S + didn't + V (nguyên mẫu)\nCâu hỏi: Did + S + V (nguyên mẫu)?\nWh-: What / When / Why + did + S + V?
+theory:
+Giống do/does, nhưng **did** dùng cho **mọi ngôi** ở quá khứ.
+Quy tắc quan trọng: sau **did / didn't** động từ **về nguyên mẫu**.
+- ~~We didn't sent~~ → *We didn't **send** the report.*
+- ~~Did you found~~ → *Did you **find** the root cause?*
+Câu hỏi có từ để hỏi: *What **did** the client **say**? Why **did** the build **fail**?*
+Với to be không dùng did: ~~Did the server down~~ → ***Was** the server down?*
+ex: We didn't finish the task on time. | Chúng tôi không xong task đúng hạn.
+ex: Did you send the invoice? – Yes, I did. | Bạn đã gửi hoá đơn chưa? – Rồi.
+ex: What did the client say? | Khách hàng đã nói gì?
+ex: Why did the build fail? | Vì sao build lỗi?
+ex: The tester didn't find any bugs. | Tester không tìm thấy bug nào.
+ex: When did the issue start? | Vấn đề bắt đầu khi nào?
+q: We ___ the deadline last sprint. | didn't missed | *didn't miss | not missed | didn't + V nguyên mẫu. | past_neg_q
+q: ___ you test the API yesterday? | Do | *Did | Were | Câu hỏi quá khứ → Did. | past_neg_q
+q: Did the client ___ the change request? | approved | *approve | approves | Did + V nguyên mẫu. | past_neg_q
+q: What did the PM ___ in the meeting? | said | *say | says | did + V nguyên mẫu. | past_neg_q
+q: Why ___ the server crash? | was | *did | does | Câu hỏi quá khứ với động từ thường crash → did. | past_neg_q
+q: Choose the correct sentence. | Did the server down? | *Was the server down? | Did the server was down? | down là trạng thái → dùng was, không dùng did. | past_be
+q: Did you find the root cause? – No, I ___ . | don't | *didn't | wasn't | Did → No, I didn't. | past_neg_q
+q: The tester ___ any bugs in the new module. | didn't found | *didn't find | not find | didn't + find. | past_neg_q
+q: Fill in: When ___ the issue start? | =did | Câu hỏi quá khứ → did. | past_neg_q
+q: Fill in: We ___ (not / receive) the files from the client. | =didn't receive / did not receive | didn't + receive. | past_neg_q
+a: She ___ the meeting yesterday. | didn't joined | *didn't join | not joined | didn't + V nguyên mẫu. | past_neg_q
+a: ___ the team finish the sprint goal? | Does | *Did | Was | Quá khứ → Did. | past_neg_q
+a: How did you ___ the problem? | solved | *solve | solves | did + V nguyên mẫu. | past_neg_q
+a: Did you call the client? – Yes, I ___ . | called | *did | was | Trả lời ngắn → Yes, I did. | past_neg_q
+a: Fill in: What ___ the client want in the last meeting? | =did | Câu hỏi quá khứ → did. | past_neg_q
+write: Viết 4 câu hỏi điều tra sự cố (What happened? When did...? Why did...?).
+v: invoice | hoá đơn | Did you send the invoice?
+v: crash | sập, treo | Why did the server crash?
+v: receive | nhận | We didn't receive the files.
+v: sprint goal | mục tiêu sprint | Did the team finish the sprint goal?
+v: happen | xảy ra | What happened yesterday?

@@ -1,0 +1,253 @@
+{
+ "id": "P2-01c",
+ "phase": "P2",
+ "topic": "P2-01",
+ "title": "already / yet / just",
+ "type": "lesson",
+ "theory_md": "## 1. already, yet, just là gì?\nBa trạng từ này thường đi với hiện tại hoàn thành để làm rõ **trạng thái** công việc.\n| Từ | Nghĩa | Loại câu | Vị trí |\n|---|---|---|---|\n| **already** | đã ... rồi (sớm hơn mong đợi) | Khẳng định | Giữa have và V3 |\n| **yet** | chưa / ... chưa? | Phủ định và câu hỏi | Cuối câu |\n| **just** | vừa mới | Khẳng định | Giữa have và V3 |\n\n## 2. Ví dụ theo cấu trúc\n- **already**: *We have **already** deployed the hotfix.*\n- **yet** (phủ định): *The client hasn't replied **yet**.*\n- **yet** (câu hỏi): *Have you tested it **yet**?*\n- **just**: *I have **just** sent you the file.*\n\n## 3. Bộ ba trạng thái công việc\n| Trạng thái | Câu mẫu |\n|---|---|\n| Đã xong | We have **already** finished the API. |\n| Vừa xong | We have **just** finished the API. |\n| Chưa xong | We haven't finished the API **yet**. |\n| Hỏi | Have you finished the API **yet**? |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We haven't yet finished it. (văn nói) | We haven't finished it **yet**. | yet thường đặt cuối câu. |\n| I have sent already it. | I have **already sent** it. | already giữa have và V3. |\n| We have finished it yet. | We have **already** finished it. | yet không dùng trong khẳng định. |\n| The client didn't reply yet. | The client **hasn't replied** yet. | Kiểu Anh chuẩn dùng hiện tại hoàn thành. |\n\n## 5. Từ cùng nhóm\n- **still** (vẫn chưa) mạnh hơn yet, đặt trước haven't: *The vendor **still** hasn't sent the data.* (thể hiện sốt ruột)\n- **so far** (cho đến nay): *We have fixed 20 bugs **so far**.*\n\n> Mẹo: \"**still haven't**\" là cách lịch sự nhưng rõ ràng để nhắc khách hàng rằng việc đang bị chậm.\n\n## 6. Áp dụng trong công việc PM\n- Trả lời nhanh: *I have **just** updated the ticket.*\n- Nhắc việc: *Have you reviewed the PR **yet**?*\n- Báo cáo: *We have **already** completed the UI, but we haven't started the API **yet**.*\n",
+ "formula": "already: đã (sớm hơn mong đợi) – câu khẳng định, giữa have và V3\nyet: chưa / ... chưa? – cuối câu phủ định và câu hỏi\njust: vừa mới – giữa have và V3",
+ "examples": [
+  {
+   "en": "We have already sent the report.",
+   "vi": "Chúng tôi đã gửi báo cáo rồi."
+  },
+  {
+   "en": "The client has just approved the change.",
+   "vi": "Khách hàng vừa duyệt thay đổi."
+  },
+  {
+   "en": "We haven't fixed the bug yet.",
+   "vi": "Chúng tôi chưa sửa bug đó."
+  },
+  {
+   "en": "Have you reviewed the PR yet?",
+   "vi": "Bạn review PR chưa?"
+  },
+  {
+   "en": "The build has just finished.",
+   "vi": "Build vừa chạy xong."
+  },
+  {
+   "en": "I've already told the team.",
+   "vi": "Tôi đã nói với team rồi."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We have ___ deployed the hotfix. You can check it now.",
+   "explain_vi": "Đã xong rồi → already.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "still",
+    "already",
+    "yet"
+   ],
+   "answer": 1,
+   "id": "P2-01c-q1"
+  },
+  {
+   "question": "We haven't received the payment ___ .",
+   "explain_vi": "Cuối câu phủ định → yet.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "just",
+    "yet",
+    "already"
+   ],
+   "answer": 1,
+   "id": "P2-01c-q2"
+  },
+  {
+   "question": "Have you finished the estimate ___ ?",
+   "explain_vi": "Câu hỏi \"... chưa?\" → yet.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "already",
+    "yet",
+    "just"
+   ],
+   "answer": 1,
+   "id": "P2-01c-q3"
+  },
+  {
+   "question": "The client has ___ called. He wants a meeting now.",
+   "explain_vi": "Vừa mới → just.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "just",
+    "ever",
+    "yet"
+   ],
+   "answer": 0,
+   "id": "P2-01c-q4"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "already giữa have và V3.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "I have already sent the email.",
+    "I already have sent yet the email.",
+    "I have sent already the email."
+   ],
+   "answer": 0,
+   "id": "P2-01c-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "yet ở cuối câu phủ định.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "We haven't yet finished testing yet.",
+    "We have finished testing yet.",
+    "We haven't finished testing yet."
+   ],
+   "answer": 2,
+   "id": "P2-01c-q6"
+  },
+  {
+   "question": "The meeting has ___ started. Please join quickly.",
+   "explain_vi": "Vừa bắt đầu → just.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "already yet",
+    "yet",
+    "just"
+   ],
+   "answer": 2,
+   "id": "P2-01c-q7"
+  },
+  {
+   "question": "___ you sent the minutes yet?",
+   "explain_vi": "Have + S + V3 + yet?",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "Did",
+    "Have",
+    "Are"
+   ],
+   "answer": 1,
+   "id": "P2-01c-q8"
+  },
+  {
+   "question": "Fill in: The tester has ___ found three bugs, and it's only 10 AM. (đã)",
+   "explain_vi": "Đã (sớm) → already.",
+   "errorType": "already_yet_just",
+   "kind": "fill_blank",
+   "answers": [
+    "already"
+   ],
+   "id": "P2-01c-q9"
+  },
+  {
+   "question": "Fill in: The client hasn't signed the contract ___ .",
+   "explain_vi": "Cuối câu phủ định → yet.",
+   "errorType": "already_yet_just",
+   "kind": "fill_blank",
+   "answers": [
+    "yet"
+   ],
+   "id": "P2-01c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "I've ___ finished the slides. Do you want to see them?",
+   "explain_vi": "Vừa xong → just.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "still",
+    "yet",
+    "just"
+   ],
+   "answer": 2,
+   "id": "P2-01c-a1"
+  },
+  {
+   "question": "Has the server restarted ___ ?",
+   "explain_vi": "Câu hỏi → yet.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "yet",
+    "just",
+    "already"
+   ],
+   "answer": 0,
+   "id": "P2-01c-a2"
+  },
+  {
+   "question": "Don't send it. I've ___ sent it.",
+   "explain_vi": "Đã gửi rồi → already.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "already",
+    "yet",
+    "ever"
+   ],
+   "answer": 0,
+   "id": "P2-01c-a3"
+  },
+  {
+   "question": "We haven't decided ___ .",
+   "explain_vi": "Phủ định cuối câu → yet.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "just",
+    "already",
+    "yet"
+   ],
+   "answer": 2,
+   "id": "P2-01c-a4"
+  },
+  {
+   "question": "Fill in: The new tester has ___ arrived. She is in the lobby now. (vừa)",
+   "explain_vi": "Vừa mới → just.",
+   "errorType": "already_yet_just",
+   "kind": "fill_blank",
+   "answers": [
+    "just"
+   ],
+   "id": "P2-01c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu cập nhật trạng thái công việc dùng already, yet, just.",
+ "vocab": [
+  {
+   "en": "payment",
+   "vi": "khoản thanh toán",
+   "example": "We haven't received the payment yet."
+  },
+  {
+   "en": "minutes",
+   "vi": "biên bản họp",
+   "example": "Have you sent the minutes yet?"
+  },
+  {
+   "en": "slides",
+   "vi": "bài trình chiếu",
+   "example": "I've just finished the slides."
+  },
+  {
+   "en": "decide",
+   "vi": "quyết định",
+   "example": "We haven't decided yet."
+  },
+  {
+   "en": "lobby",
+   "vi": "sảnh",
+   "example": "She is in the lobby now."
+  }
+ ]
+}

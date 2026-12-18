@@ -1,0 +1,253 @@
+{
+ "id": "P1-06a",
+ "phase": "P1",
+ "topic": "P1-06",
+ "title": "There is / There are: khẳng định và phủ định",
+ "type": "lesson",
+ "theory_md": "## 1. There is / There are nghĩa là gì?\n**There is / There are** = **\"có\"** theo nghĩa **tồn tại** (có cái gì đó ở đâu đó). Đây là cấu trúc rất hay dùng khi báo cáo tình trạng.\n- *There **is** a bug in the cart page.* (Có một bug ở trang giỏ hàng)\n- *There **are** three open issues.* (Có ba issue đang mở)\n\n## 2. Cấu trúc\n| Thể | Số ít / không đếm được | Số nhiều |\n|---|---|---|\n| Khẳng định | There **is** (There's) + N | There **are** + N số nhiều |\n| Phủ định | There **isn't** any + N / There **is no** + N | There **aren't** any + N / There **are no** + N |\n| Quá khứ | There **was** | There **were** |\n\n## 3. Chọn is hay are\nChọn theo **danh từ đứng ngay sau**:\n- *There **is** a bug.* (a bug: số ít)\n- *There **is** some feedback.* (feedback: không đếm được)\n- *There **are** two bugs.* (two bugs: số nhiều)\n- Khi liệt kê, chọn theo **danh từ đầu tiên**: *There **is** a bug and two warnings.*\n\n## 4. Hai cách nói phủ định\n| Cách | Ví dụ | Ghi chú |\n|---|---|---|\n| isn't / aren't + any | There **aren't any** blockers. | Phổ biến khi nói |\n| is / are + no | There **are no** blockers. | Nhấn mạnh hơn, hay dùng khi viết |\n| Không dùng cả hai | ~~There aren't no blockers.~~ | Phủ định hai lần là sai |\n\n## 5. Phân biệt There is / have / It is\n| Ý muốn nói | Đúng | Sai (dịch từng chữ) |\n|---|---|---|\n| Có 3 bug trong module này | **There are** three bugs in this module. | ~~It has three bugs.~~ |\n| Module này có 3 màn hình (sở hữu, thuộc về) | This module **has** three screens. | (cả hai đều được) |\n| Đó là một bug | **It is** a bug. | ~~There is a bug.~~ (khác nghĩa) |\n\n## 6. Lỗi người Việt hay mắc\n| Sai | Đúng |\n|---|---|\n| Have three bugs in the page. | **There are** three bugs on the page. |\n| There is many risks. | There **are** many risks. |\n| There are a lot of feedbacks. | There **is** a lot of **feedback**. |\n| There aren't no issues. | There **are no** issues. / There **aren't any** issues. |\n\n> Mẹo: muốn nói \"có ... ở đâu đó\" mà câu không có chủ ngữ rõ ràng → nghĩ ngay đến **There is / There are**.\n\n## 7. Áp dụng trong công việc PM\n- Báo cáo daily: *There **are no** blockers today. There **is** one risk: the test data is not ready.*\n- Báo cáo tuần: *There **were** 5 bugs last week. Now there **are** only 2 open bugs.*\n",
+ "formula": "There is + danh từ số ít / không đếm được\nThere are + danh từ số nhiều\nPhủ định: There isn't (any) / There aren't any / There is no",
+ "examples": [
+  {
+   "en": "There is a bug in the cart page.",
+   "vi": "Có một bug ở trang giỏ hàng."
+  },
+  {
+   "en": "There are three open issues.",
+   "vi": "Có 3 issue đang mở."
+  },
+  {
+   "en": "There are no blockers today.",
+   "vi": "Hôm nay không có vướng mắc nào."
+  },
+  {
+   "en": "There isn't enough time for UAT.",
+   "vi": "Không đủ thời gian cho UAT."
+  },
+  {
+   "en": "There is some feedback from the client.",
+   "vi": "Có một số phản hồi từ khách hàng."
+  },
+  {
+   "en": "There are 12 people in the project.",
+   "vi": "Dự án có 12 người."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "___ a problem with the VPN.",
+   "explain_vi": "a problem số ít → There is.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There are",
+    "There is",
+    "It has"
+   ],
+   "answer": 1,
+   "id": "P1-06a-q1"
+  },
+  {
+   "question": "___ five tasks in the backlog.",
+   "explain_vi": "five tasks số nhiều → There are.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "It has",
+    "There are",
+    "There is"
+   ],
+   "answer": 1,
+   "id": "P1-06a-q2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "\"Có\" (tồn tại) → There are + số nhiều.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There is two bugs on this page.",
+    "It has two bugs in this page.",
+    "There are two bugs on this page."
+   ],
+   "answer": 2,
+   "id": "P1-06a-q3"
+  },
+  {
+   "question": "There ___ any blockers.",
+   "explain_vi": "blockers số nhiều → aren't any.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "not",
+    "aren't",
+    "isn't"
+   ],
+   "answer": 1,
+   "id": "P1-06a-q4"
+  },
+  {
+   "question": "There is ___ time left. We must hurry.",
+   "explain_vi": "There is no + danh từ.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "no any",
+    "no",
+    "not"
+   ],
+   "answer": 1,
+   "id": "P1-06a-q5"
+  },
+  {
+   "question": "___ some new information about the API.",
+   "explain_vi": "information không đếm được → There is.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There is",
+    "It is",
+    "There are"
+   ],
+   "answer": 0,
+   "id": "P1-06a-q6"
+  },
+  {
+   "question": "There ___ a lot of feedback from users.",
+   "explain_vi": "feedback không đếm được → is.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "have",
+    "are"
+   ],
+   "answer": 0,
+   "id": "P1-06a-q7"
+  },
+  {
+   "question": "There aren't ___ test cases for this feature.",
+   "explain_vi": "Phủ định aren't + any.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "any",
+    "no",
+    "some"
+   ],
+   "answer": 0,
+   "id": "P1-06a-q8"
+  },
+  {
+   "question": "Fill in: ___ ___ two meetings today. (Có 2 cuộc họp)",
+   "explain_vi": "Số nhiều → There are.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "There are"
+   ],
+   "id": "P1-06a-q9"
+  },
+  {
+   "question": "Fill in: There ___ no budget for overtime.",
+   "explain_vi": "budget không đếm được → is.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "is"
+   ],
+   "id": "P1-06a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "___ a new request from the client.",
+   "explain_vi": "Số ít → There is.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There is",
+    "There are",
+    "It has"
+   ],
+   "answer": 0,
+   "id": "P1-06a-a1"
+  },
+  {
+   "question": "___ 20 screens in this app.",
+   "explain_vi": "Số nhiều → There are.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "It is",
+    "There is",
+    "There are"
+   ],
+   "answer": 2,
+   "id": "P1-06a-a2"
+  },
+  {
+   "question": "There isn't ___ space on the server.",
+   "explain_vi": "isn't + any.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "any",
+    "no"
+   ],
+   "answer": 1,
+   "id": "P1-06a-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "many risks số nhiều → There are.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There are many risks.",
+    "There is many risks.",
+    "It has many risks."
+   ],
+   "answer": 0,
+   "id": "P1-06a-a4"
+  },
+  {
+   "question": "Fill in: There ___ no issues in this release.",
+   "explain_vi": "issues số nhiều → are.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "are"
+   ],
+   "id": "P1-06a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu mô tả tình trạng dự án hôm nay (There is / There are / There are no...).",
+ "vocab": [
+  {
+   "en": "blocker",
+   "vi": "vướng mắc chặn tiến độ",
+   "example": "There are no blockers today."
+  },
+  {
+   "en": "backlog",
+   "vi": "danh sách công việc tồn",
+   "example": "There are five tasks in the backlog."
+  },
+  {
+   "en": "UAT",
+   "vi": "kiểm thử chấp nhận người dùng",
+   "example": "There isn't enough time for UAT."
+  },
+  {
+   "en": "budget",
+   "vi": "ngân sách",
+   "example": "There is no budget for overtime."
+  },
+  {
+   "en": "open issue",
+   "vi": "vấn đề đang mở",
+   "example": "There are three open issues."
+  }
+ ]
+}

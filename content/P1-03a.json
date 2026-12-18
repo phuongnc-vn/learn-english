@@ -1,0 +1,253 @@
+{
+ "id": "P1-03a",
+ "phase": "P1",
+ "topic": "P1-03",
+ "title": "Hiện tại đơn: câu khẳng định",
+ "type": "lesson",
+ "theory_md": "## 1. Thì hiện tại đơn dùng khi nào?\nThì hiện tại đơn (Present Simple) là thì dùng nhiều nhất trong mô tả công việc, quy trình và hệ thống.\n| Cách dùng | Ví dụ |\n|---|---|\n| Thói quen, việc lặp lại | We **hold** a daily meeting at 9 AM. |\n| Lịch cố định, quy trình | The sprint **starts** every other Monday. |\n| Sự thật, đặc điểm hệ thống | The system **runs** on AWS. The API **returns** JSON. |\n| Công việc, vai trò | She **manages** the QA team. |\n| Lịch trình (tàu xe, sự kiện) | The meeting **starts** at 10 AM tomorrow. |\n\n## 2. Cấu trúc câu khẳng định\n| Chủ ngữ | Động từ | Ví dụ |\n|---|---|---|\n| I / You / We / They / số nhiều | V nguyên mẫu | We **use** Scrum. The developers **write** tests. |\n| He / She / It / số ít | V + **s / es** | The client **wants** a demo. Lan **fixes** bugs. |\n\n## 3. Quy tắc thêm -s / -es cho ngôi thứ 3 số ít\n| Quy tắc | Ví dụ |\n|---|---|\n| Thông thường: + s | work → works, test → tests, need → needs |\n| Tận cùng s, ss, x, ch, sh, o: + es | fix → fixes, watch → watches, push → pushes, go → goes, do → does |\n| Phụ âm + y: bỏ y + ies | try → tries, apply → applies, carry → carries |\n| Nguyên âm + y: + s | play → plays, deploy → deploys, say → says |\n| Bất quy tắc | have → **has** |\n\nCách đọc đuôi -s: /s/ sau p, t, k (tests, checks); /ɪz/ sau s, x, ch, sh (fixes, pushes); /z/ trường hợp còn lại (needs, runs).\n\n## 4. Chủ ngữ nào là ngôi thứ 3 số ít?\n- he, she, it\n- Một người: Lan, the PM, the client, my manager\n- Một vật, một hệ thống: the server, the API, this module\n- Danh từ tập thể: the team, the company\n- Danh từ không đếm được: the data, the software\n- Đại từ bất định: everyone, someone, nobody → *Everyone **knows** the rule.*\n\n## 5. Lỗi người Việt hay mắc (rất phổ biến)\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The client want a demo. | The client **wants** a demo. | Chủ ngữ số ít → thêm s. |\n| The system run on Linux. | The system **runs** on Linux. | Chủ ngữ số ít → thêm s. |\n| The project have 3 phases. | The project **has** 3 phases. | have → has. |\n| The developers checks the code. | The developers **check** the code. | Số nhiều → không thêm s. |\n| Everyone know the deadline. | Everyone **knows** the deadline. | everyone là số ít. |\n\n> Mẹo: trước khi gửi email, quét từng câu: tìm chủ ngữ, nếu là MỘT người/vật thì động từ phải có -s. Đây là lỗi người bản xứ nhận ra ngay.\n\n## 6. Áp dụng trong công việc PM\n- Mô tả quy trình: *The BrSE **translates** the spec. The team **estimates** each task. The PM **reports** to the client every Friday.*\n- Mô tả hệ thống: *The batch job **runs** at 2 AM and **sends** a report to the admin.*\n",
+ "formula": "I / You / We / They + V\nHe / She / It / danh từ số ít + V-s / V-es",
+ "examples": [
+  {
+   "en": "We hold a daily meeting at 9 AM.",
+   "vi": "Chúng tôi họp hằng ngày lúc 9 giờ."
+  },
+  {
+   "en": "The client sends feedback every Friday.",
+   "vi": "Khách hàng gửi phản hồi mỗi thứ Sáu."
+  },
+  {
+   "en": "Our team uses Scrum.",
+   "vi": "Team chúng tôi dùng Scrum."
+  },
+  {
+   "en": "The QA team tests every release.",
+   "vi": "Team QA kiểm thử mọi bản phát hành."
+  },
+  {
+   "en": "Lan fixes bugs very quickly.",
+   "vi": "Lan sửa bug rất nhanh."
+  },
+  {
+   "en": "The project has two phases.",
+   "vi": "Dự án có hai giai đoạn."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The client ___ a weekly report.",
+   "explain_vi": "The client số ít → wants.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "wanting",
+    "wants",
+    "want"
+   ],
+   "answer": 1,
+   "id": "P1-03a-q1"
+  },
+  {
+   "question": "Our developers ___ code reviews every day.",
+   "explain_vi": "Our developers số nhiều → do.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "do",
+    "doing",
+    "does"
+   ],
+   "answer": 0,
+   "id": "P1-03a-q2"
+  },
+  {
+   "question": "The system ___ on AWS.",
+   "explain_vi": "The system số ít → runs.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "run",
+    "runs",
+    "running"
+   ],
+   "answer": 1,
+   "id": "P1-03a-q3"
+  },
+  {
+   "question": "Minh ___ the bugs in the morning.",
+   "explain_vi": "fix tận cùng x → fixes.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "fixes",
+    "fix",
+    "fixs"
+   ],
+   "answer": 0,
+   "id": "P1-03a-q4"
+  },
+  {
+   "question": "The project ___ three milestones.",
+   "explain_vi": "have với ngôi 3 số ít → has.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "haves",
+    "have",
+    "has"
+   ],
+   "answer": 2,
+   "id": "P1-03a-q5"
+  },
+  {
+   "question": "She ___ to the office by bus.",
+   "explain_vi": "go → goes.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "go",
+    "gos",
+    "goes"
+   ],
+   "answer": 2,
+   "id": "P1-03a-q6"
+  },
+  {
+   "question": "The PM ___ to solve every problem.",
+   "explain_vi": "Phụ âm + y → ies.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "tries",
+    "trys",
+    "try"
+   ],
+   "answer": 0,
+   "id": "P1-03a-q7"
+  },
+  {
+   "question": "We ___ the release notes on Backlog.",
+   "explain_vi": "We → V nguyên mẫu.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "writing",
+    "write",
+    "writes"
+   ],
+   "answer": 1,
+   "id": "P1-03a-q8"
+  },
+  {
+   "question": "Fill in: The team ___ (use) GitHub Actions for CI.",
+   "explain_vi": "The team số ít → uses.",
+   "errorType": "present_simple_s",
+   "kind": "fill_blank",
+   "answers": [
+    "uses"
+   ],
+   "id": "P1-03a-q9"
+  },
+  {
+   "question": "Fill in: The tester ___ (check) every ticket.",
+   "explain_vi": "The tester số ít → checks.",
+   "errorType": "present_simple_s",
+   "kind": "fill_blank",
+   "answers": [
+    "checks"
+   ],
+   "id": "P1-03a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The BrSE ___ Japanese and Vietnamese.",
+   "explain_vi": "Ngôi 3 số ít → speaks.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "speakes",
+    "speak",
+    "speaks"
+   ],
+   "answer": 2,
+   "id": "P1-03a-a1"
+  },
+  {
+   "question": "The testers ___ the app on iOS and Android.",
+   "explain_vi": "The testers số nhiều → test.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "tests",
+    "test",
+    "testing"
+   ],
+   "answer": 1,
+   "id": "P1-03a-a2"
+  },
+  {
+   "question": "This API ___ JSON data.",
+   "explain_vi": "This API số ít → returns.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "returnes",
+    "returns",
+    "return"
+   ],
+   "answer": 1,
+   "id": "P1-03a-a3"
+  },
+  {
+   "question": "He ___ the daily report every evening.",
+   "explain_vi": "do → does.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "dos",
+    "do",
+    "does"
+   ],
+   "answer": 2,
+   "id": "P1-03a-a4"
+  },
+  {
+   "question": "Fill in: The meeting ___ (start) at 9 AM.",
+   "explain_vi": "The meeting số ít → starts.",
+   "errorType": "present_simple_s",
+   "kind": "fill_blank",
+   "answers": [
+    "starts"
+   ],
+   "id": "P1-03a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu mô tả quy trình làm việc của team bạn (ai làm gì, khi nào), chú ý -s/-es.",
+ "vocab": [
+  {
+   "en": "daily meeting",
+   "vi": "họp hằng ngày",
+   "example": "We hold a daily meeting at 9 AM."
+  },
+  {
+   "en": "release",
+   "vi": "bản phát hành / phát hành",
+   "example": "The QA team tests every release."
+  },
+  {
+   "en": "code review",
+   "vi": "review mã nguồn",
+   "example": "Our developers do code reviews every day."
+  },
+  {
+   "en": "phase",
+   "vi": "giai đoạn",
+   "example": "The project has two phases."
+  },
+  {
+   "en": "weekly report",
+   "vi": "báo cáo tuần",
+   "example": "The client wants a weekly report."
+  }
+ ]
+}

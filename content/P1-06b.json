@@ -1,0 +1,253 @@
+{
+ "id": "P1-06b",
+ "phase": "P1",
+ "topic": "P1-06",
+ "title": "There is / There are: câu hỏi và How many / How much",
+ "type": "lesson",
+ "theory_md": "## 1. Câu hỏi với There is / There are\nĐảo **is / are** lên trước **there**.\n| Loại | Cấu trúc | Ví dụ | Trả lời ngắn |\n|---|---|---|---|\n| Số ít / không đếm được | **Is there** + N? | **Is there** a meeting today? | Yes, there is. / No, there isn't. |\n| Số nhiều | **Are there** + (any) N? | **Are there** any questions? | Yes, there are. / No, there aren't. |\n| Quá khứ | **Was there / Were there** ...? | **Were there** any errors last night? | Yes, there were. |\n\n## 2. How many / How much\n| Từ để hỏi | Dùng với | Cấu trúc | Ví dụ |\n|---|---|---|---|\n| How many | Danh từ đếm được số nhiều | How many + N + **are there**? | How many bugs **are there**? |\n| How much | Danh từ không đếm được | How much + N + **is there**? | How much time **is there** before the deadline? |\n\nCũng có thể hỏi bằng have: *How many testers **do you have**?* (tự nhiên hơn khi hỏi về đội của người khác).\n\n## 3. some / any\n| Từ | Dùng trong | Ví dụ |\n|---|---|---|\n| some | Câu khẳng định, lời mời, đề nghị | There is **some** feedback. Would you like **some** coffee? |\n| any | Câu phủ định, câu hỏi | Are there **any** questions? There aren't **any** errors. |\n\n## 4. Câu hỏi PM dùng hằng ngày\n| Câu hỏi | Khi nào dùng |\n|---|---|\n| **Are there any** questions? | Cuối buổi họp, cuối buổi demo |\n| **Is there anything** else? | Kết thúc trao đổi |\n| **Are there any** blockers? | Daily meeting |\n| **Is there any** risk for this plan? | Review kế hoạch |\n| **Is there** a deadline for this request? | Nhận yêu cầu mới |\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng |\n|---|---|\n| There is a risk? | **Is there** a risk? |\n| How many bugs there are? | How many bugs **are there**? |\n| How much developers are there? | How **many** developers are there? |\n| Are there some questions? | Are there **any** questions? |\n\n> Mẹo: Đếm được → **many**, không đếm được → **much**. Câu hỏi và phủ định → **any**.\n\n## 6. Áp dụng trong công việc PM\n- Kết thúc demo: *That's all for today's demo. **Are there any** questions or comments?*\n- Kiểm tra trước release: *Are there any open critical bugs? How many test cases are there in total?*",
+ "formula": "Is there + số ít / không đếm được?\nAre there + số nhiều?\nHow many + danh từ số nhiều + are there?\nHow much + danh từ không đếm được + is there?",
+ "examples": [
+  {
+   "en": "Are there any questions?",
+   "vi": "Có câu hỏi nào không?"
+  },
+  {
+   "en": "Is there a meeting this afternoon? – Yes, there is.",
+   "vi": "Chiều nay có họp không? – Có."
+  },
+  {
+   "en": "How many bugs are there in this release?",
+   "vi": "Bản phát hành này có bao nhiêu bug?"
+  },
+  {
+   "en": "How much time is there before the deadline?",
+   "vi": "Còn bao nhiêu thời gian trước deadline?"
+  },
+  {
+   "en": "Is there anything else?",
+   "vi": "Còn gì nữa không?"
+  },
+  {
+   "en": "Are there any risks for this plan?",
+   "vi": "Kế hoạch này có rủi ro nào không?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "___ any questions?",
+   "explain_vi": "questions số nhiều → Are there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "Is there",
+    "There are",
+    "Are there"
+   ],
+   "answer": 2,
+   "id": "P1-06b-q1"
+  },
+  {
+   "question": "___ a test server for UAT?",
+   "explain_vi": "Số ít → Is there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "Is there",
+    "Has it",
+    "Are there"
+   ],
+   "answer": 0,
+   "id": "P1-06b-q2"
+  },
+  {
+   "question": "How ___ bugs are there?",
+   "explain_vi": "bugs đếm được → many.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "much",
+    "lot",
+    "many"
+   ],
+   "answer": 2,
+   "id": "P1-06b-q3"
+  },
+  {
+   "question": "How ___ budget is there for Q2?",
+   "explain_vi": "budget không đếm được → much.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "many",
+    "much",
+    "lot"
+   ],
+   "answer": 1,
+   "id": "P1-06b-q4"
+  },
+  {
+   "question": "Is there a meeting today? – No, ___ .",
+   "explain_vi": "Is there → No, there isn't.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "there aren't",
+    "it isn't",
+    "there isn't"
+   ],
+   "answer": 2,
+   "id": "P1-06b-q5"
+  },
+  {
+   "question": "How many developers ___ in your team?",
+   "explain_vi": "How many + số nhiều + are there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "are there",
+    "is there",
+    "there are"
+   ],
+   "answer": 0,
+   "id": "P1-06b-q6"
+  },
+  {
+   "question": "___ anything else?",
+   "explain_vi": "anything → số ít → Is there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "Are there",
+    "Is it",
+    "Is there"
+   ],
+   "answer": 2,
+   "id": "P1-06b-q7"
+  },
+  {
+   "question": "Choose the correct question.",
+   "explain_vi": "Đảo Is lên trước there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "Has there a risk?",
+    "Is there a risk?",
+    "There is a risk?"
+   ],
+   "answer": 1,
+   "id": "P1-06b-q8"
+  },
+  {
+   "question": "Fill in: ___ ___ any blockers today?",
+   "explain_vi": "blockers số nhiều → Are there.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "Are there"
+   ],
+   "id": "P1-06b-q9"
+  },
+  {
+   "question": "Fill in: How ___ information is there in the spec?",
+   "explain_vi": "information không đếm được → much.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "much"
+   ],
+   "id": "P1-06b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "___ any changes in the scope?",
+   "explain_vi": "changes số nhiều → Are there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "Are there",
+    "Is there",
+    "There are"
+   ],
+   "answer": 0,
+   "id": "P1-06b-a1"
+  },
+  {
+   "question": "How ___ screens are there?",
+   "explain_vi": "screens đếm được → many.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "many",
+    "lot of",
+    "much"
+   ],
+   "answer": 0,
+   "id": "P1-06b-a2"
+  },
+  {
+   "question": "Are there any risks? – Yes, ___ .",
+   "explain_vi": "Are there → Yes, there are.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "there are",
+    "there is",
+    "they are"
+   ],
+   "answer": 0,
+   "id": "P1-06b-a3"
+  },
+  {
+   "question": "___ a problem with the build?",
+   "explain_vi": "Số ít → Is there.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "Does it",
+    "Is there",
+    "Are there"
+   ],
+   "answer": 1,
+   "id": "P1-06b-a4"
+  },
+  {
+   "question": "Fill in: How ___ time is there before the release?",
+   "explain_vi": "time không đếm được → much.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "much"
+   ],
+   "id": "P1-06b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu hỏi bạn dùng để kết thúc cuộc họp hoặc kiểm tra tình trạng dự án.",
+ "vocab": [
+  {
+   "en": "question",
+   "vi": "câu hỏi",
+   "example": "Are there any questions?"
+  },
+  {
+   "en": "risk",
+   "vi": "rủi ro",
+   "example": "Are there any risks for this plan?"
+  },
+  {
+   "en": "scope",
+   "vi": "phạm vi",
+   "example": "Are there any changes in the scope?"
+  },
+  {
+   "en": "anything else",
+   "vi": "còn gì khác",
+   "example": "Is there anything else?"
+  },
+  {
+   "en": "screen",
+   "vi": "màn hình",
+   "example": "How many screens are there?"
+  }
+ ]
+}

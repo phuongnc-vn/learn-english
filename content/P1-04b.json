@@ -1,0 +1,253 @@
+{
+ "id": "P1-04b",
+ "phase": "P1",
+ "topic": "P1-04",
+ "title": "Câu hỏi hiện tại đơn: Do / Does và Wh-",
+ "type": "lesson",
+ "theory_md": "## 1. Câu hỏi Yes/No với Do / Does\nĐặt **Do / Does lên đầu câu**, động từ chính về **nguyên mẫu**.\n| Chủ ngữ | Cấu trúc | Ví dụ |\n|---|---|---|\n| I / you / we / they / số nhiều | **Do** + S + V? | **Do** you **use** Docker? |\n| he / she / it / số ít | **Does** + S + V? | **Does** the client **need** a demo? |\n\nTrả lời ngắn: *Yes, I do. / No, I don't. / Yes, it does. / No, it doesn't.*\n\n## 2. Câu hỏi có từ để hỏi (Wh-)\nCấu trúc: **Wh- + do / does + S + V nguyên mẫu?**\n| Từ để hỏi | Nghĩa | Ví dụ |\n|---|---|---|\n| What | gì | What **do** you **need** from us? |\n| When | khi nào | When **does** the sprint **start**? |\n| Where | ở đâu | Where **do** we **store** the logs? |\n| Who (tân ngữ) | ai (bị tác động) | Who **do** we **contact** for server issues? |\n| Why | tại sao | Why **does** the build **fail**? |\n| How | như thế nào | How **does** the login flow **work**? |\n| How often | bao lâu một lần | How often **do** you **deploy**? |\n| How long | bao lâu | How long **does** the test **take**? |\n| How many / How much | bao nhiêu | How many testers **do** you **have**? |\n\n## 3. Trường hợp đặc biệt: Who / What làm chủ ngữ\nKhi **Who / What** chính là **người/vật làm hành động**, **không** dùng do/does, động từ chia như ngôi 3 số ít.\n| Hỏi về chủ ngữ (không do) | Hỏi về tân ngữ (có do) |\n|---|---|\n| **Who approves** the PR? (Ai duyệt?) | **Who do** you **report** to? (Bạn báo cáo cho ai?) |\n| **What happens** after login? | **What do** you **need**? |\n\n## 4. Câu hỏi với to be khác câu hỏi với động từ thường\n| to be | động từ thường |\n|---|---|\n| **Is** the server down? | **Does** the server **restart** automatically? |\n| **Are** you busy? | **Do** you **have** time? |\n| Where **is** the file? | Where **do** you **keep** the file? |\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Does the API returns JSON? | Does the API **return** JSON? | Sau Does dùng V nguyên mẫu. |\n| You use Docker? | **Do you** use Docker? | Văn viết cần trợ động từ. |\n| When the sprint starts? | When **does** the sprint **start**? | Wh- + does + S + V. |\n| Who does approve the PR? | Who **approves** the PR? | Who là chủ ngữ → không dùng does. |\n| What you need? | What **do** you need? | Thiếu do. |\n\n> Mẹo: câu hỏi chỉ có một chỗ chia động từ. Đã có Does thì động từ chính để nguyên mẫu.\n\n## 6. Áp dụng trong công việc PM\nCâu hỏi khi thu thập yêu cầu (requirement gathering):\n- *Who **uses** this system? How many users **do** you **have**?*\n- *What **does** the system **do** when the payment fails?*\n- *Do you **need** a mobile version? When **do** you **want** to go live?*\n",
+ "formula": "Yes/No: Do / Does + S + V?\nWh-: What / When / Where / Who / How + do / does + S + V?\nTrả lời ngắn: Yes, it does. / No, they don't.",
+ "examples": [
+  {
+   "en": "Does the client need a demo? – Yes, he does.",
+   "vi": "Khách hàng có cần demo không? – Có."
+  },
+  {
+   "en": "Do you use Scrum? – No, we don't.",
+   "vi": "Các bạn có dùng Scrum không? – Không."
+  },
+  {
+   "en": "When does the sprint start?",
+   "vi": "Khi nào sprint bắt đầu?"
+  },
+  {
+   "en": "Where do we store the logs?",
+   "vi": "Chúng ta lưu log ở đâu?"
+  },
+  {
+   "en": "How often do you deploy?",
+   "vi": "Bao lâu các bạn deploy một lần?"
+  },
+  {
+   "en": "Who approves the pull requests?",
+   "vi": "Ai duyệt pull request?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "___ the tester work on weekends?",
+   "explain_vi": "the tester số ít → Does.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "Do",
+    "Is",
+    "Does"
+   ],
+   "answer": 2,
+   "id": "P1-04b-q1"
+  },
+  {
+   "question": "Does the API ___ XML?",
+   "explain_vi": "Sau Does dùng V nguyên mẫu.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "returning",
+    "returns",
+    "return"
+   ],
+   "answer": 2,
+   "id": "P1-04b-q2"
+  },
+  {
+   "question": "___ you use GitHub or GitLab?",
+   "explain_vi": "you → Do.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "Do",
+    "Are",
+    "Does"
+   ],
+   "answer": 0,
+   "id": "P1-04b-q3"
+  },
+  {
+   "question": "Do the developers write unit tests? – Yes, ___ .",
+   "explain_vi": "they → do.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "they are",
+    "they do",
+    "they does"
+   ],
+   "answer": 1,
+   "id": "P1-04b-q4"
+  },
+  {
+   "question": "___ does the meeting start? – At 9 AM.",
+   "explain_vi": "Hỏi thời gian → When.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "When",
+    "Who",
+    "Where"
+   ],
+   "answer": 0,
+   "id": "P1-04b-q5"
+  },
+  {
+   "question": "___ do you deploy? – Twice a week.",
+   "explain_vi": "Hỏi tần suất → How often.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "How often",
+    "When often",
+    "How"
+   ],
+   "answer": 0,
+   "id": "P1-04b-q6"
+  },
+  {
+   "question": "Who ___ the pull requests?",
+   "explain_vi": "Who là chủ ngữ → không dùng does; động từ chia ngôi 3 số ít.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "does approve",
+    "approve",
+    "approves"
+   ],
+   "answer": 2,
+   "id": "P1-04b-q7"
+  },
+  {
+   "question": "Choose the correct question.",
+   "explain_vi": "Wh- + do + you + V.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "What does you need from us?",
+    "What you need from us?",
+    "What do you need from us?"
+   ],
+   "answer": 2,
+   "id": "P1-04b-q8"
+  },
+  {
+   "question": "Fill in: ___ the client speak English?",
+   "explain_vi": "the client số ít → Does.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "Does"
+   ],
+   "id": "P1-04b-q9"
+  },
+  {
+   "question": "Fill in: Where ___ we store the backups?",
+   "explain_vi": "we → do.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "do"
+   ],
+   "id": "P1-04b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "___ your team use Docker?",
+   "explain_vi": "your team số ít → Does.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "Do",
+    "Is",
+    "Does"
+   ],
+   "answer": 2,
+   "id": "P1-04b-a1"
+  },
+  {
+   "question": "Does the system ___ two-factor login?",
+   "explain_vi": "Sau Does dùng V nguyên mẫu.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "support",
+    "supported",
+    "supports"
+   ],
+   "answer": 0,
+   "id": "P1-04b-a2"
+  },
+  {
+   "question": "___ do you write the weekly report? – On Friday.",
+   "explain_vi": "Hỏi thời gian → When.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "Where",
+    "When",
+    "What"
+   ],
+   "answer": 1,
+   "id": "P1-04b-a3"
+  },
+  {
+   "question": "Does the BrSE join the meeting? – No, ___ .",
+   "explain_vi": "he → doesn't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "he doesn't",
+    "he isn't",
+    "he don't"
+   ],
+   "answer": 0,
+   "id": "P1-04b-a4"
+  },
+  {
+   "question": "Fill in: How ___ the deployment process work?",
+   "explain_vi": "the deployment process số ít → does.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "does"
+   ],
+   "id": "P1-04b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu hỏi bạn muốn hỏi khách hàng ở buổi kick-off (dùng Do/Does và Wh-).",
+ "vocab": [
+  {
+   "en": "store",
+   "vi": "lưu trữ",
+   "example": "Where do we store the logs?"
+  },
+  {
+   "en": "approve",
+   "vi": "phê duyệt",
+   "example": "Who approves the pull requests?"
+  },
+  {
+   "en": "pull request",
+   "vi": "yêu cầu merge code",
+   "example": "Who approves the pull requests?"
+  },
+  {
+   "en": "backup",
+   "vi": "bản sao lưu",
+   "example": "Where do we store the backups?"
+  },
+  {
+   "en": "kick-off meeting",
+   "vi": "họp khởi động dự án",
+   "example": "We ask many questions at the kick-off meeting."
+  }
+ ]
+}

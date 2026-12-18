@@ -1,0 +1,255 @@
+{
+ "id": "P2-01d",
+ "phase": "P2",
+ "topic": "P2-01",
+ "title": "Báo cáo tiến độ bằng hiện tại hoàn thành",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu\nBài này ghép các thì đã học thành một **khung báo cáo tiến độ** hoàn chỉnh. Mỗi phần của báo cáo dùng một thì riêng.\n\n## 2. Khung báo cáo 4 phần\n| Phần | Thì dùng | Câu mẫu |\n|---|---|---|\n| Đã làm được | Hiện tại hoàn thành | We **have completed** the login module. |\n| Chưa làm được | Hiện tại hoàn thành phủ định + yet | We **haven't started** the payment API **yet**. |\n| Đang làm | Hiện tại tiếp diễn | We **are testing** the search feature. |\n| Kế hoạch tiếp theo | will / be going to | We **will start** UAT next Monday. |\n\n## 3. Mẫu câu báo cáo theo số liệu\n- *We have completed **80%** of the tasks.*\n- *We have fixed **25 of 30** bugs.*\n- *The team has closed **12 tickets** this week.*\n- *Overall progress is **on track** / **behind schedule** / **ahead of schedule**.*\n\n## 4. Thứ tự viết báo cáo hiệu quả\n1. Câu tổng quan: tình trạng chung (on track / behind schedule).\n2. Đã xong (have + V3).\n3. Đang làm (be + V-ing).\n4. Vấn đề và rủi ro (haven't + V3 yet, because...).\n5. Kế hoạch tuần sau (will / be going to).\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We complete 80% tasks. | We **have completed** 80% **of the** tasks. | Kết quả đến nay; 80% of the. |\n| We are finish the UI. | We **have finished** the UI. | Đã xong dùng have + V3. |\n| We don't start API yet. | We **haven't started** the API yet. | yet đi với hiện tại hoàn thành. |\n\n> Mẹo: dùng cùng một khung cho mọi báo cáo tuần, khách hàng sẽ quen và đọc nhanh hơn. Bạn chỉ cần thay số liệu.\n\n## 6. Ví dụ báo cáo hoàn chỉnh\n*Overall, the project is **on track**. This week we **have completed** the login and profile screens. We **are** currently **testing** the search feature. We **haven't started** the payment API **yet** because we are waiting for the vendor's document. Next week we **will start** the integration test.*\n",
+ "formula": "Đã làm được: We have + V3 ...\nChưa làm: We haven't + V3 ... yet\nĐang làm: We are + V-ing ...\nKế hoạch: We will / are going to + V ...",
+ "examples": [
+  {
+   "en": "We have completed the login and profile screens.",
+   "vi": "Chúng tôi đã xong màn hình đăng nhập và hồ sơ."
+  },
+  {
+   "en": "We haven't started the payment module yet.",
+   "vi": "Chúng tôi chưa bắt đầu module thanh toán."
+  },
+  {
+   "en": "We are currently testing the search feature.",
+   "vi": "Chúng tôi đang test tính năng tìm kiếm."
+  },
+  {
+   "en": "We will start UAT on May 10.",
+   "vi": "Chúng tôi sẽ bắt đầu UAT ngày 10/5."
+  },
+  {
+   "en": "So far, we have fixed 45 of 50 bugs.",
+   "vi": "Đến nay chúng tôi đã sửa 45/50 bug."
+  },
+  {
+   "en": "The overall progress is 70%.",
+   "vi": "Tiến độ tổng thể là 70%."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Status report – Done: \"We ___ the API integration.\"",
+   "explain_vi": "Đã xong (đến nay) → have completed.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "have completed",
+    "are completing",
+    "complete"
+   ],
+   "answer": 0,
+   "id": "P2-01d-q1"
+  },
+  {
+   "question": "Not yet: \"We ___ the payment module yet.\"",
+   "explain_vi": "Chưa làm + yet → haven't started.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "don't start",
+    "didn't start",
+    "haven't started"
+   ],
+   "answer": 2,
+   "id": "P2-01d-q2"
+  },
+  {
+   "question": "In progress: \"We ___ the search feature.\"",
+   "explain_vi": "Đang làm → are testing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "tested",
+    "are testing",
+    "have tested"
+   ],
+   "answer": 1,
+   "id": "P2-01d-q3"
+  },
+  {
+   "question": "Next: \"We ___ UAT on May 10.\"",
+   "explain_vi": "Kế hoạch → will start.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "started",
+    "have started",
+    "will start"
+   ],
+   "answer": 2,
+   "id": "P2-01d-q4"
+  },
+  {
+   "question": "\"So far, we ___ 45 of 50 bugs.\"",
+   "explain_vi": "So far (đến nay) → have fixed.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "fixed",
+    "have fixed",
+    "fix"
+   ],
+   "answer": 1,
+   "id": "P2-01d-q5"
+  },
+  {
+   "question": "\"The client ___ the design yet.\"",
+   "explain_vi": "yet + chưa → hasn't approved.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "hasn't approved",
+    "doesn't approve",
+    "didn't approve"
+   ],
+   "answer": 0,
+   "id": "P2-01d-q6"
+  },
+  {
+   "question": "Choose the best sentence for a status report.",
+   "explain_vi": "Đã xong đến nay → have finished.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "We have finish 3 screens.",
+    "We have finished 3 screens.",
+    "We finish 3 screens."
+   ],
+   "answer": 1,
+   "id": "P2-01d-q7"
+  },
+  {
+   "question": "\"The team ___ two new members this month.\"",
+   "explain_vi": "The team số ít; this month chưa hết → has added.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "have added",
+    "has added",
+    "added yesterday"
+   ],
+   "answer": 1,
+   "id": "P2-01d-q8"
+  },
+  {
+   "question": "Fill in: \"We ___ ___ (deploy) version 1.2 to staging.\" (đã)",
+   "explain_vi": "Đã làm → have deployed.",
+   "errorType": "present_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "have deployed"
+   ],
+   "id": "P2-01d-q9"
+  },
+  {
+   "question": "Fill in: \"We ___ (test) the mobile app this week.\" (đang)",
+   "explain_vi": "Đang làm → are testing.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "are testing",
+    "'re testing"
+   ],
+   "id": "P2-01d-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Done: \"The BrSE ___ the spec into Japanese.\"",
+   "explain_vi": "Đã xong → has translated.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "has translated",
+    "is translate",
+    "translates"
+   ],
+   "answer": 0,
+   "id": "P2-01d-a1"
+  },
+  {
+   "question": "Not yet: \"We haven't ___ the test cases yet.\"",
+   "explain_vi": "haven't + V3 (written).",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "written",
+    "wrote",
+    "write"
+   ],
+   "answer": 0,
+   "id": "P2-01d-a2"
+  },
+  {
+   "question": "Next: \"We ___ the release notes next Monday.\"",
+   "explain_vi": "Kế hoạch → will send.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "sent",
+    "will send",
+    "have sent"
+   ],
+   "answer": 1,
+   "id": "P2-01d-a3"
+  },
+  {
+   "question": "\"So far, the team ___ 30 user stories.\"",
+   "explain_vi": "So far → has completed.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "has completed",
+    "completing",
+    "complete"
+   ],
+   "answer": 0,
+   "id": "P2-01d-a4"
+  },
+  {
+   "question": "Fill in: \"We ___ ___ (not / receive) the server account yet.\"",
+   "explain_vi": "Chưa + yet → haven't received.",
+   "errorType": "present_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "haven't received",
+    "have not received"
+   ],
+   "id": "P2-01d-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết một status report 4 phần (Done / Not yet / In progress / Next), mỗi phần 1–2 câu, về dự án thật của bạn.",
+ "vocab": [
+  {
+   "en": "status report",
+   "vi": "báo cáo tình trạng",
+   "example": "Here is our weekly status report."
+  },
+  {
+   "en": "so far",
+   "vi": "đến nay",
+   "example": "So far, we have fixed 45 bugs."
+  },
+  {
+   "en": "overall",
+   "vi": "tổng thể",
+   "example": "The overall progress is 70%."
+  },
+  {
+   "en": "integration",
+   "vi": "tích hợp",
+   "example": "We have completed the API integration."
+  },
+  {
+   "en": "in progress",
+   "vi": "đang thực hiện",
+   "example": "The search feature is in progress."
+  }
+ ]
+}

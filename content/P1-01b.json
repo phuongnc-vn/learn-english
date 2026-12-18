@@ -1,0 +1,255 @@
+{
+ "id": "P1-01b",
+ "phase": "P1",
+ "topic": "P1-01",
+ "title": "Động từ to be: phủ định và câu hỏi",
+ "type": "lesson",
+ "theory_md": "## 1. Câu phủ định với to be\nĐể nói \"không phải\", \"không\", chỉ cần thêm **not** ngay sau am / is / are.\n| Chủ ngữ | Phủ định đầy đủ | Rút gọn | Ví dụ |\n|---|---|---|---|\n| I | am not | I'm not | I'm not sure. |\n| He / She / It / số ít | is not | isn't | The API isn't ready. |\n| You / We / They / số nhiều | are not | aren't | We aren't ready yet. |\n\nLưu ý: **không có dạng \"amn't\"**. Với I chỉ dùng **I'm not**.\n\n## 2. Câu hỏi Yes/No với to be\nĐưa **am / is / are lên đầu câu**, trước chủ ngữ. Không dùng do/does với to be.\n| Câu khẳng định | Câu hỏi |\n|---|---|\n| The build is green. | **Is** the build green? |\n| The testers are in the room. | **Are** the testers in the room? |\n| You are free now. | **Are** you free now? |\n\n## 3. Trả lời ngắn\n| Câu hỏi | Có | Không |\n|---|---|---|\n| Is the server down? | Yes, it **is**. | No, it **isn't**. |\n| Are you the PM? | Yes, I **am**. | No, I'm **not**. |\n| Are the bugs fixed? | Yes, they **are**. | No, they **aren't**. |\n\nQuy tắc: câu trả lời **Yes** **không rút gọn**. Nói *Yes, it is.* chứ không nói ~~Yes, it's.~~\n\n## 4. Câu hỏi có từ để hỏi (Wh- questions)\nCấu trúc: **Từ để hỏi + am / is / are + chủ ngữ ...?**\n| Từ để hỏi | Nghĩa | Ví dụ |\n|---|---|---|\n| What | cái gì | **What is** the problem? |\n| Who | ai | **Who is** the PM of this project? |\n| Where | ở đâu | **Where is** the test environment? |\n| When | khi nào | **When is** the deadline? |\n| How | thế nào | **How is** the progress? |\n| Why | tại sao | **Why is** the build red? |\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The meeting is at 3 PM? | **Is** the meeting at 3 PM? | Câu hỏi phải đảo to be lên đầu (khi viết). |\n| Does the server down? | **Is** the server down? | down là trạng thái, dùng to be, không dùng does. |\n| I amn't sure. | I'm **not** sure. | Không có dạng amn't. |\n| Yes, it's. | Yes, it **is**. | Không rút gọn khi trả lời Yes. |\n\n> Mẹo: khi nói nhanh, người bản xứ vẫn hỏi \"The meeting is at 3?\" với giọng lên cuối câu. Nhưng khi viết email, luôn đảo to be lên đầu.\n\n## 6. Áp dụng trong công việc PM\n- Daily meeting: *Is the build green? Are there any blockers?*\n- Xác nhận với khách: *Is the deadline still March 31?*\n- Thông báo trung thực: *I'm not sure about the root cause yet. I will check and get back to you.*\n",
+ "formula": "Phủ định: S + am/is/are + not\nCâu hỏi: Am/Is/Are + S + ...?\nTrả lời ngắn: Yes, it is. / No, it isn't.",
+ "examples": [
+  {
+   "en": "The server isn't stable.",
+   "vi": "Server không ổn định."
+  },
+  {
+   "en": "We aren't ready for the release yet.",
+   "vi": "Chúng tôi chưa sẵn sàng phát hành."
+  },
+  {
+   "en": "Is the build green? – Yes, it is.",
+   "vi": "Bản build có pass không? – Có."
+  },
+  {
+   "en": "Are the testers in the meeting? – No, they aren't.",
+   "vi": "Tester có trong buổi họp không? – Không."
+  },
+  {
+   "en": "Where is the test environment?",
+   "vi": "Môi trường test ở đâu?"
+  },
+  {
+   "en": "I'm not sure about the deadline.",
+   "vi": "Tôi không chắc về deadline."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The API ___ ready yet.",
+   "explain_vi": "The API số ít → is not = isn't.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "amn't",
+    "isn't",
+    "aren't"
+   ],
+   "answer": 1,
+   "id": "P1-01b-q1"
+  },
+  {
+   "question": "___ the developers in the office today?",
+   "explain_vi": "the developers số nhiều → Are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "Am",
+    "Are",
+    "Is"
+   ],
+   "answer": 1,
+   "id": "P1-01b-q2"
+  },
+  {
+   "question": "Is the server down? – Yes, ___ .",
+   "explain_vi": "Trả lời ngắn khẳng định không rút gọn: Yes, it is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "is it",
+    "it is",
+    "it's"
+   ],
+   "answer": 1,
+   "id": "P1-01b-q3"
+  },
+  {
+   "question": "Are you the PM? – No, ___ .",
+   "explain_vi": "am not không rút gọn thành amn't, dùng I'm not.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "I'm not",
+    "I amn't",
+    "I not"
+   ],
+   "answer": 0,
+   "id": "P1-01b-q4"
+  },
+  {
+   "question": "Choose the correct question.",
+   "explain_vi": "Câu hỏi: đảo is lên trước chủ ngữ.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "Are the meeting at 3 PM?",
+    "Is the meeting at 3 PM?",
+    "The meeting is at 3 PM?"
+   ],
+   "answer": 1,
+   "id": "P1-01b-q5"
+  },
+  {
+   "question": "___ is the problem? – The login page is slow.",
+   "explain_vi": "Hỏi \"vấn đề là gì\" → What.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "What",
+    "Who",
+    "Where"
+   ],
+   "answer": 0,
+   "id": "P1-01b-q6"
+  },
+  {
+   "question": "___ is the PM of this project? – Mr. Tanaka.",
+   "explain_vi": "Hỏi người → Who.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "When",
+    "What",
+    "Who"
+   ],
+   "answer": 2,
+   "id": "P1-01b-q7"
+  },
+  {
+   "question": "We ___ late. The meeting starts in 10 minutes.",
+   "explain_vi": "We → are not = aren't.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "aren't",
+    "isn't",
+    "not"
+   ],
+   "answer": 0,
+   "id": "P1-01b-q8"
+  },
+  {
+   "question": "Fill in: ___ the test cases ready?",
+   "explain_vi": "the test cases số nhiều → Are.",
+   "errorType": "to_be",
+   "kind": "fill_blank",
+   "answers": [
+    "Are"
+   ],
+   "id": "P1-01b-q9"
+  },
+  {
+   "question": "Fill in: The client ___ happy with the UI. (phủ định, rút gọn)",
+   "explain_vi": "The client số ít → isn't.",
+   "errorType": "to_be",
+   "kind": "fill_blank",
+   "answers": [
+    "isn't",
+    "is not"
+   ],
+   "id": "P1-01b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "___ the build green?",
+   "explain_vi": "the build số ít → Is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "Is",
+    "Are",
+    "Am"
+   ],
+   "answer": 0,
+   "id": "P1-01b-a1"
+  },
+  {
+   "question": "They ___ in the meeting. They are at lunch.",
+   "explain_vi": "They → aren't.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "aren't",
+    "not",
+    "isn't"
+   ],
+   "answer": 0,
+   "id": "P1-01b-a2"
+  },
+  {
+   "question": "Are the bugs fixed? – No, ___ .",
+   "explain_vi": "they → aren't.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "they aren't",
+    "they isn't",
+    "they not"
+   ],
+   "answer": 0,
+   "id": "P1-01b-a3"
+  },
+  {
+   "question": "___ is the meeting? – In room 3.",
+   "explain_vi": "Hỏi địa điểm → Where.",
+   "errorType": "question_word",
+   "kind": "single_choice",
+   "options": [
+    "What",
+    "Where",
+    "Who"
+   ],
+   "answer": 1,
+   "id": "P1-01b-a4"
+  },
+  {
+   "question": "Fill in: I ___ sure. (phủ định, rút gọn)",
+   "explain_vi": "I am not → I'm not.",
+   "errorType": "to_be",
+   "kind": "fill_blank",
+   "answers": [
+    "'m not",
+    "am not"
+   ],
+   "id": "P1-01b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu hỏi Yes/No bạn hay hỏi team trong daily meeting (dùng Is/Are).",
+ "vocab": [
+  {
+   "en": "stable",
+   "vi": "ổn định",
+   "example": "The server isn't stable."
+  },
+  {
+   "en": "build",
+   "vi": "bản build",
+   "example": "Is the build green?"
+  },
+  {
+   "en": "test environment",
+   "vi": "môi trường test",
+   "example": "Where is the test environment?"
+  },
+  {
+   "en": "sure",
+   "vi": "chắc chắn",
+   "example": "I'm not sure about the deadline."
+  },
+  {
+   "en": "yet",
+   "vi": "vẫn (chưa)",
+   "example": "We aren't ready yet."
+  }
+ ]
+}

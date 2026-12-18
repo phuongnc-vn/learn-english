@@ -1,0 +1,275 @@
+{
+ "id": "P2-11a",
+ "phase": "P2",
+ "topic": "P2-11",
+ "title": "Ôn tổng hợp P2-01 → P2-05",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu bài ôn\nBài này ôn lại kiến thức từ **P2-01 đến P2-05**: hiện tại hoàn thành, for/since, already/yet/just, phân biệt với quá khứ đơn, câu điều kiện loại 1 và 2, unless, câu bị động.\n\n## 2. Bảng tóm tắt\n| Chủ đề | Công thức | Ví dụ |\n|---|---|---|\n| Hiện tại hoàn thành | have/has + V3 | We have completed 80% of the tasks. |\n| for / since | for + khoảng / since + mốc | for 3 months / since January |\n| already / just / yet | have already/just + V3 / haven't + V3 + yet | The client hasn't replied yet. |\n| HTHT và quá khứ đơn | Mốc đã qua → V2; đến nay → have + V3 | I sent it yesterday. I have sent it. |\n| Điều kiện loại 1 | If + hiện tại đơn, will + V1 | If the API is late, we will miss the deadline. |\n| unless | Unless + khẳng định = If ... not | Unless we get the data, we can't start. |\n| Điều kiện loại 2 | If + V2, would/could + V1 | If we had more testers, we could finish earlier. |\n| Bị động | be (chia theo thì) + V3 | The bug has been fixed. |\n\n## 3. Bảng bị động theo thì\n| Thì | Bị động |\n|---|---|\n| Hiện tại đơn | is/are + V3 |\n| Quá khứ đơn | was/were + V3 |\n| Hiện tại hoàn thành | has/have been + V3 |\n| Tương lai | will be + V3 |\n| Modal | must/should/can be + V3 |\n\n## 4. Lỗi tổng hợp hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| I have sent it yesterday. | I **sent** it yesterday. | Mốc quá khứ → V2. |\n| I work here since 2020. | I **have worked** here since 2020. | since → HTHT. |\n| If it will rain, ... | If it **rains**, ... | Vế If không dùng will. |\n| Unless we don't start, ... | Unless we **start**, ... | Không phủ định kép. |\n| If we have more time, we would... | If we **had** more time, we would... | Loại 2 dùng V2. |\n| The bug has fixed. | The bug has **been** fixed. | Bị động thiếu been. |\n\n## 5. Quy trình chọn cấu trúc\n1. Kết quả đến nay → **have + V3**; có mốc thời gian → **V2**.\n2. Điều kiện có thật → **loại 1**; giả định → **loại 2**.\n3. Quan tâm kết quả hơn người làm → **bị động**.\n\n> Mẹo: làm lại bài gốc nếu bạn sai từ 2 câu trở lên ở cùng một chủ đề.\n\n## 6. Áp dụng: đoạn báo cáo mẫu\n*We **have completed** the API integration. The last endpoint **was finished** on Wednesday. However, we **haven't received** the test data **yet**. **If** the client **sends** it by Monday, we **will start** UAT on time. **If** we **had** one more tester, we **could** shorten the test phase.*\n",
+ "formula": "hiện tại hoàn thành · for/since · already/yet/just · HTHT vs quá khứ đơn · điều kiện loại 1, 2 · unless · bị động",
+ "examples": [
+  {
+   "en": "We have completed 80% so far, and we finished the API yesterday.",
+   "vi": "Đến nay đã xong 80%, và hôm qua xong API."
+  },
+  {
+   "en": "If the client approves today, we will start tomorrow.",
+   "vi": "Nếu hôm nay khách duyệt, mai chúng tôi bắt đầu."
+  },
+  {
+   "en": "If we had more testers, we could finish earlier.",
+   "vi": "Nếu có thêm tester, chúng tôi xong sớm hơn."
+  },
+  {
+   "en": "The bug was reported on Monday and has been fixed.",
+   "vi": "Bug được báo thứ Hai và đã được sửa."
+  },
+  {
+   "en": "We won't release unless all tests pass.",
+   "vi": "Chúng tôi sẽ không phát hành trừ khi mọi test pass."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ 30 tickets so far.",
+   "explain_vi": "so far → have closed.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "close",
+    "have closed",
+    "closed"
+   ],
+   "answer": 1,
+   "id": "P2-11a-q1"
+  },
+  {
+   "question": "She has worked here ___ 2022.",
+   "explain_vi": "Mốc → since.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "since",
+    "from",
+    "for"
+   ],
+   "answer": 0,
+   "id": "P2-11a-q2"
+  },
+  {
+   "question": "We haven't received the payment ___ .",
+   "explain_vi": "Phủ định cuối câu → yet.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "yet",
+    "already",
+    "just"
+   ],
+   "answer": 0,
+   "id": "P2-11a-q3"
+  },
+  {
+   "question": "The client ___ the contract last week.",
+   "explain_vi": "last week → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "signed",
+    "signs",
+    "has signed"
+   ],
+   "answer": 0,
+   "id": "P2-11a-q4"
+  },
+  {
+   "question": "If the test ___ , we will deploy.",
+   "explain_vi": "Loại 1: If + hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "passed",
+    "passes",
+    "will pass"
+   ],
+   "answer": 1,
+   "id": "P2-11a-q5"
+  },
+  {
+   "question": "We can't start ___ we get the server account.",
+   "explain_vi": "Trừ khi → unless.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "so",
+    "unless",
+    "if"
+   ],
+   "answer": 1,
+   "id": "P2-11a-q6"
+  },
+  {
+   "question": "If I ___ you, I would accept the offer.",
+   "explain_vi": "Loại 2 → were.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "will be",
+    "were"
+   ],
+   "answer": 2,
+   "id": "P2-11a-q7"
+  },
+  {
+   "question": "The reports ___ every Friday.",
+   "explain_vi": "Số nhiều, bị động → are sent.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "are sent",
+    "send",
+    "is sent"
+   ],
+   "answer": 0,
+   "id": "P2-11a-q8"
+  },
+  {
+   "question": "The server ___ at 2 AM yesterday.",
+   "explain_vi": "Bị động quá khứ → was restarted.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "has restarted",
+    "restarted by",
+    "was restarted"
+   ],
+   "answer": 2,
+   "id": "P2-11a-q9"
+  },
+  {
+   "question": "All bugs ___ fixed.",
+   "explain_vi": "Số nhiều → have been.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "have been",
+    "was been",
+    "has been"
+   ],
+   "answer": 0,
+   "id": "P2-11a-q10"
+  },
+  {
+   "question": "Fill in: The new version ___ ___ ___ (release) next week.",
+   "explain_vi": "Tương lai bị động.",
+   "errorType": "passive_other",
+   "kind": "fill_blank",
+   "answers": [
+    "will be released"
+   ],
+   "id": "P2-11a-q11"
+  },
+  {
+   "question": "Fill in: If we ___ (have) more budget, we would hire a designer.",
+   "explain_vi": "Loại 2 → had.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "had"
+   ],
+   "id": "P2-11a-q12"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The client has ___ called. He wants a meeting now.",
+   "explain_vi": "Vừa mới → just.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "since",
+    "just",
+    "yet"
+   ],
+   "answer": 1,
+   "id": "P2-11a-a1"
+  },
+  {
+   "question": "When ___ you join this project?",
+   "explain_vi": "When → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "do",
+    "have",
+    "did"
+   ],
+   "answer": 2,
+   "id": "P2-11a-a2"
+  },
+  {
+   "question": "If the API changes, we ___ more time.",
+   "explain_vi": "Loại 1 → will + V.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will need",
+    "needed",
+    "need"
+   ],
+   "answer": 0,
+   "id": "P2-11a-a3"
+  },
+  {
+   "question": "The data ___ in MySQL.",
+   "explain_vi": "Bị động hiện tại → is stored.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "stored",
+    "stores",
+    "is stored"
+   ],
+   "answer": 2,
+   "id": "P2-11a-a4"
+  },
+  {
+   "question": "Fill in: We ___ ___ (know) the client for five years.",
+   "explain_vi": "for → have known.",
+   "errorType": "for_since",
+   "kind": "fill_blank",
+   "answers": [
+    "have known"
+   ],
+   "id": "P2-11a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết status report 5 câu dùng hiện tại hoàn thành, quá khứ đơn, bị động và một câu điều kiện về rủi ro.",
+ "vocab": [
+  {
+   "en": "so far",
+   "vi": "đến nay",
+   "example": "We have closed 30 tickets so far."
+  },
+  {
+   "en": "account",
+   "vi": "tài khoản",
+   "example": "We need the server account."
+  },
+  {
+   "en": "offer",
+   "vi": "lời đề nghị",
+   "example": "I would accept the offer."
+  },
+  {
+   "en": "release",
+   "vi": "phát hành",
+   "example": "The new version will be released next week."
+  },
+  {
+   "en": "hire",
+   "vi": "tuyển",
+   "example": "We would hire a designer."
+  }
+ ]
+}

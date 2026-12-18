@@ -1,0 +1,252 @@
+{
+ "id": "P2-08c",
+ "phase": "P2",
+ "topic": "P2-08",
+ "title": "Từ nối bổ sung và kết luận: therefore / in addition",
+ "type": "lesson",
+ "theory_md": "## 1. Từ nối bổ sung và kết luận\nNhóm từ này giúp email và báo cáo có **cấu trúc rõ ràng**, giống văn bản chuyên nghiệp:\n- **Bổ sung** thêm ý: In addition, Also, Moreover, Furthermore.\n- **Kết luận / hệ quả**: Therefore, As a result, Thus.\n- **Tóm lại**: In summary, Overall, In conclusion.\n\n## 2. Bảng từ nối\n| Chức năng | Từ nối | Mức trang trọng | Ví dụ |\n|---|---|---|---|\n| Bổ sung | Also, | Thông thường | Also, we updated the document. |\n| Bổ sung | In addition, | Trang trọng | In addition, we fixed 5 minor bugs. |\n| Bổ sung | Moreover, / Furthermore, | Rất trang trọng | Moreover, the new design reduces costs. |\n| Kết quả | As a result, | Trang trọng | The server crashed. As a result, the test was delayed. |\n| Kết luận | Therefore, | Trang trọng | The risk is high. Therefore, we recommend option B. |\n| Tóm tắt | Overall, | Thông thường | Overall, the project is on track. |\n| Tóm tắt | In summary, | Trang trọng | In summary, we need one more week. |\n\n## 3. Vị trí và dấu câu\nCác từ này thường đứng **đầu câu**, theo sau là **dấu phẩy**:\n*The test passed. **Therefore,** we will release it tomorrow.*\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Therefore we will release. | Therefore**,** we will release. | Cần dấu phẩy. |\n| In addition we, ... | In addition, we ... | Dấu phẩy ngay sau từ nối. |\n| The test passed, therefore we release. | The test passed. Therefore, we will release it. | Bắt đầu câu mới. |\n| Moreover (khi ý trái ngược) | However | Moreover chỉ bổ sung ý cùng chiều. |\n\n> Mẹo: một báo cáo tốt thường có khung: **Overall, ...** (tổng quan) → **In addition, ...** (chi tiết thêm) → **However, ...** (vấn đề) → **Therefore, ...** (đề xuất).\n\n## 5. Áp dụng trong công việc PM\n*Overall, sprint 6 was successful. We completed 18 of 20 stories. **In addition,** we reduced the number of open bugs by 40%. **However,** the payment API is still delayed. **Therefore,** we recommend moving it to sprint 7.*\n",
+ "formula": "Bổ sung: In addition, / Also, / Moreover, + câu\nKết luận: Therefore, / As a result, / Thus, + câu\nTóm lại: In summary, / Overall,",
+ "examples": [
+  {
+   "en": "We fixed ten bugs. In addition, we improved the speed.",
+   "vi": "Chúng tôi sửa 10 bug. Ngoài ra còn cải thiện tốc độ."
+  },
+  {
+   "en": "The API was delayed. Therefore, we need two more days.",
+   "vi": "API bị trễ. Vì vậy chúng tôi cần thêm 2 ngày."
+  },
+  {
+   "en": "The server crashed. As a result, users couldn't log in.",
+   "vi": "Server sập. Kết quả là người dùng không đăng nhập được."
+  },
+  {
+   "en": "Overall, the project is on track.",
+   "vi": "Nhìn chung dự án đúng tiến độ."
+  },
+  {
+   "en": "In summary, we need your approval by Friday.",
+   "vi": "Tóm lại, chúng tôi cần bạn duyệt trước thứ Sáu."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The test failed. ___ , we postponed the release.",
+   "explain_vi": "Kết quả → Therefore.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Therefore",
+    "However",
+    "In addition"
+   ],
+   "answer": 0,
+   "id": "P2-08c-q1"
+  },
+  {
+   "question": "We finished the login page. ___ , we started the profile page.",
+   "explain_vi": "Bổ sung → In addition.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "In addition",
+    "Therefore"
+   ],
+   "answer": 1,
+   "id": "P2-08c-q2"
+  },
+  {
+   "question": "___ , the sprint was successful. (tóm lại)",
+   "explain_vi": "Tóm lại → Overall.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "Overall"
+   ],
+   "answer": 2,
+   "id": "P2-08c-q3"
+  },
+  {
+   "question": "The server crashed. ___ , 200 orders were lost.",
+   "explain_vi": "Kết quả → As a result.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "As a result",
+    "In addition",
+    "Although"
+   ],
+   "answer": 0,
+   "id": "P2-08c-q4"
+  },
+  {
+   "question": "Which is correct punctuation?",
+   "explain_vi": "Therefore: câu mới + dấu phẩy.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "We were late, therefore we apologize.",
+    "We were late therefore we apologize.",
+    "We were late. Therefore, we apologize."
+   ],
+   "answer": 2,
+   "id": "P2-08c-q5"
+  },
+  {
+   "question": "The price is low. ___ , the support is excellent.",
+   "explain_vi": "Bổ sung → Moreover.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "As a result"
+   ],
+   "answer": 1,
+   "id": "P2-08c-q6"
+  },
+  {
+   "question": "___ , we need the test data by Monday. (tóm lại)",
+   "explain_vi": "Tóm tắt → In summary.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "In summary",
+    "In addition"
+   ],
+   "answer": 1,
+   "id": "P2-08c-q7"
+  },
+  {
+   "question": "The scope increased. ___ , the cost will increase.",
+   "explain_vi": "Kết quả → Therefore.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Therefore",
+    "Overall",
+    "In addition"
+   ],
+   "answer": 0,
+   "id": "P2-08c-q8"
+  },
+  {
+   "question": "Fill in: We updated the UI. ___ ___ , we fixed five bugs. (ngoài ra)",
+   "explain_vi": "Bổ sung → In addition.",
+   "errorType": "linker_add_result",
+   "kind": "fill_blank",
+   "answers": [
+    "In addition"
+   ],
+   "id": "P2-08c-q9"
+  },
+  {
+   "question": "Fill in: The license expired. ___ , the system stopped. (vì vậy)",
+   "explain_vi": "Kết quả → Therefore.",
+   "errorType": "linker_add_result",
+   "kind": "fill_blank",
+   "answers": [
+    "Therefore",
+    "As a result"
+   ],
+   "id": "P2-08c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The data was wrong. ___ , the report was wrong.",
+   "explain_vi": "Kết quả → As a result.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "In addition",
+    "However",
+    "As a result"
+   ],
+   "answer": 2,
+   "id": "P2-08c-a1"
+  },
+  {
+   "question": "We delivered on time. ___ , we stayed under budget.",
+   "explain_vi": "Bổ sung → In addition.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "In addition",
+    "Therefore"
+   ],
+   "answer": 1,
+   "id": "P2-08c-a2"
+  },
+  {
+   "question": "___ , the team did a great job this quarter.",
+   "explain_vi": "Tổng kết → Overall.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Therefore",
+    "Overall",
+    "Moreover"
+   ],
+   "answer": 1,
+   "id": "P2-08c-a3"
+  },
+  {
+   "question": "The client approved the design. ___ , we can start coding.",
+   "explain_vi": "Kết quả → Therefore.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Overall",
+    "Therefore",
+    "Moreover"
+   ],
+   "answer": 1,
+   "id": "P2-08c-a4"
+  },
+  {
+   "question": "Fill in: The new tool is cheaper. ___ , it is easier to use. (hơn nữa)",
+   "explain_vi": "Bổ sung → Moreover.",
+   "errorType": "linker_add_result",
+   "kind": "fill_blank",
+   "answers": [
+    "Moreover",
+    "In addition",
+    "Also"
+   ],
+   "id": "P2-08c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết đoạn tổng kết sprint 4 câu dùng In addition, Therefore, Overall.",
+ "vocab": [
+  {
+   "en": "on track",
+   "vi": "đúng tiến độ",
+   "example": "Overall, the project is on track."
+  },
+  {
+   "en": "as a result",
+   "vi": "kết quả là",
+   "example": "As a result, users couldn't log in."
+  },
+  {
+   "en": "under budget",
+   "vi": "dưới ngân sách",
+   "example": "We stayed under budget."
+  },
+  {
+   "en": "in summary",
+   "vi": "tóm lại",
+   "example": "In summary, we need your approval."
+  },
+  {
+   "en": "apologize",
+   "vi": "xin lỗi",
+   "example": "We apologize for the delay."
+  }
+ ]
+}

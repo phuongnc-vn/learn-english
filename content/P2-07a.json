@@ -1,0 +1,253 @@
+{
+ "id": "P2-07a",
+ "phase": "P2",
+ "topic": "P2-07",
+ "title": "Động từ + to V: want, need, plan, decide",
+ "type": "lesson",
+ "theory_md": "## 1. Động từ + to V\nKhi hai động từ đi liền nhau, động từ thứ hai có dạng **to V** hoặc **V-ing** tùy vào động từ đứng trước. Bài này học nhóm động từ đi với **to V**. Nhóm này thường diễn tả **mong muốn, kế hoạch, quyết định** hướng về **tương lai**.\n*We **need to update** the plan.*\n\n## 2. Các động từ đi với to V\n| Động từ | Nghĩa | Ví dụ |\n|---|---|---|\n| want | muốn | We want to improve the process. |\n| need | cần | I need to check the log. |\n| plan | lên kế hoạch | We plan to release in July. |\n| decide | quyết định | The client decided to cancel the feature. |\n| hope | hy vọng | We hope to finish by Friday. |\n| agree | đồng ý | They agreed to extend the deadline. |\n| promise | hứa | We promised to send the report today. |\n| try | cố gắng | We will try to fix it today. |\n| expect | dự kiến | We expect to complete UAT next week. |\n| refuse | từ chối | The vendor refused to change the API. |\n| would like | muốn (lịch sự) | I would like to confirm the schedule. |\n\n## 3. Cấu trúc với tân ngữ: V + O + to V\nMột số động từ có thể thêm người ở giữa:\n- *I **want you to review** this PR.*\n- *The client **asked us to add** a new field.*\n- *We **need the client to confirm** the spec.*\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We need update the plan. | We need **to update** the plan. | need + to V. |\n| I want that you review it. | I want **you to review** it. | want + O + to V. |\n| We plan releasing in July. | We plan **to release** in July. | plan + to V. |\n| I would like confirm... | I would like **to confirm**... | would like + to V. |\n\n> Mẹo: **I would like to...** là cách mở đầu email lịch sự nhất: *I would like to confirm the schedule for next week.*\n\n## 5. Áp dụng trong công việc PM\n- Mở đầu email: *I **would like to inform** you that...*\n- Xin xác nhận: *We **need** you **to confirm** the requirements by Friday.*\n- Báo quyết định: *The team **decided to postpone** the release.*\n",
+ "formula": "want / need / plan / decide / hope / agree / promise / try / expect + to V\nWe need to update the plan.",
+ "examples": [
+  {
+   "en": "We need to update the plan.",
+   "vi": "Chúng ta cần cập nhật kế hoạch."
+  },
+  {
+   "en": "The client decided to postpone the release.",
+   "vi": "Khách hàng quyết định hoãn phát hành."
+  },
+  {
+   "en": "We plan to launch in Q3.",
+   "vi": "Chúng tôi dự định ra mắt quý 3."
+  },
+  {
+   "en": "I would like to confirm the schedule.",
+   "vi": "Tôi muốn xác nhận lịch trình."
+  },
+  {
+   "en": "The team agreed to work on Saturday.",
+   "vi": "Team đồng ý làm thứ Bảy."
+  },
+  {
+   "en": "Don't forget to update the ticket status.",
+   "vi": "Đừng quên cập nhật trạng thái ticket."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We need ___ the server.",
+   "explain_vi": "need + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "upgrading",
+    "to upgrade",
+    "upgrade"
+   ],
+   "answer": 1,
+   "id": "P2-07a-q1"
+  },
+  {
+   "question": "The client decided ___ the contract.",
+   "explain_vi": "decide + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "extend",
+    "to extend",
+    "extending"
+   ],
+   "answer": 1,
+   "id": "P2-07a-q2"
+  },
+  {
+   "question": "I would like ___ our meeting time.",
+   "explain_vi": "would like + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "confirm",
+    "confirming",
+    "to confirm"
+   ],
+   "answer": 2,
+   "id": "P2-07a-q3"
+  },
+  {
+   "question": "We plan ___ the beta version in May.",
+   "explain_vi": "plan + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "releasing",
+    "to release",
+    "release"
+   ],
+   "answer": 1,
+   "id": "P2-07a-q4"
+  },
+  {
+   "question": "The vendor promised ___ the bug by Friday.",
+   "explain_vi": "promise + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "fix",
+    "to fix",
+    "fixing"
+   ],
+   "answer": 1,
+   "id": "P2-07a-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "want + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "We want finishing early.",
+    "We want finish early.",
+    "We want to finish early."
+   ],
+   "answer": 2,
+   "id": "P2-07a-q6"
+  },
+  {
+   "question": "Don't forget ___ the minutes.",
+   "explain_vi": "forget + to V (đừng quên làm).",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "sending",
+    "to send",
+    "send"
+   ],
+   "answer": 1,
+   "id": "P2-07a-q7"
+  },
+  {
+   "question": "The team agreed ___ the deadline.",
+   "explain_vi": "agree + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "extending",
+    "to extend",
+    "extend"
+   ],
+   "answer": 1,
+   "id": "P2-07a-q8"
+  },
+  {
+   "question": "Fill in: We hope ___ ___ (finish) the migration this week.",
+   "explain_vi": "hope + to V.",
+   "errorType": "to_v",
+   "kind": "fill_blank",
+   "answers": [
+    "to finish"
+   ],
+   "id": "P2-07a-q9"
+  },
+  {
+   "question": "Fill in: The client expects ___ ___ (receive) the report every Monday.",
+   "explain_vi": "expect + to V.",
+   "errorType": "to_v",
+   "kind": "fill_blank",
+   "answers": [
+    "to receive"
+   ],
+   "id": "P2-07a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "I'm trying ___ the root cause.",
+   "explain_vi": "try + to V (cố gắng).",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "finding",
+    "find",
+    "to find"
+   ],
+   "answer": 2,
+   "id": "P2-07a-a1"
+  },
+  {
+   "question": "The PM decided ___ more testers.",
+   "explain_vi": "decide + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "hire",
+    "to hire",
+    "hiring"
+   ],
+   "answer": 1,
+   "id": "P2-07a-a2"
+  },
+  {
+   "question": "We would like ___ you to the kick-off.",
+   "explain_vi": "would like + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "to invite",
+    "invite",
+    "inviting"
+   ],
+   "answer": 0,
+   "id": "P2-07a-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "need + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "They need checking the logs.",
+    "They need check the logs.",
+    "They need to check the logs."
+   ],
+   "answer": 2,
+   "id": "P2-07a-a4"
+  },
+  {
+   "question": "Fill in: We plan ___ ___ (migrate) to PHP 8.4.",
+   "explain_vi": "plan + to V.",
+   "errorType": "to_v",
+   "kind": "fill_blank",
+   "answers": [
+    "to migrate"
+   ],
+   "id": "P2-07a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu nói kế hoạch và nhu cầu của team (need to, plan to, would like to).",
+ "vocab": [
+  {
+   "en": "confirm",
+   "vi": "xác nhận",
+   "example": "I would like to confirm the schedule."
+  },
+  {
+   "en": "promise",
+   "vi": "hứa",
+   "example": "The vendor promised to fix the bug."
+  },
+  {
+   "en": "expect",
+   "vi": "mong đợi",
+   "example": "The client expects to receive the report."
+  },
+  {
+   "en": "invite",
+   "vi": "mời",
+   "example": "We would like to invite you to the kick-off."
+  },
+  {
+   "en": "beta version",
+   "vi": "bản thử nghiệm",
+   "example": "We plan to release the beta version."
+  }
+ ]
+}

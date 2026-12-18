@@ -1,0 +1,50 @@
+# Error types (codes used by every question). Label shows in the error log.
+err: to_be | Chia động từ to be (am/is/are)
+err: pronoun | Đại từ nhân xưng
+err: plural_noun | Danh từ số nhiều (-s/-es, bất quy tắc)
+err: article_a_an | Mạo từ a / an
+err: article_the | Mạo từ the / không mạo từ
+err: present_simple_s | Thêm -s/-es ở ngôi thứ 3 số ít
+err: adverb_freq | Trạng từ tần suất (vị trí, nghĩa)
+err: do_does | Phủ định, câu hỏi với do/does
+err: question_word | Từ để hỏi (what/when/where/who/how)
+err: present_continuous | Hiện tại tiếp diễn (be + V-ing)
+err: simple_vs_continuous | Phân biệt hiện tại đơn / tiếp diễn
+err: there_be | There is / There are
+err: prep_time | Giới từ thời gian in/on/at
+err: prep_deadline | by / until / before
+err: past_be | was / were
+err: past_regular | Quá khứ có quy tắc (-ed)
+err: past_irregular | Quá khứ bất quy tắc
+err: past_neg_q | Phủ định, câu hỏi với did
+err: future_will | Tương lai với will
+err: going_to | be going to
+err: modal_can | can / could
+err: modal_should | should
+err: modal_must | must / have to
+err: comparative | So sánh hơn
+err: superlative | So sánh nhất
+err: present_perfect | Hiện tại hoàn thành (have/has + V3)
+err: for_since | for / since
+err: already_yet_just | already / yet / just
+err: pp_vs_past | Hiện tại hoàn thành / quá khứ đơn
+err: cond1 | Câu điều kiện loại 1
+err: unless | unless
+err: cond2 | Câu điều kiện loại 2
+err: passive_present | Bị động hiện tại
+err: passive_past | Bị động quá khứ
+err: passive_other | Bị động hoàn thành / tương lai / modal
+err: relative_who | Mệnh đề quan hệ who
+err: relative_which_that | Mệnh đề quan hệ which / that
+err: relative_whose | whose, rút gọn mệnh đề
+err: to_v | Động từ + to V
+err: v_ing | Động từ + V-ing
+err: prep_ving | Giới từ + V-ing
+err: linker_cause | because / so
+err: linker_contrast | although / however
+err: linker_add_result | therefore / in addition
+err: reported_statement | Tường thuật câu kể (lùi thì)
+err: reported_question | Tường thuật câu hỏi
+err: reported_request | Tường thuật yêu cầu (ask/tell + to V)
+err: modal_perfect | should have / could have + V3
+err: vocab_pm | Từ vựng IT PM

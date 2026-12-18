@@ -1,0 +1,254 @@
+{
+ "id": "P1-10b",
+ "phase": "P1",
+ "topic": "P1-10",
+ "title": "should: lời khuyên, đề xuất",
+ "type": "lesson",
+ "theory_md": "## 1. should là gì?\n**should** (nên) là modal dùng để **khuyên**, **đề xuất**, hoặc nói điều **đúng đắn nên làm**. Đây là từ PM dùng rất nhiều khi đưa ý kiến mà không áp đặt.\n*We **should** fix this bug first.*\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + should + V1 | You should update the ticket. |\n| Phủ định | S + should not (shouldn't) + V1 | We shouldn't skip the test. |\n| Câu hỏi | Should + S + V1? | Should we inform the client? |\n\n## 3. Các cách dùng\n| Cách dùng | Ví dụ |\n|---|---|\n| Lời khuyên | You **should** write unit tests. |\n| Đề xuất ưu tiên | We **should** focus on critical bugs first. |\n| Kỳ vọng hợp lý | The build **should** be ready by 3 PM. (dự kiến là vậy) |\n| Hỏi ý kiến | **Should** I send the report now? |\n\n## 4. Làm mềm lời khuyên\n| Cách nói | Mức độ |\n|---|---|\n| You should fix it. | Trực tiếp |\n| I think you should fix it. | Mềm hơn |\n| Maybe we should fix it first. | Mềm, mang tính gợi ý |\n| I suggest we fix it first. | Chuyên nghiệp |\n\nDùng **we** thay cho **you** để tạo cảm giác cùng nhau, ít áp lực hơn.\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| You should to check it. | You should **check** it. | Không có to. |\n| She shoulds update it. | She **should** update it. | Modal không thêm -s. |\n| We don't should skip it. | We **shouldn't** skip it. | Phủ định: shouldn't. |\n\n> Mẹo: should chỉ là **lời khuyên**, người nghe có thể không làm. Nếu là quy định bắt buộc, dùng must hoặc have to (bài P1-10c).\n\n## 6. Áp dụng trong công việc PM\n- Ưu tiên công việc: *We **should** fix the login bug before adding new features.*\n- Góp ý cho dev: *You **should** add more comments to this function.*\n- Hỏi khách hàng: ***Should** we include this feature in phase 1?*\n",
+ "formula": "S + should + V (nguyên mẫu)\nPhủ định: shouldn't + V · Câu hỏi: Should + S + V?",
+ "examples": [
+  {
+   "en": "We should fix this bug first.",
+   "vi": "Chúng ta nên sửa bug này trước."
+  },
+  {
+   "en": "You shouldn't push directly to the main branch.",
+   "vi": "Không nên push thẳng vào nhánh main."
+  },
+  {
+   "en": "Should we inform the client now?",
+   "vi": "Có nên báo khách hàng bây giờ không?"
+  },
+  {
+   "en": "I think we should postpone the release.",
+   "vi": "Tôi nghĩ chúng ta nên hoãn phát hành."
+  },
+  {
+   "en": "The team should write more unit tests.",
+   "vi": "Team nên viết thêm unit test."
+  },
+  {
+   "en": "We should add a buffer to the estimate.",
+   "vi": "Chúng ta nên thêm buffer vào estimate."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The bug is critical. We ___ fix it first.",
+   "explain_vi": "should + V nguyên mẫu.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "should to",
+    "shoulds",
+    "should"
+   ],
+   "answer": 2,
+   "id": "P1-10b-q1"
+  },
+  {
+   "question": "You ___ share passwords in the chat.",
+   "explain_vi": "Khuyên không nên → shouldn't.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "should",
+    "don't should",
+    "shouldn't"
+   ],
+   "answer": 2,
+   "id": "P1-10b-q2"
+  },
+  {
+   "question": "___ we tell the client about the delay?",
+   "explain_vi": "Hỏi ý kiến → Should we.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "Should",
+    "Do",
+    "Are"
+   ],
+   "answer": 0,
+   "id": "P1-10b-q3"
+  },
+  {
+   "question": "I think we should ___ a buffer to the plan.",
+   "explain_vi": "should + V nguyên mẫu.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "adds",
+    "add",
+    "adding"
+   ],
+   "answer": 1,
+   "id": "P1-10b-q4"
+  },
+  {
+   "question": "The developer ___ test the code before merging.",
+   "explain_vi": "should + V nguyên mẫu.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "should tests",
+    "should test",
+    "should to test"
+   ],
+   "answer": 1,
+   "id": "P1-10b-q5"
+  },
+  {
+   "question": "Choose the softest suggestion for a client.",
+   "explain_vi": "\"I think we should\" mềm, lịch sự.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "You must change it.",
+    "I think we should change it.",
+    "Change it."
+   ],
+   "answer": 1,
+   "id": "P1-10b-q6"
+  },
+  {
+   "question": "We ___ start coding before the spec is fixed.",
+   "explain_vi": "Không nên → shouldn't.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "shouldn't",
+    "should not to",
+    "should"
+   ],
+   "answer": 0,
+   "id": "P1-10b-q7"
+  },
+  {
+   "question": "The PM should ___ the risk to the steering committee.",
+   "explain_vi": "should + V nguyên mẫu.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "reports",
+    "reported",
+    "report"
+   ],
+   "answer": 2,
+   "id": "P1-10b-q8"
+  },
+  {
+   "question": "Fill in: We ___ (not) skip the regression test.",
+   "explain_vi": "Không nên → shouldn't.",
+   "errorType": "modal_should",
+   "kind": "fill_blank",
+   "answers": [
+    "shouldn't",
+    "should not"
+   ],
+   "id": "P1-10b-q9"
+  },
+  {
+   "question": "Fill in: ___ we schedule a meeting with the client?",
+   "explain_vi": "Hỏi ý kiến → Should.",
+   "errorType": "modal_should",
+   "kind": "fill_blank",
+   "answers": [
+    "Should"
+   ],
+   "id": "P1-10b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The team ___ update the documents. They are old.",
+   "explain_vi": "should + V.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "should",
+    "should to",
+    "shoulds"
+   ],
+   "answer": 0,
+   "id": "P1-10b-a1"
+  },
+  {
+   "question": "You ___ work every weekend. It's not healthy.",
+   "explain_vi": "Khuyên không nên → shouldn't.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "shouldn't",
+    "should",
+    "don't should"
+   ],
+   "answer": 0,
+   "id": "P1-10b-a2"
+  },
+  {
+   "question": "___ I send the report today or tomorrow?",
+   "explain_vi": "Hỏi ý kiến → Should I.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "Should",
+    "Do",
+    "Am"
+   ],
+   "answer": 0,
+   "id": "P1-10b-a3"
+  },
+  {
+   "question": "We should ___ the database before the migration.",
+   "explain_vi": "should + V nguyên mẫu.",
+   "errorType": "modal_should",
+   "kind": "single_choice",
+   "options": [
+    "backs up",
+    "back up",
+    "to back up"
+   ],
+   "answer": 1,
+   "id": "P1-10b-a4"
+  },
+  {
+   "question": "Fill in: I think we ___ ask the client for more details.",
+   "explain_vi": "Đề xuất → should.",
+   "errorType": "modal_should",
+   "kind": "fill_blank",
+   "answers": [
+    "should"
+   ],
+   "id": "P1-10b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 đề xuất cải tiến quy trình cho team, dùng \"I think we should...\".",
+ "vocab": [
+  {
+   "en": "postpone",
+   "vi": "hoãn",
+   "example": "I think we should postpone the release."
+  },
+  {
+   "en": "inform",
+   "vi": "thông báo",
+   "example": "Should we inform the client now?"
+  },
+  {
+   "en": "buffer",
+   "vi": "khoảng dự phòng",
+   "example": "We should add a buffer to the estimate."
+  },
+  {
+   "en": "regression test",
+   "vi": "kiểm thử hồi quy",
+   "example": "We shouldn't skip the regression test."
+  },
+  {
+   "en": "steering committee",
+   "vi": "ban chỉ đạo",
+   "example": "The PM should report the risk to the steering committee."
+  }
+ ]
+}

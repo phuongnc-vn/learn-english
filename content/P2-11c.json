@@ -1,0 +1,402 @@
+{
+ "id": "P2-11c",
+ "phase": "P2",
+ "topic": "P2-11",
+ "title": "Kiểm tra cuối P2",
+ "type": "test",
+ "theory_md": "",
+ "formula": "",
+ "examples": [],
+ "quiz": [
+  {
+   "question": "We ___ 85% of the features so far.",
+   "explain_vi": "so far → have completed.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "completed",
+    "have completed",
+    "complete"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q1"
+  },
+  {
+   "question": "I have been a PM ___ five years.",
+   "explain_vi": "Khoảng → for.",
+   "errorType": "for_since",
+   "kind": "single_choice",
+   "options": [
+    "for",
+    "since",
+    "from"
+   ],
+   "answer": 0,
+   "id": "P2-11c-q2"
+  },
+  {
+   "question": "The client has ___ approved the design. We can start now.",
+   "explain_vi": "Đã rồi → already.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "already",
+    "since",
+    "yet"
+   ],
+   "answer": 0,
+   "id": "P2-11c-q3"
+  },
+  {
+   "question": "We ___ the hotfix two days ago.",
+   "explain_vi": "ago → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "deploy",
+    "have deployed",
+    "deployed"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q4"
+  },
+  {
+   "question": "When ___ the issue start?",
+   "explain_vi": "When → did.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "has",
+    "did",
+    "have"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q5"
+  },
+  {
+   "question": "If the vendor ___ late, we will miss the go-live.",
+   "explain_vi": "Loại 1: If + hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "was",
+    "will be",
+    "is"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q6"
+  },
+  {
+   "question": "Unless the client ___ the data, we can't start UAT.",
+   "explain_vi": "unless + khẳng định.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "will send",
+    "sends",
+    "doesn't send"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q7"
+  },
+  {
+   "question": "If we ___ more testers, we could test on more devices.",
+   "explain_vi": "Loại 2 → had.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will have",
+    "have",
+    "had"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q8"
+  },
+  {
+   "question": "Would it be possible ___ the deadline?",
+   "explain_vi": "Would it be possible + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "extend",
+    "extending",
+    "to extend"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q9"
+  },
+  {
+   "question": "The data ___ every night.",
+   "explain_vi": "Bị động hiện tại.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "backed up",
+    "backs up",
+    "is backed up"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q10"
+  },
+  {
+   "question": "The bug ___ by a user last Monday.",
+   "explain_vi": "Bị động quá khứ.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "has reported",
+    "reported",
+    "was reported"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q11"
+  },
+  {
+   "question": "The issue ___ resolved.",
+   "explain_vi": "Số ít, đã xong → has been.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "was being",
+    "have been",
+    "has been"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q12"
+  },
+  {
+   "question": "This form must ___ by the manager.",
+   "explain_vi": "must be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "signed",
+    "sign",
+    "be signed"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q13"
+  },
+  {
+   "question": "The engineer ___ designed this system has left the company.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q14"
+  },
+  {
+   "question": "The library ___ we chose is free.",
+   "explain_vi": "Vật → that.",
+   "errorType": "relative_which_that",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "that",
+    "what"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q15"
+  },
+  {
+   "question": "We need a vendor ___ price is reasonable.",
+   "explain_vi": "Sở hữu → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "which",
+    "whose",
+    "who"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q16"
+  },
+  {
+   "question": "The client wants ___ the scope.",
+   "explain_vi": "want + to V.",
+   "errorType": "to_v",
+   "kind": "single_choice",
+   "options": [
+    "reducing",
+    "reduce",
+    "to reduce"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q17"
+  },
+  {
+   "question": "We should avoid ___ on Friday night.",
+   "explain_vi": "avoid + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "deploy",
+    "deploying",
+    "to deploy"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q18"
+  },
+  {
+   "question": "I look forward to ___ with you.",
+   "explain_vi": "look forward to + V-ing.",
+   "errorType": "prep_ving",
+   "kind": "single_choice",
+   "options": [
+    "working",
+    "work",
+    "worked"
+   ],
+   "answer": 0,
+   "id": "P2-11c-q19"
+  },
+  {
+   "question": "We were late ___ the API changed.",
+   "explain_vi": "Mệnh đề nguyên nhân → because.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because of",
+    "so",
+    "because"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q20"
+  },
+  {
+   "question": "___ the test passed, the performance is still low.",
+   "explain_vi": "Mệnh đề → Although.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "Despite",
+    "Although"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q21"
+  },
+  {
+   "question": "The license expired. ___ , the system stopped.",
+   "explain_vi": "Kết quả → As a result.",
+   "errorType": "linker_add_result",
+   "kind": "single_choice",
+   "options": [
+    "Although",
+    "As a result",
+    "In addition"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q22"
+  },
+  {
+   "question": "\"We will send the data.\" → They said they ___ send the data.",
+   "explain_vi": "will → would.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "would",
+    "can"
+   ],
+   "answer": 1,
+   "id": "P2-11c-q23"
+  },
+  {
+   "question": "He ___ me that the budget was approved.",
+   "explain_vi": "told + người.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "told",
+    "say",
+    "said"
+   ],
+   "answer": 0,
+   "id": "P2-11c-q24"
+  },
+  {
+   "question": "\"Do you use Redis?\" → She asked if we ___ Redis.",
+   "explain_vi": "Bỏ do, lùi thì → used.",
+   "errorType": "reported_question",
+   "kind": "single_choice",
+   "options": [
+    "did use",
+    "do use",
+    "used"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q25"
+  },
+  {
+   "question": "\"Don't change the design.\" → The client told us ___ the design.",
+   "explain_vi": "not to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "to not changing",
+    "don't change",
+    "not to change"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q26"
+  },
+  {
+   "question": "We ___ the risk earlier. It was a mistake.",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "should report",
+    "should reported",
+    "should have reported"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q27"
+  },
+  {
+   "question": "All logs stopped at 3 AM. The server ___ .",
+   "explain_vi": "Khá chắc → must have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "must crashed",
+    "might crash",
+    "must have crashed"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q28"
+  },
+  {
+   "question": "I suggest ___ the release into two phases.",
+   "explain_vi": "suggest + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "split",
+    "to split",
+    "splitting"
+   ],
+   "answer": 2,
+   "id": "P2-11c-q29"
+  },
+  {
+   "question": "Fill in: The new feature ___ ___ ___ (release) next Monday.",
+   "explain_vi": "Tương lai bị động.",
+   "errorType": "passive_other",
+   "kind": "fill_blank",
+   "answers": [
+    "will be released"
+   ],
+   "id": "P2-11c-q30"
+  }
+ ],
+ "quiz_alt": [],
+ "writing_prompt_vi": "Viết email 8–10 câu gửi khách hàng: báo cáo tiến độ (hiện tại hoàn thành, quá khứ đơn), một sự cố và nguyên nhân (bị động, because/due to), một rủi ro (điều kiện loại 1), một đề xuất (If we..., we would... / I suggest + V-ing), kết thư. Dán vào project để Claude chấm.",
+ "vocab": []
+}

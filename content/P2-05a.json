@@ -1,0 +1,253 @@
+{
+ "id": "P2-05a",
+ "phase": "P2",
+ "topic": "P2-05",
+ "title": "Bị động hiện tại đơn",
+ "type": "lesson",
+ "theory_md": "## 1. Câu bị động là gì?\nCâu chủ động: **chủ ngữ làm hành động**. Câu bị động: **chủ ngữ nhận hành động**.\n- Chủ động: *The tester **checks** the tickets.*\n- Bị động: *The tickets **are checked** (by the tester).*\nDùng bị động khi **hành động/kết quả quan trọng hơn người làm**, hoặc không cần/không biết ai làm. Đây là cách viết rất phổ biến trong **tài liệu kỹ thuật** và **quy trình**.\n\n## 2. Cấu trúc bị động hiện tại đơn\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | O + am/is/are + V3 (+ by ...) | The code is reviewed by the leader. |\n| Phủ định | O + am/is/are + not + V3 | The data isn't encrypted. |\n| Câu hỏi | Am/Is/Are + O + V3? | Are the logs stored on the server? |\n\n## 3. Cách chuyển chủ động sang bị động\n1. Lấy **tân ngữ** (O) của câu chủ động làm **chủ ngữ** mới.\n2. Chia **to be** theo chủ ngữ mới và theo **thì** của câu gốc.\n3. Động từ chính chuyển thành **V3**.\n4. Thêm **by + người làm** nếu cần.\nVí dụ: *The system **sends** an email.* → *An email **is sent** by the system.*\n\n## 4. Khi nào bỏ \"by ...\"?\n- Người làm không quan trọng: *Backups **are created** every night.*\n- Người làm là \"mọi người\", \"hệ thống\": *English **is used** in all meetings.*\n- Giữ by khi muốn nhấn mạnh ai làm: *The design **is approved by the client**.*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The tickets checked by the tester. | The tickets **are** checked... | Thiếu to be. |\n| The code is review every day. | The code is **reviewed** every day. | Phải dùng V3. |\n| The report is sended weekly. | The report is **sent** weekly. | V3 của send là sent. |\n| The data are store in Redis. | The data **is stored** in Redis. | data thường dùng is; V3. |\n\n> Mẹo: trong spec, dùng bị động để mô tả hệ thống: *The password **is encrypted** before it **is saved** to the database.*\n\n## 6. Áp dụng trong công việc PM\n- Mô tả quy trình: *All pull requests **are reviewed** by two members.*\n- Mô tả hệ thống: *User data **is stored** in MySQL and **is cached** in Redis.*\n",
+ "formula": "Chủ động: S + V + O\nBị động: O + am / is / are + V3 (+ by ...)\nThe tester checks the tickets. → The tickets are checked by the tester.",
+ "examples": [
+  {
+   "en": "The data is stored in MySQL.",
+   "vi": "Dữ liệu được lưu trong MySQL."
+  },
+  {
+   "en": "The tickets are checked every day.",
+   "vi": "Ticket được kiểm tra hằng ngày."
+  },
+  {
+   "en": "The code is reviewed by the team leader.",
+   "vi": "Code được trưởng nhóm review."
+  },
+  {
+   "en": "The report is sent to the client every Friday.",
+   "vi": "Báo cáo được gửi cho khách mỗi thứ Sáu."
+  },
+  {
+   "en": "Personal data isn't shared with third parties.",
+   "vi": "Dữ liệu cá nhân không được chia sẻ cho bên thứ ba."
+  },
+  {
+   "en": "Backups are created at midnight.",
+   "vi": "Bản sao lưu được tạo lúc nửa đêm."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The logs ___ every hour.",
+   "explain_vi": "logs số nhiều → are + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "are rotated",
+    "is rotated",
+    "rotate by system"
+   ],
+   "answer": 0,
+   "id": "P2-05a-q1"
+  },
+  {
+   "question": "The data ___ in the cloud.",
+   "explain_vi": "data (không đếm được) → is + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "are stored",
+    "stores",
+    "is stored"
+   ],
+   "answer": 2,
+   "id": "P2-05a-q2"
+  },
+  {
+   "question": "The pull requests ___ by the team leader.",
+   "explain_vi": "Số nhiều → are approved.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is approve",
+    "are approved",
+    "approve"
+   ],
+   "answer": 1,
+   "id": "P2-05a-q3"
+  },
+  {
+   "question": "Choose the passive sentence.",
+   "explain_vi": "Bị động: be + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "The app is checked by the tester.",
+    "The tester checks the app.",
+    "The tester is checking the app."
+   ],
+   "answer": 0,
+   "id": "P2-05a-q4"
+  },
+  {
+   "question": "Passwords ___ in plain text.",
+   "explain_vi": "Phủ định bị động: aren't + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "don't stored",
+    "aren't store",
+    "aren't stored"
+   ],
+   "answer": 2,
+   "id": "P2-05a-q5"
+  },
+  {
+   "question": "The weekly report ___ to the client every Friday.",
+   "explain_vi": "report số ít → is sent.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is send",
+    "is sent",
+    "sends"
+   ],
+   "answer": 1,
+   "id": "P2-05a-q6"
+  },
+  {
+   "question": "English ___ in all our meetings.",
+   "explain_vi": "English → is used.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is used",
+    "are used",
+    "uses"
+   ],
+   "answer": 0,
+   "id": "P2-05a-q7"
+  },
+  {
+   "question": "The servers ___ by an external company.",
+   "explain_vi": "servers số nhiều → are managed.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "is managed",
+    "are managed",
+    "manage"
+   ],
+   "answer": 1,
+   "id": "P2-05a-q8"
+  },
+  {
+   "question": "Fill in: The invoice ___ ___ (create) automatically.",
+   "explain_vi": "invoice số ít → is created.",
+   "errorType": "passive_present",
+   "kind": "fill_blank",
+   "answers": [
+    "is created"
+   ],
+   "id": "P2-05a-q9"
+  },
+  {
+   "question": "Fill in: All test cases ___ ___ (write) in Excel.",
+   "explain_vi": "Số nhiều → are written.",
+   "errorType": "passive_present",
+   "kind": "fill_blank",
+   "answers": [
+    "are written"
+   ],
+   "id": "P2-05a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The backups ___ at midnight.",
+   "explain_vi": "Số nhiều → are created.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "are created",
+    "create",
+    "is created"
+   ],
+   "answer": 0,
+   "id": "P2-05a-a1"
+  },
+  {
+   "question": "This API ___ by three systems.",
+   "explain_vi": "Số ít → is used.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "uses",
+    "is used",
+    "are used"
+   ],
+   "answer": 1,
+   "id": "P2-05a-a2"
+  },
+  {
+   "question": "Choose the passive sentence.",
+   "explain_vi": "Bị động: be + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "We deploy the app on Friday.",
+    "The app deploys on Friday.",
+    "The app is deployed on Friday."
+   ],
+   "answer": 2,
+   "id": "P2-05a-a3"
+  },
+  {
+   "question": "Customer data ___ with other companies.",
+   "explain_vi": "Phủ định bị động: isn't + V3.",
+   "errorType": "passive_present",
+   "kind": "single_choice",
+   "options": [
+    "isn't share",
+    "isn't shared",
+    "doesn't shared"
+   ],
+   "answer": 1,
+   "id": "P2-05a-a4"
+  },
+  {
+   "question": "Fill in: The meetings ___ ___ (hold) online.",
+   "explain_vi": "hold → held; số nhiều → are held.",
+   "errorType": "passive_present",
+   "kind": "fill_blank",
+   "answers": [
+    "are held"
+   ],
+   "id": "P2-05a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu bị động mô tả quy trình/hệ thống của dự án (is/are + V3).",
+ "vocab": [
+  {
+   "en": "store",
+   "vi": "lưu trữ",
+   "example": "The data is stored in MySQL."
+  },
+  {
+   "en": "third party",
+   "vi": "bên thứ ba",
+   "example": "Personal data isn't shared with third parties."
+  },
+  {
+   "en": "automatically",
+   "vi": "tự động",
+   "example": "The invoice is created automatically."
+  },
+  {
+   "en": "external",
+   "vi": "bên ngoài",
+   "example": "The servers are managed by an external company."
+  },
+  {
+   "en": "plain text",
+   "vi": "văn bản thô (không mã hoá)",
+   "example": "Passwords aren't stored in plain text."
+  }
+ ]
+}

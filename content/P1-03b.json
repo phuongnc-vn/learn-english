@@ -1,0 +1,253 @@
+{
+ "id": "P1-03b",
+ "phase": "P1",
+ "topic": "P1-03",
+ "title": "Trạng từ tần suất: always, usually, sometimes, never",
+ "type": "lesson",
+ "theory_md": "## 1. Trạng từ tần suất là gì?\nTrạng từ tần suất cho biết một việc xảy ra **bao lâu một lần**. Chúng hay đi với thì hiện tại đơn để mô tả thói quen và quy trình.\n\n## 2. Thang tần suất\n| Trạng từ | Mức độ | Nghĩa | Ví dụ |\n|---|---|---|---|\n| always | 100% | luôn luôn | We **always** test before release. |\n| usually | khoảng 80–90% | thường | We **usually** deploy on Friday. |\n| often | khoảng 60–70% | hay, thường xuyên | The client **often** changes the UI. |\n| sometimes | khoảng 30–50% | thỉnh thoảng | The build **sometimes** fails. |\n| rarely / seldom | khoảng 10% | hiếm khi | We **rarely** work on weekends. |\n| never | 0% | không bao giờ | We **never** push to main directly. |\n\n## 3. Vị trí trong câu (quan trọng)\n| Quy tắc | Ví dụ |\n|---|---|\n| Đứng **trước** động từ thường | We **usually deploy** on Friday. |\n| Đứng **sau** to be | The client **is always** on time. |\n| Đứng **giữa** trợ động từ và động từ chính | We **don't usually** work late. / I **can never** remember the password. |\n| Câu hỏi: sau chủ ngữ | Do you **often** work overtime? |\n\n**sometimes** và **usually** có thể đứng đầu câu để nhấn mạnh: ***Sometimes** the API is slow.*\n\n## 4. Cụm từ chỉ tần suất (đứng cuối câu)\n| Cụm | Nghĩa |\n|---|---|\n| every day / every week / every sprint | mỗi ngày / mỗi tuần / mỗi sprint |\n| once a week | mỗi tuần một lần |\n| twice a month | mỗi tháng hai lần |\n| three times a day | ngày ba lần |\n| every two weeks / every other week | hai tuần một lần |\n| on Mondays | vào các thứ Hai |\n\nVí dụ: *We have a sprint review **every two weeks**. The backup runs **twice a day**.*\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We deploy usually on Friday. | We **usually deploy** on Friday. | Trạng từ đứng trước động từ thường. |\n| The client always is busy. | The client **is always** busy. | Đứng sau to be. |\n| We don't never skip tests. | We **never** skip tests. | never đã mang nghĩa phủ định. |\n| He usually check the logs. | He usually **checks** the logs. | Vẫn phải thêm -s cho ngôi 3. |\n| How often you deploy? | How often **do you** deploy? | Câu hỏi cần do/does. |\n\n> Mẹo: hỏi về tần suất dùng **How often ...?** → trả lời bằng trạng từ hoặc cụm \"every / once / twice\".\n\n## 6. Áp dụng trong công việc PM\n- Giới thiệu quy trình với khách: *We **always** run regression tests before each release. We **usually** deploy on Thursday night.*\n- Phản ánh vấn đề lịch sự: *The requirements **sometimes** change after the sprint starts.*\n",
+ "formula": "always (100%) > usually > often > sometimes > rarely > never (0%)\nVị trí: trước động từ thường, sau to be\nWe usually deploy... / The build is always green.",
+ "examples": [
+  {
+   "en": "We usually deploy on Friday afternoon.",
+   "vi": "Chúng tôi thường deploy chiều thứ Sáu."
+  },
+  {
+   "en": "The client is always on time.",
+   "vi": "Khách hàng luôn đúng giờ."
+  },
+  {
+   "en": "Our team never skips code review.",
+   "vi": "Team chúng tôi không bao giờ bỏ review code."
+  },
+  {
+   "en": "The build sometimes fails on Monday.",
+   "vi": "Build thỉnh thoảng lỗi vào thứ Hai."
+  },
+  {
+   "en": "We have a retrospective once a sprint.",
+   "vi": "Mỗi sprint chúng tôi có một buổi retrospective."
+  },
+  {
+   "en": "I rarely work on weekends.",
+   "vi": "Tôi hiếm khi làm cuối tuần."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Trạng từ tần suất đứng trước động từ thường.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "We deploy usually on Friday.",
+    "We usually deploy on Friday.",
+    "Usually we deploys on Friday."
+   ],
+   "answer": 1,
+   "id": "P1-03b-q1"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Trạng từ tần suất đứng sau to be.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "The client is always on time.",
+    "The client always is on time.",
+    "The client is on time always."
+   ],
+   "answer": 0,
+   "id": "P1-03b-q2"
+  },
+  {
+   "question": "We ___ skip testing. It is our rule.",
+   "explain_vi": "Quy tắc là luôn test → never skip.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "sometimes",
+    "never",
+    "often"
+   ],
+   "answer": 1,
+   "id": "P1-03b-q3"
+  },
+  {
+   "question": "The build fails once a month. It ___ fails.",
+   "explain_vi": "Một lần mỗi tháng = hiếm khi.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "always",
+    "rarely",
+    "usually"
+   ],
+   "answer": 1,
+   "id": "P1-03b-q4"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "never đã là phủ định, không dùng thêm don't.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "We don't never work late.",
+    "We never work late.",
+    "We not never work late."
+   ],
+   "answer": 1,
+   "id": "P1-03b-q5"
+  },
+  {
+   "question": "She checks email every morning. She ___ checks email in the morning.",
+   "explain_vi": "every morning = luôn luôn.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "never",
+    "rarely",
+    "always"
+   ],
+   "answer": 2,
+   "id": "P1-03b-q6"
+  },
+  {
+   "question": "The tester ___ finds bugs in the payment page.",
+   "explain_vi": "Trạng từ trước động từ; ngôi 3 số ít → finds.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "find usually",
+    "usually find",
+    "usually finds"
+   ],
+   "answer": 2,
+   "id": "P1-03b-q7"
+  },
+  {
+   "question": "We have a sprint review ___ .",
+   "explain_vi": "Cụm tần suất đặt cuối câu.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "every two weeks always",
+    "every two weeks",
+    "two weeks every"
+   ],
+   "answer": 1,
+   "id": "P1-03b-q8"
+  },
+  {
+   "question": "Fill in: The server is down maybe once a year. It is ___ down. (hiếm khi)",
+   "explain_vi": "hiếm khi = rarely.",
+   "errorType": "adverb_freq",
+   "kind": "fill_blank",
+   "answers": [
+    "rarely"
+   ],
+   "id": "P1-03b-q9"
+  },
+  {
+   "question": "Fill in: The client ___ (sometimes / change) the requirements.",
+   "explain_vi": "Trạng từ trước động từ; The client số ít → changes.",
+   "errorType": "adverb_freq",
+   "kind": "fill_blank",
+   "answers": [
+    "sometimes changes"
+   ],
+   "id": "P1-03b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Trạng từ trước động từ thường.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "I always check the logs.",
+    "I check the logs always is.",
+    "I check always the logs."
+   ],
+   "answer": 0,
+   "id": "P1-03b-a1"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Sau to be.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "Our PM never is late.",
+    "Our PM is never late.",
+    "Our PM late is never."
+   ],
+   "answer": 1,
+   "id": "P1-03b-a2"
+  },
+  {
+   "question": "The team ___ works overtime. Maybe 2 times a year.",
+   "explain_vi": "2 lần/năm = hiếm khi.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "rarely",
+    "usually",
+    "always"
+   ],
+   "answer": 0,
+   "id": "P1-03b-a3"
+  },
+  {
+   "question": "We test every feature before release. We ___ test before release.",
+   "explain_vi": "every feature = luôn luôn.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "sometimes",
+    "never",
+    "always"
+   ],
+   "answer": 2,
+   "id": "P1-03b-a4"
+  },
+  {
+   "question": "Fill in: The client ___ (usually / reply) within one day.",
+   "explain_vi": "Trạng từ trước động từ; reply → replies.",
+   "errorType": "adverb_freq",
+   "kind": "fill_blank",
+   "answers": [
+    "usually replies"
+   ],
+   "id": "P1-03b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu về thói quen của team (always/usually/sometimes/never).",
+ "vocab": [
+  {
+   "en": "deploy",
+   "vi": "triển khai lên môi trường",
+   "example": "We usually deploy on Friday."
+  },
+  {
+   "en": "skip",
+   "vi": "bỏ qua",
+   "example": "We never skip code review."
+  },
+  {
+   "en": "retrospective",
+   "vi": "buổi nhìn lại sprint",
+   "example": "We have a retrospective once a sprint."
+  },
+  {
+   "en": "on time",
+   "vi": "đúng giờ",
+   "example": "The client is always on time."
+  },
+  {
+   "en": "fail",
+   "vi": "lỗi, thất bại",
+   "example": "The build sometimes fails."
+  }
+ ]
+}

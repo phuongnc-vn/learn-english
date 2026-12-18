@@ -1,0 +1,249 @@
+{
+ "id": "P2-06c",
+ "phase": "P2",
+ "topic": "P2-06",
+ "title": "whose và rút gọn mệnh đề quan hệ",
+ "type": "lesson",
+ "theory_md": "## 1. whose là gì?\n**whose** = **của người đó / của vật đó**. Nó thay cho tính từ sở hữu (his, her, their, its) và **luôn đi kèm danh từ**.\n*The client **whose system** we maintain is in Osaka.* (Khách hàng **mà hệ thống của họ** chúng tôi đang bảo trì ở Osaka)\n\n## 2. Cấu trúc whose\n| Cấu trúc | Ví dụ |\n|---|---|\n| Người/vật + whose + N + V | The developer **whose code** caused the bug has fixed it. |\n| Người/vật + whose + N + S + V | The client **whose request** we rejected is unhappy. |\n\nGộp câu: *This is the module. **Its** test coverage is low.* → *This is the module **whose** test coverage is low.*\n\n## 3. Rút gọn mệnh đề quan hệ\nCó thể rút gọn để câu ngắn gọn hơn, rất hay gặp trong tài liệu:\n| Loại | Đầy đủ | Rút gọn |\n|---|---|---|\n| Bị động (which/who + be + V3) | The bug **which was reported** yesterday | The bug **reported** yesterday |\n| Chủ động (which/who + V) | The members **who work** on this module | The members **working** on this module |\n| Với be + giới từ | The file **which is in** the folder | The file **in** the folder |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The client who's system we maintain | The client **whose** system... | who's = who is. |\n| The developer whose wrote the code | The developer **who** wrote the code | whose phải đi với danh từ. |\n| The bug reporting yesterday | The bug **reported** yesterday | Nghĩa bị động dùng V3. |\n| The members worked on it are... | The members **working** on it are... | Nghĩa chủ động dùng V-ing. |\n\n> Mẹo: rút gọn với **V3** khi danh từ **bị** tác động (bug được báo cáo), với **V-ing** khi danh từ **tự** làm (member làm việc).\n\n## 5. Áp dụng trong công việc PM\n- Báo cáo: *The issues **reported** by the client have been fixed.*\n- Phân công: *Members **working** on the API should join this meeting.*\n- Quản lý stakeholder: *We need to contact the department **whose** data we will migrate.*\n",
+ "formula": "whose + N: của người/vật đó\nThe client whose system we maintain is in Osaka.\nRút gọn: The bug (which was) reported yesterday → The bug reported yesterday",
+ "examples": [
+  {
+   "en": "The client whose system we maintain is in Osaka.",
+   "vi": "Khách hàng mà chúng tôi bảo trì hệ thống ở Osaka."
+  },
+  {
+   "en": "We need a vendor whose price is reasonable.",
+   "vi": "Chúng tôi cần nhà cung cấp có giá hợp lý."
+  },
+  {
+   "en": "The bug reported yesterday has been fixed.",
+   "vi": "Bug được báo hôm qua đã được sửa."
+  },
+  {
+   "en": "The team working on mobile needs one more tester.",
+   "vi": "Team làm mobile cần thêm 1 tester."
+  },
+  {
+   "en": "Documents written in Japanese are sent to the BrSE.",
+   "vi": "Tài liệu viết bằng tiếng Nhật được gửi cho BrSE."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The developer ___ laptop was stolen needs a new one.",
+   "explain_vi": "Sở hữu (laptop của anh ấy) → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "which",
+    "whose",
+    "who"
+   ],
+   "answer": 1,
+   "id": "P2-06c-q1"
+  },
+  {
+   "question": "We work with a client ___ office is in Tokyo.",
+   "explain_vi": "Sở hữu → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": 0,
+   "id": "P2-06c-q2"
+  },
+  {
+   "question": "The bug ___ yesterday is critical.",
+   "explain_vi": "Rút gọn bị động → V3.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "reports",
+    "reporting",
+    "reported"
+   ],
+   "answer": 2,
+   "id": "P2-06c-q3"
+  },
+  {
+   "question": "The team ___ on the API is in Da Nang.",
+   "explain_vi": "Rút gọn chủ động → V-ing.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "working",
+    "worked",
+    "works"
+   ],
+   "answer": 0,
+   "id": "P2-06c-q4"
+  },
+  {
+   "question": "\"The report which was sent yesterday\" = \"The report ___ yesterday\"",
+   "explain_vi": "Bị động → V3.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "sent",
+    "sending",
+    "send"
+   ],
+   "answer": 0,
+   "id": "P2-06c-q5"
+  },
+  {
+   "question": "\"People who use the app\" = \"People ___ the app\"",
+   "explain_vi": "Chủ động → V-ing.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "used",
+    "use",
+    "using"
+   ],
+   "answer": 2,
+   "id": "P2-06c-q6"
+  },
+  {
+   "question": "A stakeholder is a person ___ interests are affected by the project.",
+   "explain_vi": "Sở hữu (interests của người đó) → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "whose",
+    "which",
+    "who"
+   ],
+   "answer": 0,
+   "id": "P2-06c-q7"
+  },
+  {
+   "question": "Features ___ in the last sprint are ready for UAT.",
+   "explain_vi": "Rút gọn bị động → V3.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "develop",
+    "developed",
+    "developing"
+   ],
+   "answer": 1,
+   "id": "P2-06c-q8"
+  },
+  {
+   "question": "Fill in: We chose the vendor ___ product was the cheapest.",
+   "explain_vi": "Sở hữu → whose.",
+   "errorType": "relative_whose",
+   "kind": "fill_blank",
+   "answers": [
+    "whose"
+   ],
+   "id": "P2-06c-q9"
+  },
+  {
+   "question": "Fill in: The tester ___ (check) this module is Lan. (rút gọn)",
+   "explain_vi": "Chủ động → V-ing.",
+   "errorType": "relative_whose",
+   "kind": "fill_blank",
+   "answers": [
+    "checking"
+   ],
+   "id": "P2-06c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The project ___ budget was cut is now delayed.",
+   "explain_vi": "Sở hữu → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "which",
+    "who",
+    "whose"
+   ],
+   "answer": 2,
+   "id": "P2-06c-a1"
+  },
+  {
+   "question": "The data ___ from the old system has errors.",
+   "explain_vi": "Rút gọn bị động → V3.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "migrating",
+    "migrated",
+    "migrates"
+   ],
+   "answer": 1,
+   "id": "P2-06c-a2"
+  },
+  {
+   "question": "Developers ___ on legacy code need more time.",
+   "explain_vi": "Chủ động → V-ing.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "working",
+    "worked",
+    "works"
+   ],
+   "answer": 0,
+   "id": "P2-06c-a3"
+  },
+  {
+   "question": "I talked to the user ___ account was locked.",
+   "explain_vi": "Sở hữu → whose.",
+   "errorType": "relative_whose",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 2,
+   "id": "P2-06c-a4"
+  },
+  {
+   "question": "Fill in: Tickets ___ (create) after Friday will go to the next sprint. (rút gọn)",
+   "explain_vi": "Bị động → V3.",
+   "errorType": "relative_whose",
+   "kind": "fill_blank",
+   "answers": [
+    "created"
+   ],
+   "id": "P2-06c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu: một câu với whose, một câu rút gọn V3, một câu rút gọn V-ing.",
+ "vocab": [
+  {
+   "en": "maintain",
+   "vi": "bảo trì",
+   "example": "We maintain the client's system."
+  },
+  {
+   "en": "reasonable",
+   "vi": "hợp lý",
+   "example": "We need a vendor whose price is reasonable."
+  },
+  {
+   "en": "stakeholder",
+   "vi": "bên liên quan",
+   "example": "A stakeholder's interests are affected by the project."
+  },
+  {
+   "en": "legacy code",
+   "vi": "code cũ",
+   "example": "Developers working on legacy code need more time."
+  },
+  {
+   "en": "budget cut",
+   "vi": "cắt giảm ngân sách",
+   "example": "The project whose budget was cut is delayed."
+  }
+ ]
+}

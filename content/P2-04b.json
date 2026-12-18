@@ -1,0 +1,250 @@
+{
+ "id": "P2-04b",
+ "phase": "P2",
+ "topic": "P2-04",
+ "title": "Câu điều kiện loại 2: giả định về nguồn lực",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu\nPM thường phải giải thích với khách hàng hoặc cấp trên rằng **nguồn lực hiện tại** (người, thời gian, ngân sách) đang giới hạn kết quả. Câu điều kiện loại 2 giúp nói điều này **khéo léo**, không như đang phàn nàn.\n\n## 2. Mẫu câu về nguồn lực\n| Mẫu | Ví dụ |\n|---|---|\n| If we had + nguồn lực, we could + kết quả | If we **had** two more testers, we **could** finish UAT in one week. |\n| If the budget were + tính từ, we would + V | If the budget **were** larger, we **would** add an automation test. |\n| Without + N, we couldn't + V | **Without** the vendor's support, we **couldn't** solve this issue. |\n| With + N, we could + V | **With** one more developer, we **could** reduce the risk. |\n\n## 3. Các loại nguồn lực hay nói\n| Nguồn lực | Từ vựng |\n|---|---|\n| Con người | developer, tester, resource, headcount, member |\n| Thời gian | time, buffer, schedule, timeline |\n| Tiền | budget, cost |\n| Môi trường | server, environment, license, tool |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| If we have more people, we could finish. | If we **had** more people, we could finish. | Loại 2 dùng V2. |\n| Without the data, we can't start (giả định). | Without the data, we **couldn't** start. | Giả định dùng couldn't. |\n| If we had more budget, we will hire. | ..., we **would** hire. | Loại 2 dùng would. |\n\n## 5. Khi nào dùng loại 1, khi nào loại 2?\n- Nguồn lực **có thể được bổ sung**, bạn đang đề xuất thật: loại 1. *If you **approve** the budget, we **will** hire a tester.*\n- Nguồn lực **không có**, bạn đang giải thích giới hạn: loại 2. *If we **had** more budget, we **would** hire a tester.*\n\n> Mẹo: kết hợp loại 2 để giải thích, sau đó loại 1 để đề xuất: *If we had one more tester, we could finish earlier. If you approve this, we will add one from next week.*\n\n## 6. Áp dụng trong công việc PM\n*Currently we have only one tester. **If we had** two, we **could** finish the regression test in three days instead of six. **Without** more resources, we **couldn't** guarantee the June deadline.*\n",
+ "formula": "If we had + nguồn lực, we could / would + kết quả\nWithout + N, we couldn't + V",
+ "examples": [
+  {
+   "en": "If we had one more tester, we could test on more devices.",
+   "vi": "Nếu có thêm 1 tester, chúng tôi test được nhiều thiết bị hơn."
+  },
+  {
+   "en": "If the budget were 20% higher, we would include the admin module.",
+   "vi": "Nếu ngân sách cao hơn 20%, chúng tôi làm cả module admin."
+  },
+  {
+   "en": "If we had more time, we would improve the performance.",
+   "vi": "Nếu có thêm thời gian, chúng tôi sẽ cải thiện hiệu năng."
+  },
+  {
+   "en": "If the team knew React, we could start immediately.",
+   "vi": "Nếu team biết React, chúng tôi bắt đầu ngay được."
+  },
+  {
+   "en": "Without the test data, we couldn't start UAT.",
+   "vi": "Không có dữ liệu test thì không thể bắt đầu UAT."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "If we ___ one more developer, we could finish in May.",
+   "explain_vi": "Loại 2: If + had.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "answer": 1,
+   "id": "P2-04b-q1"
+  },
+  {
+   "question": "If the budget were higher, we ___ add more features.",
+   "explain_vi": "Loại 2: could + V.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "can",
+    "could",
+    "will"
+   ],
+   "answer": 1,
+   "id": "P2-04b-q2"
+  },
+  {
+   "question": "If the team ___ Japanese, we wouldn't need a BrSE.",
+   "explain_vi": "Loại 2: quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "speaks",
+    "will speak",
+    "spoke"
+   ],
+   "answer": 2,
+   "id": "P2-04b-q3"
+  },
+  {
+   "question": "If we had more time, we ___ improve the UI.",
+   "explain_vi": "Loại 2: would + V.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "would",
+    "did"
+   ],
+   "answer": 1,
+   "id": "P2-04b-q4"
+  },
+  {
+   "question": "The client might approve it soon. Which is better?",
+   "explain_vi": "Có khả năng thật → loại 1.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "If you would approve, we start.",
+    "If you approve it, we will start.",
+    "If you approved it, we would start."
+   ],
+   "answer": 1,
+   "id": "P2-04b-q5"
+  },
+  {
+   "question": "If the deadline ___ later, we could do more testing.",
+   "explain_vi": "Loại 2 → were.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "were",
+    "is",
+    "will be"
+   ],
+   "answer": 0,
+   "id": "P2-04b-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Loại 2: If + had, could + V.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "If we have more testers, we could test faster.",
+    "If we would have more testers, we could test faster.",
+    "If we had more testers, we could test faster."
+   ],
+   "answer": 2,
+   "id": "P2-04b-q7"
+  },
+  {
+   "question": "If the server ___ more memory, it wouldn't crash.",
+   "explain_vi": "Loại 2 → had.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will have",
+    "has",
+    "had"
+   ],
+   "answer": 2,
+   "id": "P2-04b-q8"
+  },
+  {
+   "question": "Fill in: If we ___ (have) a designer, the UI would look better.",
+   "explain_vi": "Loại 2 → had.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "had"
+   ],
+   "id": "P2-04b-q9"
+  },
+  {
+   "question": "Fill in: If the scope were smaller, we ___ ___ (finish) by June.",
+   "explain_vi": "Loại 2 → could/would + finish.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "could finish",
+    "would finish"
+   ],
+   "id": "P2-04b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "If we ___ more budget, we would buy better servers.",
+   "explain_vi": "Loại 2 → got.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will get",
+    "get",
+    "got"
+   ],
+   "answer": 2,
+   "id": "P2-04b-a1"
+  },
+  {
+   "question": "If the client ___ faster, we could keep the schedule.",
+   "explain_vi": "Loại 2 → replied.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "replied",
+    "replies",
+    "will reply"
+   ],
+   "answer": 0,
+   "id": "P2-04b-a2"
+  },
+  {
+   "question": "If I ___ more experience with AWS, I would lead this task.",
+   "explain_vi": "Loại 2 → had.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "had",
+    "have",
+    "will have"
+   ],
+   "answer": 0,
+   "id": "P2-04b-a3"
+  },
+  {
+   "question": "If the tool were cheaper, we ___ buy it.",
+   "explain_vi": "Loại 2 → would.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "would",
+    "are",
+    "will"
+   ],
+   "answer": 0,
+   "id": "P2-04b-a4"
+  },
+  {
+   "question": "Fill in: If the requirement ___ (be) clearer, we would need fewer meetings.",
+   "explain_vi": "Loại 2 với to be → were.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "were"
+   ],
+   "id": "P2-04b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu giải thích cho cấp trên: nếu có thêm nguồn lực thì đạt được gì (If we had..., we could...).",
+ "vocab": [
+  {
+   "en": "resource",
+   "vi": "nguồn lực",
+   "example": "We need more resources."
+  },
+  {
+   "en": "include",
+   "vi": "bao gồm",
+   "example": "We would include the admin module."
+  },
+  {
+   "en": "performance",
+   "vi": "hiệu năng",
+   "example": "We would improve the performance."
+  },
+  {
+   "en": "immediately",
+   "vi": "ngay lập tức",
+   "example": "We could start immediately."
+  },
+  {
+   "en": "lead",
+   "vi": "dẫn dắt, phụ trách",
+   "example": "I would lead this task."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "P2-05b",
+ "phase": "P2",
+ "topic": "P2-05",
+ "title": "Bị động quá khứ đơn",
+ "type": "lesson",
+ "theory_md": "## 1. Bị động quá khứ đơn\nDùng khi nói về hành động **đã xảy ra** trong quá khứ, mà ta quan tâm đến **kết quả** hơn là người làm.\n*The bug **was fixed** by the backend team.*\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | O + was/were + V3 (+ by ...) | The server was restarted at 3 AM. |\n| Phủ định | O + wasn't/weren't + V3 | The tests weren't executed. |\n| Câu hỏi | Was/Were + O + V3? | Was the hotfix deployed? |\n\n- Chủ ngữ số ít → **was**; số nhiều → **were**.\n\n## 3. Chuyển đổi\n| Chủ động | Bị động |\n|---|---|\n| QA found 3 bugs. | 3 bugs **were found** by QA. |\n| The client approved the spec. | The spec **was approved** by the client. |\n| Someone deleted the file. | The file **was deleted**. |\n\n## 4. Bị động trong báo cáo sự cố\nBị động giúp báo cáo **khách quan**, tránh đổ lỗi cho cá nhân:\n- Thay vì: *Minh deleted the production data.*\n- Viết: *The production data **was** accidentally **deleted**.*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The bugs was fixed. | The bugs **were** fixed. | bugs số nhiều. |\n| The file was delete. | The file was **deleted**. | Phải dùng V3. |\n| The email was send yesterday. | The email was **sent** yesterday. | V3 của send. |\n| Was the PR merge? | Was the PR **merged**? | Câu hỏi cũng dùng V3. |\n\n> Mẹo: trong incident report, viết phần timeline bằng bị động quá khứ: *09:15 The issue **was reported**. 09:30 The cause **was identified**. 10:00 The fix **was deployed**.*\n\n## 6. Áp dụng trong công việc PM\n- Báo cáo: *Five critical bugs **were fixed** last week.*\n- Xác nhận: *The contract **was signed** on May 10.*\n",
+ "formula": "O + was / were + V3 (+ by ...)\nThe bug was fixed by the backend team.\nPhủ định: wasn't / weren't + V3 · Câu hỏi: Was / Were + O + V3?",
+ "examples": [
+  {
+   "en": "The bug was fixed by the backend team.",
+   "vi": "Bug đã được team backend sửa."
+  },
+  {
+   "en": "Two servers were added last month.",
+   "vi": "Tháng trước đã thêm 2 server."
+  },
+  {
+   "en": "The email wasn't sent because of a network error.",
+   "vi": "Email không được gửi do lỗi mạng."
+  },
+  {
+   "en": "Was the contract signed?",
+   "vi": "Hợp đồng đã được ký chưa?"
+  },
+  {
+   "en": "The issue was reported by a user on Monday.",
+   "vi": "Vấn đề được người dùng báo hôm thứ Hai."
+  },
+  {
+   "en": "The meeting was cancelled.",
+   "vi": "Cuộc họp đã bị huỷ."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The bug ___ yesterday.",
+   "explain_vi": "bug số ít, quá khứ → was fixed.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "were fixed",
+    "fixed",
+    "was fixed"
+   ],
+   "answer": 2,
+   "id": "P2-05b-q1"
+  },
+  {
+   "question": "Three new features ___ last sprint.",
+   "explain_vi": "Số nhiều → were released.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "released",
+    "were released",
+    "was released"
+   ],
+   "answer": 1,
+   "id": "P2-05b-q2"
+  },
+  {
+   "question": "The meeting ___ because the client was sick.",
+   "explain_vi": "Quá khứ → was cancelled.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "was cancelled",
+    "is cancelled",
+    "cancelled was"
+   ],
+   "answer": 0,
+   "id": "P2-05b-q3"
+  },
+  {
+   "question": "___ the invoice paid?",
+   "explain_vi": "invoice số ít → Was + V3.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "Did",
+    "Were",
+    "Was"
+   ],
+   "answer": 2,
+   "id": "P2-05b-q4"
+  },
+  {
+   "question": "The data ___ because of a script error.",
+   "explain_vi": "Phủ định → wasn't + V3.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "wasn't save",
+    "wasn't saved",
+    "didn't saved"
+   ],
+   "answer": 1,
+   "id": "P2-05b-q5"
+  },
+  {
+   "question": "The issue ___ by a user on Monday.",
+   "explain_vi": "Bị động quá khứ → was reported.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "is report",
+    "reported",
+    "was reported"
+   ],
+   "answer": 2,
+   "id": "P2-05b-q6"
+  },
+  {
+   "question": "The project ___ in 2024.",
+   "explain_vi": "project số ít → was started.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "was started",
+    "were started",
+    "started by us"
+   ],
+   "answer": 0,
+   "id": "P2-05b-q7"
+  },
+  {
+   "question": "The new office ___ last month.",
+   "explain_vi": "Bị động quá khứ → was opened.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "was opened",
+    "open",
+    "opened by"
+   ],
+   "answer": 0,
+   "id": "P2-05b-q8"
+  },
+  {
+   "question": "Fill in: The contract ___ ___ (sign) last Friday.",
+   "explain_vi": "Số ít, quá khứ → was signed.",
+   "errorType": "passive_past",
+   "kind": "fill_blank",
+   "answers": [
+    "was signed"
+   ],
+   "id": "P2-05b-q9"
+  },
+  {
+   "question": "Fill in: The test cases ___ ___ (write) by Lan.",
+   "explain_vi": "Số nhiều → were written.",
+   "errorType": "passive_past",
+   "kind": "fill_blank",
+   "answers": [
+    "were written"
+   ],
+   "id": "P2-05b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The server ___ at 3 AM.",
+   "explain_vi": "Số ít → was restarted.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "restarted by",
+    "was restarted",
+    "were restarted"
+   ],
+   "answer": 1,
+   "id": "P2-05b-a1"
+  },
+  {
+   "question": "All tickets ___ before the release.",
+   "explain_vi": "Số nhiều → were closed.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "were closed",
+    "closed",
+    "was closed"
+   ],
+   "answer": 0,
+   "id": "P2-05b-a2"
+  },
+  {
+   "question": "___ the users informed about the maintenance?",
+   "explain_vi": "users số nhiều → Were.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "Were",
+    "Did",
+    "Was"
+   ],
+   "answer": 0,
+   "id": "P2-05b-a3"
+  },
+  {
+   "question": "The design ___ by the client.",
+   "explain_vi": "Bị động quá khứ → was approved.",
+   "errorType": "passive_past",
+   "kind": "single_choice",
+   "options": [
+    "is approve",
+    "was approved",
+    "approve"
+   ],
+   "answer": 1,
+   "id": "P2-05b-a4"
+  },
+  {
+   "question": "Fill in: The application ___ ___ (build) in six months.",
+   "explain_vi": "Số ít → was built.",
+   "errorType": "passive_past",
+   "kind": "fill_blank",
+   "answers": [
+    "was built"
+   ],
+   "id": "P2-05b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu bị động quá khứ báo cáo những việc đã được làm tuần trước.",
+ "vocab": [
+  {
+   "en": "cancel",
+   "vi": "huỷ",
+   "example": "The meeting was cancelled."
+  },
+  {
+   "en": "network error",
+   "vi": "lỗi mạng",
+   "example": "The email wasn't sent because of a network error."
+  },
+  {
+   "en": "pay",
+   "vi": "thanh toán",
+   "example": "Was the invoice paid?"
+  },
+  {
+   "en": "inform",
+   "vi": "thông báo",
+   "example": "Were the users informed?"
+  },
+  {
+   "en": "maintenance",
+   "vi": "bảo trì",
+   "example": "The users were informed about the maintenance."
+  }
+ ]
+}

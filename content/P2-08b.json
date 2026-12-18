@@ -1,0 +1,251 @@
+{
+ "id": "P2-08b",
+ "phase": "P2",
+ "topic": "P2-08",
+ "title": "Từ nối chỉ sự tương phản: although / however / but",
+ "type": "lesson",
+ "theory_md": "## 1. Từ nối chỉ sự tương phản\nDùng để nối hai ý **trái ngược** nhau:\n- **but**: nhưng (nối hai mệnh đề trong một câu).\n- **although / though**: mặc dù (đi với mệnh đề).\n- **however**: tuy nhiên (bắt đầu câu mới).\n- **despite / in spite of**: mặc dù (đi với danh từ / V-ing).\n\n## 2. Cấu trúc và dấu câu\n| Từ nối | Cấu trúc | Ví dụ |\n|---|---|---|\n| but | Mệnh đề, but mệnh đề | The plan is good, **but** it is expensive. |\n| although | Although + mệnh đề, mệnh đề | **Although** the plan is good, it is expensive. |\n| however | Câu 1. However, câu 2. | The plan is good. **However**, it is expensive. |\n| despite | Despite + N / V-ing, mệnh đề | **Despite** the high cost, the client chose this plan. |\n\n## 3. Chú ý dấu câu của however\n**However** thường đứng **đầu câu mới**, theo sau là **dấu phẩy**. Không dùng however để nối hai mệnh đề chỉ bằng dấu phẩy.\n- Đúng: *We fixed the bug. **However,** the performance is still slow.*\n- Đúng: *We fixed the bug**; however,** the performance is still slow.*\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Although it is late, but we will finish. | Although it is late, we will finish. | Không dùng cả although và but. |\n| Despite the API is late, ... | **Although** the API is late, ... | Có mệnh đề dùng although. |\n| Although the delay, ... | **Despite** the delay, ... | Danh từ dùng despite. |\n| We tested it, however it failed. | We tested it. However, it failed. | however bắt đầu câu mới. |\n\n> Mẹo: tương tự because/so, tiếng Việt nói \"**Mặc dù** ... **nhưng** ...\", còn tiếng Anh chỉ dùng **một** từ.\n\n## 5. Áp dụng trong công việc PM\n- Báo tin vừa tốt vừa xấu: *We completed all features. **However,** three bugs are still open.*\n- Ghi nhận nỗ lực: ***Although** the schedule was tight, the team delivered on time.*\n- Thuyết phục: ***Despite** the higher cost, option B reduces the risk.*\n",
+ "formula": "Although + mệnh đề, mệnh đề\nCâu 1. However, câu 2.\nmệnh đề, but mệnh đề\ndespite / in spite of + danh từ / V-ing",
+ "examples": [
+  {
+   "en": "The test passed, but the performance is low.",
+   "vi": "Test pass nhưng hiệu năng thấp."
+  },
+  {
+   "en": "Although the test passed, the performance is low.",
+   "vi": "Mặc dù test pass, hiệu năng vẫn thấp."
+  },
+  {
+   "en": "We finished on time. However, there are still minor bugs.",
+   "vi": "Chúng tôi xong đúng hạn. Tuy nhiên vẫn còn bug nhỏ."
+  },
+  {
+   "en": "Despite the delay, the client was happy.",
+   "vi": "Dù trễ, khách hàng vẫn hài lòng."
+  },
+  {
+   "en": "In spite of working overtime, we missed the deadline.",
+   "vi": "Dù làm thêm giờ, chúng tôi vẫn trễ."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "___ the task was difficult, we finished it.",
+   "explain_vi": "Mệnh đề phía sau → Although.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "Despite",
+    "Although"
+   ],
+   "answer": 2,
+   "id": "P2-08b-q1"
+  },
+  {
+   "question": "The design is nice. ___ , it is hard to use.",
+   "explain_vi": "Câu mới, có dấu phẩy → However.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "Although",
+    "Despite"
+   ],
+   "answer": 0,
+   "id": "P2-08b-q2"
+  },
+  {
+   "question": "___ the bad weather, everyone came to the workshop.",
+   "explain_vi": "Danh từ → Despite.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "Although",
+    "However",
+    "Despite"
+   ],
+   "answer": 2,
+   "id": "P2-08b-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không dùng although và but cùng câu.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "Although it was late, we deployed.",
+    "Although it was late, but we deployed.",
+    "Despite it was late, we deployed."
+   ],
+   "answer": 0,
+   "id": "P2-08b-q4"
+  },
+  {
+   "question": "We tested it carefully, ___ the client found a bug.",
+   "explain_vi": "Nối trong một câu → but.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "despite",
+    "although",
+    "but"
+   ],
+   "answer": 2,
+   "id": "P2-08b-q5"
+  },
+  {
+   "question": "In spite of ___ hard, we couldn't finish.",
+   "explain_vi": "in spite of + V-ing.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "working",
+    "worked",
+    "work"
+   ],
+   "answer": 0,
+   "id": "P2-08b-q6"
+  },
+  {
+   "question": "The budget is small. ___ , we will deliver all features.",
+   "explain_vi": "However + dấu phẩy, câu mới.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "Despite of",
+    "Although",
+    "However"
+   ],
+   "answer": 2,
+   "id": "P2-08b-q7"
+  },
+  {
+   "question": "___ the server is old, it is still stable.",
+   "explain_vi": "Mệnh đề → Although.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "Despite",
+    "Although"
+   ],
+   "answer": 2,
+   "id": "P2-08b-q8"
+  },
+  {
+   "question": "Fill in: ___ the problems, the project was successful. (danh từ)",
+   "explain_vi": "Danh từ → Despite.",
+   "errorType": "linker_contrast",
+   "kind": "fill_blank",
+   "answers": [
+    "Despite",
+    "In spite of"
+   ],
+   "id": "P2-08b-q9"
+  },
+  {
+   "question": "Fill in: The plan looks good. ___ , we need to check the cost. (câu mới)",
+   "explain_vi": "Câu mới → However.",
+   "errorType": "linker_contrast",
+   "kind": "fill_blank",
+   "answers": [
+    "However"
+   ],
+   "id": "P2-08b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "___ we had a small team, we finished on time.",
+   "explain_vi": "Mệnh đề → Although.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "Despite",
+    "Although"
+   ],
+   "answer": 2,
+   "id": "P2-08b-a1"
+  },
+  {
+   "question": "The app is fast. ___ , the UI needs improvement.",
+   "explain_vi": "Câu mới → However.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "However",
+    "Although",
+    "Despite"
+   ],
+   "answer": 0,
+   "id": "P2-08b-a2"
+  },
+  {
+   "question": "___ the delay, the client signed a new contract.",
+   "explain_vi": "Danh từ → Despite.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "Although",
+    "However",
+    "Despite"
+   ],
+   "answer": 2,
+   "id": "P2-08b-a3"
+  },
+  {
+   "question": "The feature is ready, ___ we haven't tested it on iOS.",
+   "explain_vi": "Nối trong câu → but.",
+   "errorType": "linker_contrast",
+   "kind": "single_choice",
+   "options": [
+    "despite",
+    "although",
+    "but"
+   ],
+   "answer": 2,
+   "id": "P2-08b-a4"
+  },
+  {
+   "question": "Fill in: ___ he is new, he learns very fast.",
+   "explain_vi": "Mệnh đề → Although.",
+   "errorType": "linker_contrast",
+   "kind": "fill_blank",
+   "answers": [
+    "Although",
+    "Though"
+   ],
+   "id": "P2-08b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu báo cáo có cả tin tốt và tin chưa tốt (although / however / despite).",
+ "vocab": [
+  {
+   "en": "minor",
+   "vi": "nhỏ, không đáng kể",
+   "example": "There are still minor bugs."
+  },
+  {
+   "en": "difficult",
+   "vi": "khó",
+   "example": "The task was difficult."
+  },
+  {
+   "en": "improvement",
+   "vi": "cải thiện",
+   "example": "The UI needs improvement."
+  },
+  {
+   "en": "despite",
+   "vi": "mặc dù",
+   "example": "Despite the delay, the client was happy."
+  },
+  {
+   "en": "stable",
+   "vi": "ổn định",
+   "example": "The server is still stable."
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "P2-01a",
+ "phase": "P2",
+ "topic": "P2-01",
+ "title": "Hiện tại hoàn thành: have / has + V3",
+ "type": "lesson",
+ "theory_md": "## 1. Hiện tại hoàn thành là gì?\nThì hiện tại hoàn thành (Present Perfect) nối **quá khứ với hiện tại**. Nó dùng cho việc **đã xảy ra** nhưng **kết quả còn liên quan đến bây giờ**, và **không nói rõ thời điểm**.\n*We **have completed** 80% of the tasks.* (Đến nay chúng tôi đã hoàn thành 80%, con số này đúng ở hiện tại)\nĐây là thì **quan trọng nhất** trong báo cáo tiến độ của PM.\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + have/has + V3 | We have fixed 10 bugs. |\n| Phủ định | S + haven't/hasn't + V3 | The client hasn't approved the spec. |\n| Câu hỏi | Have/Has + S + V3? | Have you sent the report? |\n\n- **I / You / We / They / số nhiều** → **have** ('ve)\n- **He / She / It / số ít** → **has** ('s)\n\n## 3. V3 (quá khứ phân từ) là gì?\n| Loại | V1 | V2 | V3 |\n|---|---|---|---|\n| Có quy tắc | complete | completed | completed |\n| Có quy tắc | test | tested | tested |\n| Bất quy tắc | write | wrote | **written** |\n| Bất quy tắc | send | sent | sent |\n| Bất quy tắc | find | found | found |\n| Bất quy tắc | do | did | **done** |\n| Bất quy tắc | take | took | **taken** |\n| Bất quy tắc | give | gave | **given** |\n| Bất quy tắc | begin | began | **begun** |\n| Bất quy tắc | be | was/were | **been** |\n\n## 4. Các cách dùng chính\n| Cách dùng | Ví dụ |\n|---|---|\n| Kết quả đến hiện tại | We **have finished** the design. (giờ đã có design) |\n| Kinh nghiệm (ever/never) | **Have** you ever **worked** with a Japanese client? |\n| Kéo dài đến hiện tại (for/since) | I **have worked** here for 5 years. |\n| Tin mới, cập nhật | The client **has sent** new requirements. |\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We have complete the task. | We have **completed** the task. | Sau have dùng V3. |\n| She have sent it. | She **has** sent it. | She đi với has. |\n| I have wrote the spec. | I have **written** the spec. | V3 của write là written. |\n| We have finished it yesterday. | We **finished** it yesterday. | Có thời điểm cụ thể → quá khứ đơn. |\n\n> Mẹo: nếu câu có **yesterday, last week, ago, on Monday** thì **không** dùng hiện tại hoàn thành.\n\n## 6. Áp dụng trong công việc PM\n- Báo cáo: *We **have completed** 3 of 5 milestones.*\n- Cập nhật: *The team **has fixed** all critical bugs.*\n- Hỏi trạng thái: ***Has** the client **reviewed** the design?*\n",
+ "formula": "I / You / We / They + have + V3\nHe / She / It / số ít + has + V3\nPhủ định: haven't / hasn't + V3 · Câu hỏi: Have / Has + S + V3?",
+ "examples": [
+  {
+   "en": "We have completed 80% of the tasks.",
+   "vi": "Chúng tôi đã hoàn thành 80% công việc."
+  },
+  {
+   "en": "The client has approved the spec.",
+   "vi": "Khách hàng đã duyệt đặc tả."
+  },
+  {
+   "en": "Minh has fixed all critical bugs.",
+   "vi": "Minh đã sửa hết bug nghiêm trọng."
+  },
+  {
+   "en": "We haven't received the test data.",
+   "vi": "Chúng tôi chưa nhận được dữ liệu test."
+  },
+  {
+   "en": "Have you sent the invoice?",
+   "vi": "Bạn đã gửi hoá đơn chưa?"
+  },
+  {
+   "en": "The team has written the user manual.",
+   "vi": "Team đã viết xong hướng dẫn sử dụng."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ finished the design phase.",
+   "explain_vi": "We → have.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "has",
+    "are",
+    "have"
+   ],
+   "answer": 2,
+   "id": "P2-01a-q1"
+  },
+  {
+   "question": "The client ___ approved the budget.",
+   "explain_vi": "The client số ít → has.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "have",
+    "has"
+   ],
+   "answer": 2,
+   "id": "P2-01a-q2"
+  },
+  {
+   "question": "I have ___ the report to the client.",
+   "explain_vi": "send → sent (V3).",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "send",
+    "sent",
+    "sended"
+   ],
+   "answer": 1,
+   "id": "P2-01a-q3"
+  },
+  {
+   "question": "The team has ___ the API document.",
+   "explain_vi": "write → written (V3).",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "write",
+    "wrote",
+    "written"
+   ],
+   "answer": 2,
+   "id": "P2-01a-q4"
+  },
+  {
+   "question": "We ___ received the files yet.",
+   "explain_vi": "We → haven't + V3.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "didn't have",
+    "hasn't",
+    "haven't"
+   ],
+   "answer": 2,
+   "id": "P2-01a-q5"
+  },
+  {
+   "question": "___ the tester checked the new build?",
+   "explain_vi": "the tester số ít → Has.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "Has",
+    "Have",
+    "Did has"
+   ],
+   "answer": 0,
+   "id": "P2-01a-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "has + V3.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "She has finished the task.",
+    "She have finished the task.",
+    "She has finish the task."
+   ],
+   "answer": 0,
+   "id": "P2-01a-q7"
+  },
+  {
+   "question": "We have ___ a lot of progress this month.",
+   "explain_vi": "make → made.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "maked",
+    "made",
+    "make"
+   ],
+   "answer": 1,
+   "id": "P2-01a-q8"
+  },
+  {
+   "question": "Fill in: The developers ___ ___ (build) the new module.",
+   "explain_vi": "Số nhiều → have + built.",
+   "errorType": "present_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "have built"
+   ],
+   "id": "P2-01a-q9"
+  },
+  {
+   "question": "Fill in: The client ___ ___ (not / reply) to our email.",
+   "explain_vi": "Số ít, phủ định → hasn't replied.",
+   "errorType": "present_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "hasn't replied",
+    "has not replied"
+   ],
+   "id": "P2-01a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Lan ___ tested all the screens.",
+   "explain_vi": "Lan → has.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": 0,
+   "id": "P2-01a-a1"
+  },
+  {
+   "question": "We have ___ the root cause.",
+   "explain_vi": "find → found.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "find",
+    "finded",
+    "found"
+   ],
+   "answer": 2,
+   "id": "P2-01a-a2"
+  },
+  {
+   "question": "The project has ___ .",
+   "explain_vi": "begin → begun (V3).",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "begun",
+    "begin",
+    "began"
+   ],
+   "answer": 0,
+   "id": "P2-01a-a3"
+  },
+  {
+   "question": "___ you seen the new design?",
+   "explain_vi": "you → Have.",
+   "errorType": "present_perfect",
+   "kind": "single_choice",
+   "options": [
+    "Did",
+    "Has",
+    "Have"
+   ],
+   "answer": 2,
+   "id": "P2-01a-a4"
+  },
+  {
+   "question": "Fill in: I ___ ___ (do) the code review.",
+   "explain_vi": "do → done.",
+   "errorType": "present_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "have done",
+    "'ve done"
+   ],
+   "id": "P2-01a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu báo cáo những gì team ĐÃ làm được đến nay (have/has + V3).",
+ "vocab": [
+  {
+   "en": "complete",
+   "vi": "hoàn thành",
+   "example": "We have completed 80% of the tasks."
+  },
+  {
+   "en": "progress",
+   "vi": "tiến độ",
+   "example": "We have made a lot of progress."
+  },
+  {
+   "en": "user manual",
+   "vi": "hướng dẫn sử dụng",
+   "example": "The team has written the user manual."
+  },
+  {
+   "en": "test data",
+   "vi": "dữ liệu kiểm thử",
+   "example": "We haven't received the test data."
+  },
+  {
+   "en": "design phase",
+   "vi": "giai đoạn thiết kế",
+   "example": "We have finished the design phase."
+  }
+ ]
+}

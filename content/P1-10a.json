@@ -1,0 +1,255 @@
+{
+ "id": "P1-10a",
+ "phase": "P1",
+ "topic": "P1-10",
+ "title": "can / could: khả năng, xin phép, đề nghị",
+ "type": "lesson",
+ "theory_md": "## 1. can / could là gì?\n**can** và **could** là động từ khuyết thiếu (modal verbs). Đặc điểm chung của modal: **không chia theo chủ ngữ**, **không thêm -s**, và luôn đi với **động từ nguyên mẫu không to**.\n- **can** = có thể (khả năng hiện tại, sự cho phép).\n- **could** = quá khứ của can, **hoặc** cách nói **lịch sự** hơn can khi đề nghị, xin phép.\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + can/could + V1 | We can finish it today. |\n| Phủ định | S + cannot (can't) / could not (couldn't) + V1 | I can't access the server. |\n| Câu hỏi | Can/Could + S + V1? | Could you send me the file? |\n\n## 3. Các cách dùng\n| Cách dùng | Ví dụ |\n|---|---|\n| Khả năng hiện tại | Our team **can** handle this task. |\n| Khả năng trong quá khứ | We **couldn't** reproduce the bug yesterday. |\n| Xin phép | **Can** I share my screen? |\n| Nhờ vả lịch sự | **Could** you review this PR, please? |\n| Gợi ý, khả năng xảy ra | We **could** use Redis for caching. |\n\n## 4. Mức độ lịch sự khi nhờ vả\n| Câu | Mức độ |\n|---|---|\n| Send me the file. | Ra lệnh, không lịch sự |\n| Can you send me the file? | Thân mật, dùng với đồng nghiệp |\n| Could you send me the file? | Lịch sự, dùng với khách hàng |\n| Could you please send me the file? | Rất lịch sự |\n| Would it be possible to send me the file? | Trang trọng nhất |\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| He cans fix it. | He **can** fix it. | Modal không thêm -s. |\n| We can to finish it. | We can **finish** it. | Sau modal không có to. |\n| Could you sent the file? | Could you **send** the file? | Sau could dùng V1. |\n| I don't can access. | I **can't** access. | Phủ định modal không dùng don't. |\n\n> Mẹo: với khách hàng Nhật, luôn dùng **Could you...?** hoặc **Could you please...?** khi nhờ việc. Đây là mức lịch sự an toàn.\n\n## 6. Áp dụng trong công việc PM\n- Nhờ khách hàng: ***Could** you confirm the requirements by Friday?*\n- Báo vấn đề: *We **can't** access the staging environment.*\n- Đề xuất: *We **could** split this task into two parts.*\n",
+ "formula": "S + can / could + V (nguyên mẫu)\nPhủ định: can't / couldn't · Câu hỏi: Can / Could + S + V?",
+ "examples": [
+  {
+   "en": "Minh can speak Japanese.",
+   "vi": "Minh nói được tiếng Nhật."
+  },
+  {
+   "en": "Could you send us the API document?",
+   "vi": "Bạn có thể gửi tài liệu API không?"
+  },
+  {
+   "en": "Can I share my screen?",
+   "vi": "Tôi chia sẻ màn hình được không?"
+  },
+  {
+   "en": "We can't deploy today because of the freeze.",
+   "vi": "Hôm nay không deploy được vì đang freeze."
+  },
+  {
+   "en": "We couldn't access the server yesterday.",
+   "vi": "Hôm qua chúng tôi không truy cập được server."
+  },
+  {
+   "en": "We can deliver it by Friday.",
+   "vi": "Chúng tôi có thể bàn giao trước thứ Sáu."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Our team ___ support you on weekends.",
+   "explain_vi": "can + V nguyên mẫu.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "cans",
+    "can to",
+    "can"
+   ],
+   "answer": 2,
+   "id": "P1-10a-q1"
+  },
+  {
+   "question": "___ you send me the meeting link, please? (lịch sự với khách)",
+   "explain_vi": "Nhờ lịch sự → Could you.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "Will to",
+    "Do",
+    "Could"
+   ],
+   "answer": 2,
+   "id": "P1-10a-q2"
+  },
+  {
+   "question": "She can ___ Japanese and English.",
+   "explain_vi": "can + V nguyên mẫu.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "speaks",
+    "speak",
+    "to speak"
+   ],
+   "answer": 1,
+   "id": "P1-10a-q3"
+  },
+  {
+   "question": "We ___ log in yesterday. The VPN was down.",
+   "explain_vi": "Quá khứ → couldn't.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "can't",
+    "couldn't",
+    "didn't can"
+   ],
+   "answer": 1,
+   "id": "P1-10a-q4"
+  },
+  {
+   "question": "___ I ask a question?",
+   "explain_vi": "Xin phép → Can I.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "Am",
+    "Do",
+    "Can"
+   ],
+   "answer": 2,
+   "id": "P1-10a-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "can + V nguyên mẫu.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "We can to deliver it on Monday.",
+    "We can delivers it on Monday.",
+    "We can deliver it on Monday."
+   ],
+   "answer": 2,
+   "id": "P1-10a-q6"
+  },
+  {
+   "question": "We ___ deploy today. There is a code freeze.",
+   "explain_vi": "Không thể → can't.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "can",
+    "can't",
+    "could"
+   ],
+   "answer": 1,
+   "id": "P1-10a-q7"
+  },
+  {
+   "question": "Could you ___ the estimate by Wednesday?",
+   "explain_vi": "Could + V nguyên mẫu.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "updating",
+    "to update",
+    "update"
+   ],
+   "answer": 2,
+   "id": "P1-10a-q8"
+  },
+  {
+   "question": "Fill in: ___ you explain this requirement again? (lịch sự)",
+   "explain_vi": "Nhờ vả → Could (lịch sự hơn) hoặc Can.",
+   "errorType": "modal_can",
+   "kind": "fill_blank",
+   "answers": [
+    "Could",
+    "Can"
+   ],
+   "id": "P1-10a-q9"
+  },
+  {
+   "question": "Fill in: I ___ (not) find the file. Where is it?",
+   "explain_vi": "Không thể → can't.",
+   "errorType": "modal_can",
+   "kind": "fill_blank",
+   "answers": [
+    "can't",
+    "cannot"
+   ],
+   "id": "P1-10a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The new tester ___ write automation scripts.",
+   "explain_vi": "can + V.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "cans",
+    "can to",
+    "can"
+   ],
+   "answer": 2,
+   "id": "P1-10a-a1"
+  },
+  {
+   "question": "___ you check my pull request when you have time?",
+   "explain_vi": "Nhờ lịch sự → Could you.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "Do to",
+    "Are",
+    "Could"
+   ],
+   "answer": 2,
+   "id": "P1-10a-a2"
+  },
+  {
+   "question": "We ___ connect to the database last night.",
+   "explain_vi": "Quá khứ phủ định → couldn't.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "can't",
+    "not could",
+    "couldn't"
+   ],
+   "answer": 2,
+   "id": "P1-10a-a3"
+  },
+  {
+   "question": "Can I ___ the meeting 10 minutes late?",
+   "explain_vi": "Can + V nguyên mẫu.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "joins",
+    "join",
+    "to join"
+   ],
+   "answer": 1,
+   "id": "P1-10a-a4"
+  },
+  {
+   "question": "Fill in: We ___ start the project in May if you agree.",
+   "explain_vi": "Khả năng → can.",
+   "errorType": "modal_can",
+   "kind": "fill_blank",
+   "answers": [
+    "can"
+   ],
+   "id": "P1-10a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu nhờ khách hàng việc gì đó một cách lịch sự (Could you...?).",
+ "vocab": [
+  {
+   "en": "code freeze",
+   "vi": "đóng băng code (không deploy)",
+   "example": "We can't deploy because of the code freeze."
+  },
+  {
+   "en": "share screen",
+   "vi": "chia sẻ màn hình",
+   "example": "Can I share my screen?"
+  },
+  {
+   "en": "explain",
+   "vi": "giải thích",
+   "example": "Could you explain this requirement?"
+  },
+  {
+   "en": "connect",
+   "vi": "kết nối",
+   "example": "We couldn't connect to the database."
+  },
+  {
+   "en": "support",
+   "vi": "hỗ trợ",
+   "example": "Our team can support you."
+  }
+ ]
+}

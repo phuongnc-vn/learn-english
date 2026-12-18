@@ -1,0 +1,249 @@
+{
+ "id": "P2-09c",
+ "phase": "P2",
+ "topic": "P2-09",
+ "title": "Câu tường thuật: yêu cầu và đề nghị",
+ "type": "lesson",
+ "theory_md": "## 1. Tường thuật yêu cầu và đề nghị\nKhi kể lại một **yêu cầu, mệnh lệnh, lời khuyên**, ta dùng cấu trúc **động từ + người + to V**, không cần lùi thì.\n- Trực tiếp: *\"Please send the report by Friday.\"*\n- Tường thuật: *The client **asked us to send** the report by Friday.*\n\n## 2. Cấu trúc\n| Loại | Cấu trúc | Ví dụ |\n|---|---|---|\n| Yêu cầu | asked + O + to V | The client asked us to add a new field. |\n| Bảo, ra lệnh | told + O + to V | The leader told me to fix the bug first. |\n| Yêu cầu không làm | asked / told + O + not to V | They asked us **not to change** the UI. |\n| Đề nghị | suggested + V-ing | He suggested **using** Redis. |\n| Đề nghị | suggested that + S + (should) V | He suggested that we **(should) use** Redis. |\n| Khuyên | advised + O + to V | She advised us to test it again. |\n\n## 3. Bảng động từ tường thuật\n| Động từ | Nghĩa | Cấu trúc |\n|---|---|---|\n| ask | yêu cầu | ask + O + to V |\n| tell | bảo | tell + O + to V |\n| remind | nhắc | remind + O + to V |\n| advise | khuyên | advise + O + to V |\n| suggest | đề xuất | suggest + V-ing / that ... |\n| agree | đồng ý | agree + to V |\n| promise | hứa | promise + to V |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| He asked us send it. | He asked us **to send** it. | Thiếu to. |\n| They told us don't change it. | They told us **not to change** it. | Phủ định: not to V. |\n| He suggested us to use Redis. | He suggested **using** Redis. | suggest không có O + to V. |\n| She said me to wait. | She **told** me to wait. | said không dùng cấu trúc này. |\n\n> Mẹo: dùng **remind + O + to V** để nhắc việc nhẹ nhàng trong email: *I would like to **remind you to submit** the timesheet.*\n\n## 5. Áp dụng trong công việc PM\n- Biên bản họp: *The client **asked us to prepare** a demo for next Monday.*\n- Truyền đạt cho team: *Mr. Sato **told us not to deploy** during business hours.*\n- Ghi nhận ý kiến: *Lan **suggested adding** more test cases for the payment flow.*\n",
+ "formula": "asked / told + O + to V\nasked / told + O + not to V\nsuggested + V-ing / that + S + (should) V",
+ "examples": [
+  {
+   "en": "The client asked us to send the report by Friday.",
+   "vi": "Khách hàng yêu cầu chúng tôi gửi báo cáo trước thứ Sáu."
+  },
+  {
+   "en": "She told us not to change the design.",
+   "vi": "Cô ấy bảo chúng tôi đừng đổi thiết kế."
+  },
+  {
+   "en": "He suggested postponing the demo.",
+   "vi": "Anh ấy đề xuất hoãn demo."
+  },
+  {
+   "en": "The PM asked the team to update their tickets.",
+   "vi": "PM yêu cầu team cập nhật ticket."
+  },
+  {
+   "en": "The client asked us to provide a new estimate.",
+   "vi": "Khách yêu cầu chúng tôi đưa estimate mới."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "\"Please check the logs.\" → He asked me ___ the logs.",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "to check",
+    "checking",
+    "check"
+   ],
+   "answer": 0,
+   "id": "P2-09c-q1"
+  },
+  {
+   "question": "\"Don't deploy today.\" → She told us ___ today.",
+   "explain_vi": "not to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "don't deploy",
+    "not to deploy",
+    "to not deploy"
+   ],
+   "answer": 1,
+   "id": "P2-09c-q2"
+  },
+  {
+   "question": "\"Let's have a short break.\" → He suggested ___ a short break.",
+   "explain_vi": "suggest + V-ing.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "having",
+    "have",
+    "to have"
+   ],
+   "answer": 0,
+   "id": "P2-09c-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "The client asked to us send the file.",
+    "The client asked us send the file.",
+    "The client asked us to send the file."
+   ],
+   "answer": 2,
+   "id": "P2-09c-q4"
+  },
+  {
+   "question": "\"Please don't share the password.\" → They asked us ___ the password.",
+   "explain_vi": "not to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "not to share",
+    "to don't share",
+    "don't share"
+   ],
+   "answer": 0,
+   "id": "P2-09c-q5"
+  },
+  {
+   "question": "\"Update your tickets, please.\" → The PM told the team ___ their tickets.",
+   "explain_vi": "tell + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "updating",
+    "update",
+    "to update"
+   ],
+   "answer": 2,
+   "id": "P2-09c-q6"
+  },
+  {
+   "question": "Minutes: \"The client asked us ___ a new estimate by Friday.\"",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "to provide",
+    "providing",
+    "provide"
+   ],
+   "answer": 0,
+   "id": "P2-09c-q7"
+  },
+  {
+   "question": "\"Why don't we use Redis?\" → She suggested ___ Redis.",
+   "explain_vi": "suggest + V-ing.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "using",
+    "use",
+    "to use"
+   ],
+   "answer": 0,
+   "id": "P2-09c-q8"
+  },
+  {
+   "question": "Fill in: \"Please call me later.\" → He asked me ___ ___ him later.",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "fill_blank",
+   "answers": [
+    "to call"
+   ],
+   "id": "P2-09c-q9"
+  },
+  {
+   "question": "Fill in: \"Don't be late.\" → The PM told us ___ ___ ___ late.",
+   "explain_vi": "not to V.",
+   "errorType": "reported_request",
+   "kind": "fill_blank",
+   "answers": [
+    "not to be"
+   ],
+   "id": "P2-09c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "\"Please join the meeting.\" → She asked me ___ the meeting.",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "join",
+    "to join",
+    "joining"
+   ],
+   "answer": 1,
+   "id": "P2-09c-a1"
+  },
+  {
+   "question": "\"Don't push to main.\" → The leader told us ___ to main.",
+   "explain_vi": "not to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "not to push",
+    "not push",
+    "to not pushing"
+   ],
+   "answer": 0,
+   "id": "P2-09c-a2"
+  },
+  {
+   "question": "\"Let's split the release.\" → The PM suggested ___ the release.",
+   "explain_vi": "suggest + V-ing.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "split",
+    "to split",
+    "splitting"
+   ],
+   "answer": 2,
+   "id": "P2-09c-a3"
+  },
+  {
+   "question": "Minutes: \"The client asked the team ___ the UI.\"",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "single_choice",
+   "options": [
+    "improve",
+    "to improve",
+    "improving"
+   ],
+   "answer": 1,
+   "id": "P2-09c-a4"
+  },
+  {
+   "question": "Fill in: \"Please send the data.\" → They asked us ___ ___ the data.",
+   "explain_vi": "ask + O + to V.",
+   "errorType": "reported_request",
+   "kind": "fill_blank",
+   "answers": [
+    "to send"
+   ],
+   "id": "P2-09c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết meeting minutes 3 câu ghi lại yêu cầu và đề xuất trong cuộc họp (asked us to / told us not to / suggested + V-ing).",
+ "vocab": [
+  {
+   "en": "provide",
+   "vi": "cung cấp",
+   "example": "The client asked us to provide a new estimate."
+  },
+  {
+   "en": "break",
+   "vi": "giờ nghỉ",
+   "example": "He suggested having a short break."
+  },
+  {
+   "en": "improve",
+   "vi": "cải thiện",
+   "example": "The client asked the team to improve the UI."
+  },
+  {
+   "en": "action item",
+   "vi": "việc cần làm sau họp",
+   "example": "Here are the action items from the meeting."
+  },
+  {
+   "en": "request",
+   "vi": "yêu cầu",
+   "example": "The client requested a new estimate."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "P1-11b",
+ "phase": "P1",
+ "topic": "P1-11",
+ "title": "So sánh nhất",
+ "type": "lesson",
+ "theory_md": "## 1. So sánh nhất là gì?\nSo sánh nhất (superlative) dùng khi so sánh **từ ba đối tượng trở lên**, để chọn ra cái **nhất**.\n*This is **the fastest** solution.* / *It is **the most important** task.*\nLuôn có **the** đứng trước.\n\n## 2. Quy tắc tạo dạng so sánh nhất\n| Loại tính từ | So sánh hơn | So sánh nhất |\n|---|---|---|\n| Ngắn: fast | faster | the fastest |\n| Kết thúc -e: safe | safer | the safest |\n| Gấp đôi phụ âm: big | bigger | the biggest |\n| Kết thúc -y: easy | easier | the easiest |\n| Dài: important | more important | the most important |\n| Bất quy tắc: good | better | the best |\n| Bất quy tắc: bad | worse | the worst |\n| Ít nhất: expensive | less expensive | the least expensive |\n\n## 3. Các cụm hay đi kèm\n- **of all / in the team / in the project**: *Minh is **the most experienced** developer **in the team**.*\n- **one of the + so sánh nhất + danh từ số nhiều**: *This is **one of the biggest risks**.*\n- **the + so sánh nhất + that I have ever...**: *This is **the best** release **we have ever** had.*\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| It is most important task. | It is **the** most important task. | Thiếu the. |\n| the most fastest | **the fastest** | Không dùng most với -est. |\n| one of the biggest risk | one of the biggest **risks** | Sau one of dùng số nhiều. |\n| the goodest | **the best** | Bất quy tắc. |\n\n## 5. So sánh hơn hay so sánh nhất?\n1. So sánh **2** đối tượng → so sánh hơn (+ than).\n2. So sánh **3 trở lên** hoặc chọn một trong nhóm → so sánh nhất (the + ...).\n\n> Mẹo: trong risk register, dùng so sánh nhất để làm rõ ưu tiên: *The **biggest** risk is the delay of the API from the vendor.*\n\n## 6. Áp dụng trong công việc PM\n- Ưu tiên: *The **most urgent** task is fixing the payment bug.*\n- Đề xuất: *Option C is **the cheapest** and **the fastest** of the three options.*\n- Đánh giá rủi ro: *Data migration is **one of the riskiest** parts of this project.*\n",
+ "formula": "Tính từ ngắn: the + adj-est → the cheapest\nTính từ dài: the most + adj → the most important\nBất quy tắc: good → the best, bad → the worst",
+ "examples": [
+  {
+   "en": "This is the most important task in this sprint.",
+   "vi": "Đây là task quan trọng nhất sprint này."
+  },
+  {
+   "en": "Option B is the cheapest option.",
+   "vi": "Phương án B rẻ nhất."
+  },
+  {
+   "en": "Lan is the most experienced tester in our team.",
+   "vi": "Lan là tester giàu kinh nghiệm nhất team."
+  },
+  {
+   "en": "This is the best choice for your budget.",
+   "vi": "Đây là lựa chọn tốt nhất với ngân sách của bạn."
+  },
+  {
+   "en": "Last week was the worst week of the project.",
+   "vi": "Tuần trước là tuần tệ nhất của dự án."
+  },
+  {
+   "en": "The payment module is the biggest risk.",
+   "vi": "Module thanh toán là rủi ro lớn nhất."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "This is ___ important feature for the client.",
+   "explain_vi": "Tính từ dài, so sánh nhất → the most.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "most the",
+    "more",
+    "the most"
+   ],
+   "answer": 2,
+   "id": "P1-11b-q1"
+  },
+  {
+   "question": "Option C is ___ option.",
+   "explain_vi": "cheap → the cheapest.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the cheapest",
+    "the most cheap",
+    "the cheaper"
+   ],
+   "answer": 0,
+   "id": "P1-11b-q2"
+  },
+  {
+   "question": "Lan is the ___ tester in the team.",
+   "explain_vi": "Tính từ dài → the most experienced.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "most experienced",
+    "experiencedest",
+    "more experienced"
+   ],
+   "answer": 0,
+   "id": "P1-11b-q3"
+  },
+  {
+   "question": "This is ___ choice for a small budget.",
+   "explain_vi": "good → the best.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the best",
+    "the better",
+    "the goodest"
+   ],
+   "answer": 0,
+   "id": "P1-11b-q4"
+  },
+  {
+   "question": "Last sprint was ___ sprint of the year.",
+   "explain_vi": "bad → the worst.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the baddest",
+    "the most bad",
+    "the worst"
+   ],
+   "answer": 2,
+   "id": "P1-11b-q5"
+  },
+  {
+   "question": "The payment module is ___ risk.",
+   "explain_vi": "big → the biggest.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the biggest",
+    "the bigest",
+    "the most big"
+   ],
+   "answer": 0,
+   "id": "P1-11b-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "easy → the easiest.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "It is the easyest solution.",
+    "It is the easiest solution.",
+    "It is most easy solution."
+   ],
+   "answer": 1,
+   "id": "P1-11b-q7"
+  },
+  {
+   "question": "Which sentence compares two options?",
+   "explain_vi": "Hai phương án → so sánh hơn.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "Option A is cheaper than option B.",
+    "Option A is the cheapest.",
+    "Option A is the most cheap."
+   ],
+   "answer": 0,
+   "id": "P1-11b-q8"
+  },
+  {
+   "question": "Fill in: This is the ___ (difficult) part of the project.",
+   "explain_vi": "Tính từ dài → most difficult.",
+   "errorType": "superlative",
+   "kind": "fill_blank",
+   "answers": [
+    "most difficult"
+   ],
+   "id": "P1-11b-q9"
+  },
+  {
+   "question": "Fill in: AWS is the ___ (popular) cloud service in our company.",
+   "explain_vi": "Tính từ dài → most popular.",
+   "errorType": "superlative",
+   "kind": "fill_blank",
+   "answers": [
+    "most popular"
+   ],
+   "id": "P1-11b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "This is ___ server we have.",
+   "explain_vi": "fast → the fastest.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the faster",
+    "the most fast",
+    "the fastest"
+   ],
+   "answer": 2,
+   "id": "P1-11b-a1"
+  },
+  {
+   "question": "Security is ___ requirement.",
+   "explain_vi": "→ the most important.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the most important",
+    "the more important",
+    "most important the"
+   ],
+   "answer": 0,
+   "id": "P1-11b-a2"
+  },
+  {
+   "question": "This is ___ result of the year.",
+   "explain_vi": "good → the best.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the goodest",
+    "the best",
+    "the better"
+   ],
+   "answer": 1,
+   "id": "P1-11b-a3"
+  },
+  {
+   "question": "Monday is ___ day of the week for our team.",
+   "explain_vi": "busy → the busiest.",
+   "errorType": "superlative",
+   "kind": "single_choice",
+   "options": [
+    "the busyest",
+    "the busiest",
+    "the most busy"
+   ],
+   "answer": 1,
+   "id": "P1-11b-a4"
+  },
+  {
+   "question": "Fill in: This is the ___ (bad) bug we have ever had.",
+   "explain_vi": "bad → worst.",
+   "errorType": "superlative",
+   "kind": "fill_blank",
+   "answers": [
+    "worst"
+   ],
+   "id": "P1-11b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu xác định ưu tiên hoặc rủi ro lớn nhất của dự án (the most..., the biggest...).",
+ "vocab": [
+  {
+   "en": "priority",
+   "vi": "ưu tiên",
+   "example": "This is the highest priority."
+  },
+  {
+   "en": "experienced",
+   "vi": "giàu kinh nghiệm",
+   "example": "Lan is the most experienced tester."
+  },
+  {
+   "en": "choice",
+   "vi": "lựa chọn",
+   "example": "This is the best choice for your budget."
+  },
+  {
+   "en": "popular",
+   "vi": "phổ biến",
+   "example": "AWS is the most popular cloud service."
+  },
+  {
+   "en": "difficult",
+   "vi": "khó",
+   "example": "This is the most difficult part."
+  }
+ ]
+}

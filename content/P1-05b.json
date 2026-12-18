@@ -1,0 +1,254 @@
+{
+ "id": "P1-05b",
+ "phase": "P1",
+ "topic": "P1-05",
+ "title": "Phân biệt hiện tại đơn và hiện tại tiếp diễn",
+ "type": "lesson",
+ "theory_md": "## 1. So sánh tổng quan\n| | Hiện tại đơn | Hiện tại tiếp diễn |\n|---|---|---|\n| Ý nghĩa | Thói quen, lịch cố định, sự thật, quy trình | Đang xảy ra lúc nói, hoặc tạm thời trong giai đoạn này |\n| Cấu trúc | S + V / V-s | S + am/is/are + V-ing |\n| Dấu hiệu | always, usually, every day, on Mondays | now, at the moment, this week, currently |\n| Ví dụ | We **deploy** on Friday. | We **are deploying** now. |\n\n## 2. Cặp câu so sánh\n| Hiện tại đơn (thường xuyên) | Hiện tại tiếp diễn (lúc này / tạm thời) |\n|---|---|\n| Lan **works** in Hanoi. | This month Lan **is working** in Tokyo. |\n| The client **reviews** specs carefully. | The client **is reviewing** the spec now. |\n| We **use** MySQL. | We **are trying** PostgreSQL for this project. |\n| The server **runs** on Linux. | The server **is running** slowly today. |\n\n## 3. Động từ trạng thái (stative verbs)\nMột số động từ chỉ **suy nghĩ, cảm xúc, sở hữu, giác quan** thường **không dùng ở dạng -ing**, kể cả khi nói về lúc này.\n| Nhóm | Động từ |\n|---|---|\n| Suy nghĩ | know, understand, believe, think (= cho rằng), mean, remember, forget |\n| Cảm xúc, mong muốn | like, love, hate, want, need, prefer |\n| Sở hữu | have (= sở hữu), own, belong, include, contain |\n| Trạng thái khác | seem, cost, depend, matter, agree |\n\n- ~~I am understanding.~~ → *I **understand**.*\n- ~~We are needing more time.~~ → *We **need** more time.*\n- ~~This package is including tax.~~ → *This package **includes** tax.*\n\n## 4. Động từ có hai nghĩa\n| Nghĩa trạng thái (đơn) | Nghĩa hành động (tiếp diễn được) |\n|---|---|\n| I **think** it is a good idea. (cho rằng) | I **am thinking** about the plan. (đang suy nghĩ) |\n| We **have** two servers. (sở hữu) | We **are having** a meeting. (đang họp) |\n| The project **depends** on the API. | (không dùng tiếp diễn) |\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng |\n|---|---|\n| We are having two testers. | We **have** two testers. |\n| I am knowing the answer. | I **know** the answer. |\n| We deploy now, please wait. | We **are deploying** now, please wait. |\n| Every Friday we are sending the report. | Every Friday we **send** the report. |\n\n> Mẹo: thấy **every / usually / always** → hiện tại đơn. Thấy **now / at the moment / this week** → tiếp diễn. Gặp động từ trạng thái → luôn dùng đơn.\n\n## 6. Áp dụng trong công việc PM\n- *Normally we **release** every two weeks, but this month we **are releasing** every week because of the campaign.*\n- *I **understand** your concern. We **are checking** the issue right now.*\n",
+ "formula": "Hiện tại đơn: thói quen, lịch, sự thật → usually, every day\nHiện tại tiếp diễn: đang xảy ra, tạm thời → now, this week\nĐộng từ trạng thái (know, need, want, like, understand) không dùng V-ing",
+ "examples": [
+  {
+   "en": "We usually deploy on Friday, but today we are deploying on Thursday.",
+   "vi": "Chúng tôi thường deploy thứ Sáu, nhưng hôm nay deploy thứ Năm."
+  },
+  {
+   "en": "Lan works in Hanoi. This month she is working in Tokyo.",
+   "vi": "Lan làm ở Hà Nội. Tháng này cô ấy làm ở Tokyo."
+  },
+  {
+   "en": "I understand your concern.",
+   "vi": "Tôi hiểu mối lo ngại của bạn."
+  },
+  {
+   "en": "We need more time for testing.",
+   "vi": "Chúng tôi cần thêm thời gian để test."
+  },
+  {
+   "en": "The client is reviewing the spec now.",
+   "vi": "Khách hàng đang review đặc tả."
+  },
+  {
+   "en": "The client reviews specs carefully.",
+   "vi": "Khách hàng review đặc tả rất kỹ."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ a demo every two weeks.",
+   "explain_vi": "every two weeks → thói quen → hiện tại đơn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "have",
+    "are having",
+    "having"
+   ],
+   "answer": 0,
+   "id": "P1-05b-q1"
+  },
+  {
+   "question": "Look! The build ___ again.",
+   "explain_vi": "Look! → đang xảy ra.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "fails",
+    "fail",
+    "is failing"
+   ],
+   "answer": 2,
+   "id": "P1-05b-q2"
+  },
+  {
+   "question": "I ___ what you mean.",
+   "explain_vi": "understand là động từ trạng thái.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "understand",
+    "understanding",
+    "am understanding"
+   ],
+   "answer": 0,
+   "id": "P1-05b-q3"
+  },
+  {
+   "question": "We ___ two more testers for this phase.",
+   "explain_vi": "need là động từ trạng thái.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "are needing",
+    "need",
+    "needing"
+   ],
+   "answer": 1,
+   "id": "P1-05b-q4"
+  },
+  {
+   "question": "Minh usually ___ backend, but this sprint he ___ frontend.",
+   "explain_vi": "usually → đơn; this sprint (tạm thời) → tiếp diễn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is working / works",
+    "works / is working",
+    "works / works"
+   ],
+   "answer": 1,
+   "id": "P1-05b-q5"
+  },
+  {
+   "question": "The client ___ the new design.",
+   "explain_vi": "like là động từ trạng thái; client số ít → likes.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is liking",
+    "like",
+    "likes"
+   ],
+   "answer": 2,
+   "id": "P1-05b-q6"
+  },
+  {
+   "question": "Quiet, please. The PM ___ with the client.",
+   "explain_vi": "Đang diễn ra → is talking.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is talking",
+    "talks",
+    "talk"
+   ],
+   "answer": 0,
+   "id": "P1-05b-q7"
+  },
+  {
+   "question": "The server ___ on Linux.",
+   "explain_vi": "Sự thật cố định → hiện tại đơn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "runs",
+    "is running always",
+    "running"
+   ],
+   "answer": 0,
+   "id": "P1-05b-q8"
+  },
+  {
+   "question": "Fill in: Who ___ (know) the admin password?",
+   "explain_vi": "know là động từ trạng thái; Who làm chủ ngữ → knows.",
+   "errorType": "simple_vs_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "knows"
+   ],
+   "id": "P1-05b-q9"
+  },
+  {
+   "question": "Fill in: At the moment we ___ (wait) for the client's answer.",
+   "explain_vi": "at the moment → tiếp diễn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "are waiting",
+    "'re waiting"
+   ],
+   "id": "P1-05b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The team ___ retrospectives every sprint.",
+   "explain_vi": "every sprint → thói quen.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is having",
+    "has",
+    "have"
+   ],
+   "answer": 1,
+   "id": "P1-05b-a1"
+  },
+  {
+   "question": "Right now the testers ___ the release.",
+   "explain_vi": "right now → tiếp diễn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "checks",
+    "are checking",
+    "check"
+   ],
+   "answer": 1,
+   "id": "P1-05b-a2"
+  },
+  {
+   "question": "This repository ___ to the client.",
+   "explain_vi": "belong là động từ trạng thái.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "belong",
+    "belongs",
+    "is belonging"
+   ],
+   "answer": 1,
+   "id": "P1-05b-a3"
+  },
+  {
+   "question": "We ___ a new CI tool this month.",
+   "explain_vi": "this month (tạm thời) → tiếp diễn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "are trying",
+    "tries",
+    "try"
+   ],
+   "answer": 0,
+   "id": "P1-05b-a4"
+  },
+  {
+   "question": "Fill in: I ___ (want) a short meeting with you.",
+   "explain_vi": "want là động từ trạng thái.",
+   "errorType": "simple_vs_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "want"
+   ],
+   "id": "P1-05b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 2 cặp câu: một câu thói quen (usually) và một câu đang xảy ra (now / this week).",
+ "vocab": [
+  {
+   "en": "concern",
+   "vi": "mối lo ngại",
+   "example": "I understand your concern."
+  },
+  {
+   "en": "repository",
+   "vi": "kho mã nguồn",
+   "example": "This repository belongs to the client."
+  },
+  {
+   "en": "carefully",
+   "vi": "cẩn thận",
+   "example": "The client reviews specs carefully."
+  },
+  {
+   "en": "temporary",
+   "vi": "tạm thời",
+   "example": "This is a temporary solution."
+  },
+  {
+   "en": "CI tool",
+   "vi": "công cụ tích hợp liên tục",
+   "example": "We are trying a new CI tool."
+  }
+ ]
+}

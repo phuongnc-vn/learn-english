@@ -1,0 +1,250 @@
+{
+ "id": "P2-02c",
+ "phase": "P2",
+ "topic": "P2-02",
+ "title": "Luyện tổng hợp: hiện tại hoàn thành và quá khứ đơn",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu luyện tập\nBài này giúp bạn **ra quyết định nhanh** giữa hai thì. Hãy dùng quy trình 3 câu hỏi dưới đây cho mọi câu.\n\n## 2. Quy trình 3 câu hỏi\n1. Câu có **mốc thời gian đã kết thúc** (yesterday, last..., ago, on + ngày, in + năm đã qua)? → **Quá khứ đơn**.\n2. Câu hỏi bắt đầu bằng **When / What time**? → **Quá khứ đơn**.\n3. Câu nói về **kết quả đến nay**, **kinh nghiệm**, hoặc có **for/since/already/yet/just/so far/ever/never**? → **Hiện tại hoàn thành**.\n\n## 3. Bảng đối chiếu nhanh\n| Tình huống | Câu đúng |\n|---|---|\n| Thông báo tin mới | The client **has signed** the contract. |\n| Kể lại chi tiết | They **signed** it **on May 3rd**. |\n| Kinh nghiệm | I **have worked** with Japanese clients. |\n| Sự kiện cụ thể | I **worked** in Osaka **in 2022**. |\n| Kéo dài đến nay | We **have used** Backlog **since 2023**. |\n| Đã kết thúc hoàn toàn | We **used** Redmine **for 2 years** (giờ không dùng nữa). |\n\n## 4. Chú ý: for trong cả hai thì\n- *We **have used** Backlog **for** 2 years.* → vẫn đang dùng.\n- *We **used** Redmine **for** 2 years.* → đã thôi dùng.\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| I have joined the company in 2020. | I **joined** the company in 2020. | in 2020 là mốc đã qua. |\n| I work here since 2020. | I **have worked** here since 2020. | since → hiện tại hoàn thành. |\n| What time have you deployed? | What time **did** you deploy? | What time → quá khứ đơn. |\n\n> Mẹo: nếu bạn phân vân, hãy hỏi \"Câu này có trả lời câu hỏi **khi nào** không?\". Có → quá khứ đơn.\n\n## 6. Áp dụng trong công việc PM\n*I **have worked** as a PM **for 5 years**. I **joined** my current company **in 2021**. Since then, I **have managed** 8 projects. Last year, I **led** a team of 15 people.*\n",
+ "formula": "Mốc đã kết thúc → V2\nKhông mốc / đến nay / chưa kết thúc → have + V3",
+ "examples": [
+  {
+   "en": "I have just sent the minutes. You can read them now.",
+   "vi": "Tôi vừa gửi biên bản. Bạn đọc được rồi."
+  },
+  {
+   "en": "I sent the minutes at 5 PM yesterday.",
+   "vi": "Tôi gửi biên bản lúc 5 giờ chiều qua."
+  },
+  {
+   "en": "We have worked with this client since 2023.",
+   "vi": "Chúng tôi làm với khách hàng này từ 2023."
+  },
+  {
+   "en": "We started working with this client in 2023.",
+   "vi": "Chúng tôi bắt đầu làm với khách hàng này năm 2023."
+  },
+  {
+   "en": "Have you finished the test yet?",
+   "vi": "Bạn test xong chưa?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "I ___ the spec two days ago.",
+   "explain_vi": "ago → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "have read",
+    "reads",
+    "read"
+   ],
+   "answer": 2,
+   "id": "P2-02c-q1"
+  },
+  {
+   "question": "We ___ with this client since 2023.",
+   "explain_vi": "since → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "worked",
+    "work",
+    "have worked"
+   ],
+   "answer": 2,
+   "id": "P2-02c-q2"
+  },
+  {
+   "question": "She ___ already ___ the estimate.",
+   "explain_vi": "already → has + V3.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "did / send",
+    "has / send",
+    "has / sent"
+   ],
+   "answer": 2,
+   "id": "P2-02c-q3"
+  },
+  {
+   "question": "When ___ the client ___ the change?",
+   "explain_vi": "When → did + V nguyên mẫu.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "did / request",
+    "did / requested",
+    "has / requested"
+   ],
+   "answer": 0,
+   "id": "P2-02c-q4"
+  },
+  {
+   "question": "We ___ any complaints so far.",
+   "explain_vi": "so far → hiện tại hoàn thành.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "didn't get",
+    "haven't got",
+    "don't get"
+   ],
+   "answer": 1,
+   "id": "P2-02c-q5"
+  },
+  {
+   "question": "The team ___ the release last night.",
+   "explain_vi": "last night → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "does",
+    "has done",
+    "did"
+   ],
+   "answer": 2,
+   "id": "P2-02c-q6"
+  },
+  {
+   "question": "I ___ never ___ a PMP exam.",
+   "explain_vi": "never → have + V3.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "did / take",
+    "have / took",
+    "have / taken"
+   ],
+   "answer": 2,
+   "id": "P2-02c-q7"
+  },
+  {
+   "question": "The PM ___ the meeting 10 minutes ago.",
+   "explain_vi": "ago → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "has left",
+    "left",
+    "leaves"
+   ],
+   "answer": 1,
+   "id": "P2-02c-q8"
+  },
+  {
+   "question": "Fill in: We ___ ___ (be) busy since Monday.",
+   "explain_vi": "since → have been.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "have been"
+   ],
+   "id": "P2-02c-q9"
+  },
+  {
+   "question": "Fill in: The client ___ (call) me at 8 AM this morning.",
+   "explain_vi": "Mốc cụ thể đã qua → called.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "called"
+   ],
+   "id": "P2-02c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We ___ the server in 2024.",
+   "explain_vi": "in 2024 → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "buy",
+    "have bought",
+    "bought"
+   ],
+   "answer": 2,
+   "id": "P2-02c-a1"
+  },
+  {
+   "question": "I ___ just ___ the bug.",
+   "explain_vi": "just → have + V3.",
+   "errorType": "already_yet_just",
+   "kind": "single_choice",
+   "options": [
+    "did / fix",
+    "have / fix",
+    "have / fixed"
+   ],
+   "answer": 2,
+   "id": "P2-02c-a2"
+  },
+  {
+   "question": "___ you ever ___ in Japan?",
+   "explain_vi": "ever → have + V3.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "Did / work",
+    "Have / worked",
+    "Have / work"
+   ],
+   "answer": 1,
+   "id": "P2-02c-a3"
+  },
+  {
+   "question": "The tester ___ two bugs this morning. (bây giờ đã chiều)",
+   "explain_vi": "Buổi sáng đã kết thúc → quá khứ đơn.",
+   "errorType": "pp_vs_past",
+   "kind": "single_choice",
+   "options": [
+    "finds",
+    "has found",
+    "found"
+   ],
+   "answer": 2,
+   "id": "P2-02c-a4"
+  },
+  {
+   "question": "Fill in: We ___ ___ (not / finish) the migration yet.",
+   "explain_vi": "yet → haven't finished.",
+   "errorType": "pp_vs_past",
+   "kind": "fill_blank",
+   "answers": [
+    "haven't finished",
+    "have not finished"
+   ],
+   "id": "P2-02c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 4 câu về lịch sử dự án: 2 câu quá khứ đơn có mốc, 2 câu hiện tại hoàn thành (since / so far).",
+ "vocab": [
+  {
+   "en": "complaint",
+   "vi": "phàn nàn, khiếu nại",
+   "example": "We haven't got any complaints so far."
+  },
+  {
+   "en": "request a change",
+   "vi": "yêu cầu thay đổi",
+   "example": "When did the client request the change?"
+  },
+  {
+   "en": "exam",
+   "vi": "kỳ thi",
+   "example": "I have never taken a PMP exam."
+  },
+  {
+   "en": "migration",
+   "vi": "chuyển đổi dữ liệu",
+   "example": "We haven't finished the migration yet."
+  },
+  {
+   "en": "since then",
+   "vi": "từ đó đến nay",
+   "example": "Since then, we have added monitoring."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "P2-07b",
+ "phase": "P2",
+ "topic": "P2-07",
+ "title": "Động từ + V-ing: suggest, avoid, finish",
+ "type": "lesson",
+ "theory_md": "## 1. Động từ + V-ing\nNhóm động từ này đi với **V-ing** (danh động từ). Nhiều động từ trong nhóm diễn tả **gợi ý, tránh, hoàn thành, cân nhắc**.\n*I **suggest adding** a buffer.*\n\n## 2. Các động từ đi với V-ing\n| Động từ | Nghĩa | Ví dụ |\n|---|---|---|\n| suggest | đề xuất | I suggest adding more test cases. |\n| recommend | khuyến nghị | We recommend upgrading the server. |\n| avoid | tránh | Please avoid deploying on Friday. |\n| finish | hoàn thành | We finished testing the API. |\n| consider | cân nhắc | We are considering using Redis. |\n| mind | phiền | Would you mind sending it again? |\n| keep | tiếp tục, cứ | The server keeps crashing. |\n| delay / postpone | hoãn | They postponed launching the app. |\n| enjoy | thích | I enjoy working with this team. |\n| stop | dừng | Please stop using the old API. |\n\n## 3. Câu hỏi lịch sự với mind\n**Would you mind + V-ing?** = Bạn có phiền ... không? (rất lịch sự)\n- *Would you mind **checking** this document?*\n- Trả lời đồng ý: *Not at all.* / *No problem.* (vì câu hỏi là \"có phiền không\")\n\n## 4. Những động từ đổi nghĩa\n| Cấu trúc | Nghĩa | Ví dụ |\n|---|---|---|\n| stop + V-ing | dừng việc đang làm | Stop using the old API. |\n| stop + to V | dừng lại để làm việc khác | We stopped to discuss the issue. |\n| try + to V | cố gắng | We tried to fix it. |\n| try + V-ing | thử làm xem sao | Try restarting the server. |\n| remember + to V | nhớ phải làm | Remember to update the ticket. |\n| remember + V-ing | nhớ đã làm | I remember sending the email. |\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| I suggest to add a buffer. | I suggest **adding** a buffer. | suggest + V-ing. |\n| Please avoid to deploy on Friday. | Please avoid **deploying**... | avoid + V-ing. |\n| We finished to test. | We finished **testing**. | finish + V-ing. |\n| Would you mind to send it? | Would you mind **sending** it? | mind + V-ing. |\n\n> Mẹo: **suggest** là lỗi phổ biến nhất của người Việt. Ghi nhớ: *I suggest **doing**... / I suggest **that we do**...*, không bao giờ *suggest to do*.\n\n## 6. Áp dụng trong công việc PM\n- Đề xuất: *I **recommend adding** two days of buffer to the schedule.*\n- Báo sự cố: *The batch job **keeps failing** at midnight.*\n- Nhờ vả: *Would you mind **reviewing** the estimation?*\n",
+ "formula": "suggest / recommend / avoid / finish / consider / mind / keep / delay / postpone / enjoy + V-ing\nI suggest adding a buffer.",
+ "examples": [
+  {
+   "en": "I suggest adding a buffer to the plan.",
+   "vi": "Tôi đề xuất thêm buffer vào kế hoạch."
+  },
+  {
+   "en": "We should avoid changing the scope now.",
+   "vi": "Nên tránh thay đổi phạm vi lúc này."
+  },
+  {
+   "en": "We finished testing yesterday.",
+   "vi": "Hôm qua chúng tôi test xong."
+  },
+  {
+   "en": "We are considering using AWS.",
+   "vi": "Chúng tôi đang cân nhắc dùng AWS."
+  },
+  {
+   "en": "Would you mind sending the file again?",
+   "vi": "Phiền bạn gửi lại file được không?"
+  },
+  {
+   "en": "The client keeps changing the requirements.",
+   "vi": "Khách hàng liên tục thay đổi yêu cầu."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "I suggest ___ a meeting with the client.",
+   "explain_vi": "suggest + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "to have",
+    "have",
+    "having"
+   ],
+   "answer": 2,
+   "id": "P2-07b-q1"
+  },
+  {
+   "question": "We should avoid ___ on Fridays.",
+   "explain_vi": "avoid + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "deploy",
+    "to deploy",
+    "deploying"
+   ],
+   "answer": 2,
+   "id": "P2-07b-q2"
+  },
+  {
+   "question": "The team finished ___ the test cases.",
+   "explain_vi": "finish + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "to write",
+    "writing",
+    "write"
+   ],
+   "answer": 1,
+   "id": "P2-07b-q3"
+  },
+  {
+   "question": "We are considering ___ a new tool.",
+   "explain_vi": "consider + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "to buy",
+    "buy",
+    "buying"
+   ],
+   "answer": 2,
+   "id": "P2-07b-q4"
+  },
+  {
+   "question": "Would you mind ___ the meeting to 3 PM?",
+   "explain_vi": "mind + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "move",
+    "moving",
+    "to move"
+   ],
+   "answer": 1,
+   "id": "P2-07b-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "recommend + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "I recommend to use Redis.",
+    "I recommend use Redis.",
+    "I recommend using Redis."
+   ],
+   "answer": 2,
+   "id": "P2-07b-q6"
+  },
+  {
+   "question": "The client keeps ___ new features.",
+   "explain_vi": "keep + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "adding",
+    "to add",
+    "add"
+   ],
+   "answer": 0,
+   "id": "P2-07b-q7"
+  },
+  {
+   "question": "We need ___ the plan, and I suggest ___ two more days.",
+   "explain_vi": "need + to V; suggest + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "to update / adding",
+    "update / add",
+    "updating / to add"
+   ],
+   "answer": 0,
+   "id": "P2-07b-q8"
+  },
+  {
+   "question": "Fill in: We postponed ___ (release) the app.",
+   "explain_vi": "postpone + V-ing.",
+   "errorType": "v_ing",
+   "kind": "fill_blank",
+   "answers": [
+    "releasing"
+   ],
+   "id": "P2-07b-q9"
+  },
+  {
+   "question": "Fill in: I suggest ___ (split) the task into two.",
+   "explain_vi": "suggest + V-ing; split → splitting.",
+   "errorType": "v_ing",
+   "kind": "fill_blank",
+   "answers": [
+    "splitting"
+   ],
+   "id": "P2-07b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We finished ___ the data at 2 AM.",
+   "explain_vi": "finish + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "migrate",
+    "migrating",
+    "to migrate"
+   ],
+   "answer": 1,
+   "id": "P2-07b-a1"
+  },
+  {
+   "question": "Please avoid ___ personal email for work.",
+   "explain_vi": "avoid + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "use",
+    "to use",
+    "using"
+   ],
+   "answer": 2,
+   "id": "P2-07b-a2"
+  },
+  {
+   "question": "Would you mind ___ this document?",
+   "explain_vi": "mind + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "checking",
+    "to check",
+    "check"
+   ],
+   "answer": 0,
+   "id": "P2-07b-a3"
+  },
+  {
+   "question": "The vendor delayed ___ the hardware.",
+   "explain_vi": "delay + V-ing.",
+   "errorType": "v_ing",
+   "kind": "single_choice",
+   "options": [
+    "to deliver",
+    "delivering",
+    "deliver"
+   ],
+   "answer": 1,
+   "id": "P2-07b-a4"
+  },
+  {
+   "question": "Fill in: We are considering ___ (hire) a freelancer.",
+   "explain_vi": "consider + V-ing.",
+   "errorType": "v_ing",
+   "kind": "fill_blank",
+   "answers": [
+    "hiring"
+   ],
+   "id": "P2-07b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu đề xuất với khách hàng dùng I suggest / I recommend / Would you mind + V-ing.",
+ "vocab": [
+  {
+   "en": "suggest",
+   "vi": "đề xuất",
+   "example": "I suggest adding a buffer."
+  },
+  {
+   "en": "recommend",
+   "vi": "khuyến nghị",
+   "example": "I recommend using Redis."
+  },
+  {
+   "en": "consider",
+   "vi": "cân nhắc",
+   "example": "We are considering using AWS."
+  },
+  {
+   "en": "avoid",
+   "vi": "tránh",
+   "example": "We should avoid changing the scope."
+  },
+  {
+   "en": "freelancer",
+   "vi": "người làm tự do",
+   "example": "We are considering hiring a freelancer."
+  }
+ ]
+}

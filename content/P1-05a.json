@@ -1,0 +1,256 @@
+{
+ "id": "P1-05a",
+ "phase": "P1",
+ "topic": "P1-05",
+ "title": "Hiện tại tiếp diễn: am / is / are + V-ing",
+ "type": "lesson",
+ "theory_md": "## 1. Thì hiện tại tiếp diễn dùng khi nào?\nThì hiện tại tiếp diễn (Present Continuous) diễn tả hành động **đang diễn ra**.\n| Cách dùng | Ví dụ | Dấu hiệu |\n|---|---|---|\n| Đang xảy ra ngay lúc nói | We **are testing** the app **now**. | now, right now, at the moment, Look!, Listen! |\n| Đang diễn ra trong giai đoạn này (không nhất thiết đúng lúc nói) | She **is working** on the API **this sprint**. | this week, this sprint, these days, currently |\n| Xu hướng đang thay đổi | The number of users **is growing**. | increasingly, more and more |\n| Kế hoạch đã sắp xếp (học ở P1-05c) | We **are meeting** the client tomorrow. | tomorrow, next week |\n\n## 2. Cấu trúc\n| Thể | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + **am / is / are + V-ing** | Minh **is fixing** the bug. |\n| Phủ định | S + am / is / are + **not** + V-ing | We **aren't using** the old API. |\n| Câu hỏi | **Am / Is / Are** + S + V-ing? | **Are** you **working** on the CR? |\n| Câu hỏi Wh- | Wh- + am / is / are + S + V-ing? | What **are** you **doing** now? |\n\n## 3. Quy tắc thêm -ing\n| Quy tắc | Ví dụ |\n|---|---|\n| Thông thường: + ing | test → testing, work → working, deploy → deploying |\n| Tận cùng e câm: bỏ e + ing | write → writing, make → making, merge → merging, update → updating |\n| Tận cùng ee: giữ nguyên + ing | see → seeing, agree → agreeing |\n| Một âm tiết, kết thúc phụ âm–nguyên âm–phụ âm: gấp đôi phụ âm cuối | run → running, plan → planning, stop → stopping, set → setting |\n| Hai âm tiết, nhấn âm cuối: gấp đôi | begin → beginning, commit → committing |\n| Tận cùng ie: đổi thành y + ing | die → dying, lie → lying |\n\n## 4. Lỗi người Việt hay mắc\nTiếng Việt chỉ cần thêm \"đang\". Người Việt hay **quên to be**.\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We testing the app. | We **are** testing the app. | Thiếu to be. |\n| She is write the report. | She is **writing** the report. | Thiếu -ing. |\n| I'm writeing. | I'm **writing**. | Bỏ e trước -ing. |\n| He is planing the sprint. | He is **planning** the sprint. | Gấp đôi n. |\n| Do you working now? | **Are** you working now? | Câu hỏi dùng be, không dùng do. |\n\n## 5. Mẹo nhớ\n> Công thức có **hai phần** không thể thiếu: **be** (am/is/are) + **V-ing**. Thiếu một trong hai là sai.\n\n## 6. Áp dụng trong công việc PM\n- Trả lời khi khách hỏi tình hình: *We **are currently investigating** the issue. Our team **is checking** the server logs.*\n- Daily meeting: *Today I **am preparing** the release notes. Lan **is testing** the search feature.*\n",
+ "formula": "S + am / is / are + V-ing\nPhủ định: S + am / is / are + not + V-ing\nCâu hỏi: Am / Is / Are + S + V-ing?",
+ "examples": [
+  {
+   "en": "We are testing the payment module now.",
+   "vi": "Chúng tôi đang test module thanh toán."
+  },
+  {
+   "en": "Minh is fixing the login bug at the moment.",
+   "vi": "Minh đang sửa bug đăng nhập."
+  },
+  {
+   "en": "The team is working on sprint 5.",
+   "vi": "Team đang làm sprint 5."
+  },
+  {
+   "en": "I'm writing the weekly report.",
+   "vi": "Tôi đang viết báo cáo tuần."
+  },
+  {
+   "en": "The server is running slowly today.",
+   "vi": "Hôm nay server đang chạy chậm."
+  },
+  {
+   "en": "We are planning the next release.",
+   "vi": "Chúng tôi đang lên kế hoạch cho bản phát hành tới."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Please wait. Lan ___ the database now.",
+   "explain_vi": "now → be + V-ing; Lan số ít → is.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is updating",
+    "update",
+    "updating"
+   ],
+   "answer": 0,
+   "id": "P1-05a-q1"
+  },
+  {
+   "question": "We ___ on the new dashboard this sprint.",
+   "explain_vi": "this sprint → tiếp diễn; We → are.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is working",
+    "are working",
+    "works"
+   ],
+   "answer": 1,
+   "id": "P1-05a-q2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Cần to be (am) và write → writing (bỏ e).",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "I'm writing the report.",
+    "I'm writeing the report.",
+    "I writing the report."
+   ],
+   "answer": 0,
+   "id": "P1-05a-q3"
+  },
+  {
+   "question": "The tester ___ the app on iPhone right now.",
+   "explain_vi": "The tester số ít → is checking.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "are checking",
+    "check",
+    "is checking"
+   ],
+   "answer": 2,
+   "id": "P1-05a-q4"
+  },
+  {
+   "question": "The PM is ___ the next sprint.",
+   "explain_vi": "plan → planning (gấp đôi n).",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "planning",
+    "planing",
+    "plan"
+   ],
+   "answer": 0,
+   "id": "P1-05a-q5"
+  },
+  {
+   "question": "The build ___ . Please don't push now.",
+   "explain_vi": "Đang chạy ngay lúc nói → is running.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "running",
+    "runs",
+    "is running"
+   ],
+   "answer": 2,
+   "id": "P1-05a-q6"
+  },
+  {
+   "question": "They ___ (not) the old API any more. They use v2.",
+   "explain_vi": "Phủ định: aren't + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "don't using",
+    "aren't using",
+    "not using"
+   ],
+   "answer": 1,
+   "id": "P1-05a-q7"
+  },
+  {
+   "question": "___ you working on the CR now?",
+   "explain_vi": "Câu hỏi: Are + you + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "Is",
+    "Do",
+    "Are"
+   ],
+   "answer": 2,
+   "id": "P1-05a-q8"
+  },
+  {
+   "question": "Fill in: Minh ___ (fix) the bug at the moment.",
+   "explain_vi": "Minh số ít → is fixing.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "is fixing",
+    "'s fixing"
+   ],
+   "id": "P1-05a-q9"
+  },
+  {
+   "question": "Fill in: We ___ (migrate) the data this week.",
+   "explain_vi": "We → are; migrate → migrating.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "are migrating",
+    "'re migrating"
+   ],
+   "id": "P1-05a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The developers ___ the code right now.",
+   "explain_vi": "Số nhiều → are + V-ing.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "are reviewing",
+    "is reviewing",
+    "review"
+   ],
+   "answer": 0,
+   "id": "P1-05a-a1"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "be + V-ing; make → making.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "She is making the slides.",
+    "She making the slides.",
+    "She is make the slides."
+   ],
+   "answer": 0,
+   "id": "P1-05a-a2"
+  },
+  {
+   "question": "The deployment ___ (stop). Something is wrong.",
+   "explain_vi": "stop → stopping (gấp đôi p).",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "is stopping",
+    "stopping",
+    "is stoping"
+   ],
+   "answer": 0,
+   "id": "P1-05a-a3"
+  },
+  {
+   "question": "___ the server running now?",
+   "explain_vi": "the server số ít → Is.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "Does",
+    "Are",
+    "Is"
+   ],
+   "answer": 2,
+   "id": "P1-05a-a4"
+  },
+  {
+   "question": "Fill in: I ___ (prepare) the demo now.",
+   "explain_vi": "I → am preparing.",
+   "errorType": "present_continuous",
+   "kind": "fill_blank",
+   "answers": [
+    "am preparing",
+    "'m preparing"
+   ],
+   "id": "P1-05a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu mô tả team bạn đang làm gì tuần này (this week / this sprint).",
+ "vocab": [
+  {
+   "en": "currently",
+   "vi": "hiện tại, hiện đang",
+   "example": "We are currently testing the app."
+  },
+  {
+   "en": "migrate",
+   "vi": "chuyển đổi (dữ liệu, hệ thống)",
+   "example": "We are migrating the data this week."
+  },
+  {
+   "en": "dashboard",
+   "vi": "màn hình tổng quan",
+   "example": "We are working on the new dashboard."
+  },
+  {
+   "en": "at the moment",
+   "vi": "lúc này",
+   "example": "Minh is fixing the bug at the moment."
+  },
+  {
+   "en": "slowly",
+   "vi": "chậm",
+   "example": "The server is running slowly."
+  }
+ ]
+}

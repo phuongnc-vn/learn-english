@@ -1,0 +1,253 @@
+{
+ "id": "P1-02b",
+ "phase": "P1",
+ "topic": "P1-02",
+ "title": "Mạo từ a / an",
+ "type": "lesson",
+ "theory_md": "## 1. a / an là gì?\n**a / an** là **mạo từ không xác định**, nghĩa là **\"một\"**. Dùng khi:\n- Nhắc đến một thứ **lần đầu tiên**, người nghe chưa biết là cái nào: *We found **a** bug.*\n- Nói về **nghề nghiệp, vai trò**: *She is **a** tester. He is **an** engineer.*\n- Nói **một cái bất kỳ** trong nhiều cái: *Please book **a** meeting room.*\n\nChỉ dùng với **danh từ đếm được, số ít**. Không dùng với số nhiều hoặc không đếm được.\n\n## 2. Chọn a hay an: theo âm đọc, không theo chữ viết\n| Dùng | Khi từ phía sau bắt đầu bằng | Ví dụ |\n|---|---|---|\n| **a** | âm phụ âm | a bug, a meeting, a server, a PM (/piː/) |\n| **a** | chữ u, eu đọc là /juː/ | a user, a UI, a unit test, a European client |\n| **a** | chữ o đọc là /w/ | a one-time task |\n| **an** | âm nguyên âm a, e, i, o, u | an issue, an email, an update, an estimate |\n| **an** | chữ h câm | an hour, an honest answer |\n| **an** | chữ viết tắt đọc bắt đầu bằng nguyên âm | an API (/eɪ/), an SQL error (/es/), an HTML file (/eɪtʃ/), an MVP (/em/) |\n\n## 3. Khi có tính từ đứng trước danh từ\nChọn a / an theo **từ đứng ngay sau** nó (có thể là tính từ):\n- *an issue* nhưng *a **big** issue*\n- *a bug* nhưng *an **urgent** bug*\n- *a tester* nhưng *an **experienced** tester*\n\n## 4. Khi nào KHÔNG dùng a / an\n| Trường hợp | Sai | Đúng |\n|---|---|---|\n| Danh từ số nhiều | a bugs | bugs / some bugs |\n| Danh từ không đếm được | an information | some information / a piece of information |\n| Tên riêng | a GitHub | GitHub |\n| Đã xác định cái nào | Please check a report I sent. | Please check **the** report I sent. |\n\n## 5. Lỗi người Việt hay mắc\nLỗi lớn nhất là **quên** a/an, vì tiếng Việt không bắt buộc nói \"một\".\n| Sai | Đúng |\n|---|---|\n| We need new server. | We need **a** new server. |\n| I have question. | I have **a** question. |\n| She is tester. | She is **a** tester. |\n| It is API problem. | It is **an** API problem. |\n\n> Mẹo: danh từ đếm được số ít **không bao giờ đứng một mình**. Nó phải có a/an, the, hoặc my/our/this... phía trước.\n\n## 6. Áp dụng trong công việc PM\n- *I have **a** question about the spec.*\n- *We found **an** issue in the payment API.*\n- *Could you send us **an** estimate by Friday?*\n- *Let's have **a** short meeting at 3 PM.*\n",
+ "formula": "a + âm phụ âm: a bug, a user, a UI\nan + âm nguyên âm: an issue, an API, an hour",
+ "examples": [
+  {
+   "en": "We have a meeting at 10 AM.",
+   "vi": "Chúng tôi có một cuộc họp lúc 10 giờ."
+  },
+  {
+   "en": "I found an issue in the login API.",
+   "vi": "Tôi tìm thấy một vấn đề trong API đăng nhập."
+  },
+  {
+   "en": "She is an experienced tester.",
+   "vi": "Cô ấy là một tester giàu kinh nghiệm."
+  },
+  {
+   "en": "We need a new server.",
+   "vi": "Chúng tôi cần một server mới."
+  },
+  {
+   "en": "The fix takes an hour.",
+   "vi": "Việc sửa mất một tiếng."
+  },
+  {
+   "en": "It is a UI problem, not an API problem.",
+   "vi": "Đây là vấn đề giao diện, không phải vấn đề API."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "I have ___ question about the spec.",
+   "explain_vi": "question bắt đầu bằng âm phụ âm /k/ → a.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "the",
+    "an"
+   ],
+   "answer": 0,
+   "id": "P1-02b-q1"
+  },
+  {
+   "question": "We found ___ issue in the payment flow.",
+   "explain_vi": "issue bắt đầu bằng âm nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "—",
+    "an"
+   ],
+   "answer": 2,
+   "id": "P1-02b-q2"
+  },
+  {
+   "question": "This is ___ API error.",
+   "explain_vi": "API đọc /eɪ-piː-aɪ/, bắt đầu bằng âm nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "an",
+    "a",
+    "—"
+   ],
+   "answer": 0,
+   "id": "P1-02b-q3"
+  },
+  {
+   "question": "She is ___ UX designer.",
+   "explain_vi": "UX đọc /juː-eks/, bắt đầu bằng âm /j/ (phụ âm) → a.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "an",
+    "a",
+    "—"
+   ],
+   "answer": 1,
+   "id": "P1-02b-q4"
+  },
+  {
+   "question": "The deployment takes ___ hour.",
+   "explain_vi": "hour có h câm, đọc /aʊ/ → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "an",
+    "—"
+   ],
+   "answer": 1,
+   "id": "P1-02b-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Danh từ đếm được số ít cần a; new bắt đầu bằng âm phụ âm.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "We need an new server.",
+    "We need a new server.",
+    "We need new server."
+   ],
+   "answer": 1,
+   "id": "P1-02b-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "information không đếm được, không dùng a/an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "He gave me a informations.",
+    "He gave me some information.",
+    "He gave me an information."
+   ],
+   "answer": 1,
+   "id": "P1-02b-q7"
+  },
+  {
+   "question": "Our BrSE is ___ engineer from Osaka.",
+   "explain_vi": "engineer bắt đầu bằng âm nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "an",
+    "—",
+    "a"
+   ],
+   "answer": 0,
+   "id": "P1-02b-q8"
+  },
+  {
+   "question": "Fill in: I am ___ project manager.",
+   "explain_vi": "project bắt đầu bằng âm phụ âm → a.",
+   "errorType": "article_a_an",
+   "kind": "fill_blank",
+   "answers": [
+    "a"
+   ],
+   "id": "P1-02b-q9"
+  },
+  {
+   "question": "Fill in: Please send ___ email to the client.",
+   "explain_vi": "email bắt đầu bằng âm nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "fill_blank",
+   "answers": [
+    "an"
+   ],
+   "id": "P1-02b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We have ___ urgent request from the client.",
+   "explain_vi": "urgent bắt đầu bằng âm nguyên âm /ɜː/ → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "an",
+    "a"
+   ],
+   "answer": 1,
+   "id": "P1-02b-a1"
+  },
+  {
+   "question": "This is ___ user requirement.",
+   "explain_vi": "user đọc /juː/ → a.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "id": "P1-02b-a2"
+  },
+  {
+   "question": "It is ___ SQL error.",
+   "explain_vi": "SQL đọc /es-kjuː-el/ → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "—",
+    "an"
+   ],
+   "answer": 2,
+   "id": "P1-02b-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Cần a trước danh từ đếm được số ít.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "It is a critical bug.",
+    "It is critical bug.",
+    "It is an critical bug."
+   ],
+   "answer": 0,
+   "id": "P1-02b-a4"
+  },
+  {
+   "question": "Fill in: We need ___ estimate by Friday.",
+   "explain_vi": "estimate bắt đầu bằng âm nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "fill_blank",
+   "answers": [
+    "an"
+   ],
+   "id": "P1-02b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu dùng a/an mô tả việc trong ngày của bạn (a meeting, an email, an issue...).",
+ "vocab": [
+  {
+   "en": "issue",
+   "vi": "vấn đề",
+   "example": "I found an issue in the login API."
+  },
+  {
+   "en": "experienced",
+   "vi": "giàu kinh nghiệm",
+   "example": "She is an experienced tester."
+  },
+  {
+   "en": "urgent",
+   "vi": "khẩn cấp",
+   "example": "We have an urgent request."
+  },
+  {
+   "en": "estimate",
+   "vi": "bản ước lượng",
+   "example": "We need an estimate by Friday."
+  },
+  {
+   "en": "requirement",
+   "vi": "yêu cầu",
+   "example": "This is a user requirement."
+  }
+ ]
+}

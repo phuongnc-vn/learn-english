@@ -1,0 +1,256 @@
+{
+ "id": "P1-09b",
+ "phase": "P1",
+ "topic": "P1-09",
+ "title": "Tương lai với be going to",
+ "type": "lesson",
+ "theory_md": "## 1. be going to là gì?\n**be going to + V1** cũng nói về tương lai, nhưng nhấn mạnh **kế hoạch đã có từ trước** hoặc **dự đoán có bằng chứng rõ ràng**.\n*We **are going to** migrate the database next month.* (đã lên kế hoạch)\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + am/is/are + going to + V1 | I'm going to call the client. |\n| Phủ định | S + am/is/are + not + going to + V1 | We aren't going to change the scope. |\n| Câu hỏi | Am/Is/Are + S + going to + V1? | Are you going to attend the review? |\n\nChú ý: **be** phải chia theo chủ ngữ (am/is/are), không được bỏ.\n\n## 3. Hai cách dùng chính\n| Cách dùng | Ý nghĩa | Ví dụ |\n|---|---|---|\n| Kế hoạch, ý định có sẵn | Đã quyết định trước khi nói | We're going to hire two testers in May. |\n| Dự đoán có bằng chứng | Nhìn thấy dấu hiệu ở hiện tại | Look at the burndown chart. We're going to miss the deadline. |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We going to test it. | We **are** going to test it. | Thiếu be. |\n| She are going to join. | She **is** going to join. | She đi với is. |\n| I'm going to tested it. | I'm going to **test** it. | Sau to dùng V1. |\n| They is going to deploy. | They **are** going to deploy. | They đi với are. |\n\n## 5. Văn nói: gonna\nTrong hội thoại thân mật, người bản xứ nói **gonna** thay cho going to: *We're gonna deploy tonight.* Bạn nên **nghe hiểu** nhưng **không viết** gonna trong email công việc.\n\n> Mẹo: khi trình bày roadmap hoặc kế hoạch sprint, dùng be going to để cho thấy kế hoạch đã được chuẩn bị kỹ.\n\n## 6. Áp dụng trong công việc PM\n- Sprint planning: *In this sprint, we **are going to** focus on the payment module.*\n- Cảnh báo rủi ro: *The API is still not ready. We **are going to** have a delay.*\n- Kế hoạch nhân sự: *Lan **is going to** take over the QA tasks next week.*\n",
+ "formula": "S + am / is / are + going to + V\nPhủ định: isn't / aren't going to + V\nCâu hỏi: Are you going to + V?",
+ "examples": [
+  {
+   "en": "We are going to migrate to AWS next quarter.",
+   "vi": "Quý tới chúng tôi định chuyển sang AWS."
+  },
+  {
+   "en": "Look at the chart. We are going to miss the deadline.",
+   "vi": "Nhìn biểu đồ xem. Chúng ta sắp trễ deadline."
+  },
+  {
+   "en": "The client is going to visit our office in March.",
+   "vi": "Khách hàng định thăm văn phòng vào tháng Ba."
+  },
+  {
+   "en": "I'm going to hire two more testers.",
+   "vi": "Tôi định tuyển thêm 2 tester."
+  },
+  {
+   "en": "We aren't going to use microservices.",
+   "vi": "Chúng tôi không định dùng microservices."
+  },
+  {
+   "en": "Are you going to update the plan?",
+   "vi": "Bạn có định cập nhật kế hoạch không?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ going to hire a new BrSE.",
+   "explain_vi": "We → are going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "id": "P1-09b-q1"
+  },
+  {
+   "question": "The client is going to ___ the contract next week.",
+   "explain_vi": "going to + V nguyên mẫu.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "signs",
+    "signing",
+    "sign"
+   ],
+   "answer": 2,
+   "id": "P1-09b-q2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "am + going to + V.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "I'm going to call the client.",
+    "I going to call the client.",
+    "I'm going call the client."
+   ],
+   "answer": 0,
+   "id": "P1-09b-q3"
+  },
+  {
+   "question": "Look at the burndown chart. We ___ miss the deadline.",
+   "explain_vi": "Dự đoán có bằng chứng → be going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "will to",
+    "are going to",
+    "going"
+   ],
+   "answer": 1,
+   "id": "P1-09b-q4"
+  },
+  {
+   "question": "She ___ going to join the project in April.",
+   "explain_vi": "She → is.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": 1,
+   "id": "P1-09b-q5"
+  },
+  {
+   "question": "We ___ going to use React. We chose Vue.",
+   "explain_vi": "Phủ định với We → aren't.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "isn't",
+    "aren't",
+    "are"
+   ],
+   "answer": 1,
+   "id": "P1-09b-q6"
+  },
+  {
+   "question": "___ you going to update the schedule?",
+   "explain_vi": "Câu hỏi: Are + you + going to.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "Do",
+    "Will",
+    "Are"
+   ],
+   "answer": 2,
+   "id": "P1-09b-q7"
+  },
+  {
+   "question": "The team is going to ___ the old system next year.",
+   "explain_vi": "going to + V nguyên mẫu.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "replace",
+    "replaces",
+    "replaced"
+   ],
+   "answer": 0,
+   "id": "P1-09b-q8"
+  },
+  {
+   "question": "Fill in: I ___ ___ ___ prepare the slides tonight. (định)",
+   "explain_vi": "I → am going to.",
+   "errorType": "going_to",
+   "kind": "fill_blank",
+   "answers": [
+    "am going to",
+    "'m going to"
+   ],
+   "id": "P1-09b-q9"
+  },
+  {
+   "question": "Fill in: The server is very slow. It ___ crash. (dự đoán có bằng chứng)",
+   "explain_vi": "Có dấu hiệu rõ → is going to.",
+   "errorType": "going_to",
+   "kind": "fill_blank",
+   "answers": [
+    "is going to",
+    "'s going to"
+   ],
+   "id": "P1-09b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "They ___ going to test on real devices.",
+   "explain_vi": "They → are.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "id": "P1-09b-a1"
+  },
+  {
+   "question": "The PM is going to ___ a new estimate.",
+   "explain_vi": "going to + V.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "makes",
+    "make",
+    "making"
+   ],
+   "answer": 1,
+   "id": "P1-09b-a2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "going to + V nguyên mẫu, có to be.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "We are going to deploy tonight.",
+    "We are going to deploys tonight.",
+    "We going to deploy tonight."
+   ],
+   "answer": 0,
+   "id": "P1-09b-a3"
+  },
+  {
+   "question": "___ the client going to renew the contract?",
+   "explain_vi": "the client số ít → Is.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": 1,
+   "id": "P1-09b-a4"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ change the plan. (không định, rút gọn)",
+   "explain_vi": "Phủ định → aren't going to.",
+   "errorType": "going_to",
+   "kind": "fill_blank",
+   "answers": [
+    "aren't going to",
+    "are not going to"
+   ],
+   "id": "P1-09b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu về kế hoạch quý tới của team (be going to).",
+ "vocab": [
+  {
+   "en": "hire",
+   "vi": "tuyển dụng",
+   "example": "I'm going to hire two more testers."
+  },
+  {
+   "en": "burndown chart",
+   "vi": "biểu đồ burndown",
+   "example": "Look at the burndown chart."
+  },
+  {
+   "en": "sign",
+   "vi": "ký",
+   "example": "The client is going to sign the contract."
+  },
+  {
+   "en": "renew",
+   "vi": "gia hạn",
+   "example": "Is the client going to renew the contract?"
+  },
+  {
+   "en": "replace",
+   "vi": "thay thế",
+   "example": "The team is going to replace the old system."
+  }
+ ]
+}

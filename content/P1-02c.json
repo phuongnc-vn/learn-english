@@ -1,0 +1,253 @@
+{
+ "id": "P1-02c",
+ "phase": "P1",
+ "topic": "P1-02",
+ "title": "Mạo từ the và khi nào không dùng mạo từ",
+ "type": "lesson",
+ "theory_md": "## 1. the dùng khi nào?\n**the** là **mạo từ xác định**: người nói và người nghe **đều biết rõ đang nói về cái nào**. the dùng được cho số ít, số nhiều và không đếm được.\n\n## 2. Các trường hợp dùng the\n| Trường hợp | Ví dụ | Giải thích |\n|---|---|---|\n| Nhắc lại lần thứ hai | We found a bug. **The** bug is in the login API. | Lần đầu a, lần sau the. |\n| Chỉ có một trong bối cảnh | **the** client, **the** deadline, **the** PM | Dự án chỉ có một khách, một deadline. |\n| Có cụm xác định phía sau | **the** report **for Q3**, **the** server **in Tokyo** | Cụm phía sau cho biết là cái nào. |\n| Có mệnh đề phía sau | **the** file **that I sent you** | Đã xác định cái file nào. |\n| So sánh nhất | **the** best option, **the** most important task | Luôn có the. |\n| Thứ tự | **the** first sprint, **the** next release | first, next, last thường có the. |\n\n## 3. Khi nào KHÔNG dùng mạo từ\n| Trường hợp | Ví dụ |\n|---|---|\n| Nói chung chung, danh từ số nhiều | **Developers** like clear requirements. |\n| Nói chung chung, không đếm được | **Communication** is important. **Testing** takes time. |\n| Tên riêng: người, công ty, công cụ | Tanaka, Google, GitHub, Backlog, Laravel |\n| Ngôn ngữ | We speak **Japanese**. |\n| Ngày, tháng, năm | on **Monday**, in **May**, in **2026** |\n| Bữa ăn, phương tiện với by | at **lunch**, by **email** |\n\n## 4. So sánh ba cách nói\n| Câu | Ý nghĩa |\n|---|---|\n| I need **a** report. | Một báo cáo bất kỳ, chưa xác định. |\n| I need **the** report. | Cái báo cáo mà cả hai đã biết. |\n| I need **reports**. / **Reports** are important. | Báo cáo nói chung. |\n\n## 5. Lỗi người Việt hay mắc\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The communication is important. | **Communication** is important. | Nói chung → không mạo từ. |\n| We use the Backlog. | We use **Backlog**. | Tên riêng → không mạo từ. |\n| Please check report I sent. | Please check **the** report I sent. | Đã xác định → the. |\n| Deadline is Friday. | **The** deadline is Friday. | Deadline của dự án này → the. |\n\n> Mẹo: hỏi \"Người nghe có biết mình đang nói CÁI NÀO không?\". Biết → the. Chưa biết, nói một cái → a/an. Nói chung → không mạo từ.\n\n## 6. Áp dụng trong công việc PM\n- *We received **an** email from **the** client. **The** email is about **the** new deadline.*\n- *Please review **the** test cases in **the** shared folder.*\n- *Security is important for **the** payment module.*\n",
+ "formula": "a/an: nhắc lần đầu, chưa xác định\nthe: đã xác định (cả hai bên đều biết là cái nào)\nKhông mạo từ: nói chung với số nhiều / không đếm được",
+ "examples": [
+  {
+   "en": "We found a bug. The bug is in the login API.",
+   "vi": "Chúng tôi tìm thấy một bug. Bug đó nằm ở API đăng nhập."
+  },
+  {
+   "en": "The client wants a demo on Friday.",
+   "vi": "Khách hàng muốn demo vào thứ Sáu."
+  },
+  {
+   "en": "Please check the report for Q3.",
+   "vi": "Vui lòng kiểm tra báo cáo quý 3."
+  },
+  {
+   "en": "Communication is very important in projects.",
+   "vi": "Giao tiếp rất quan trọng trong dự án."
+  },
+  {
+   "en": "We use Backlog and GitHub.",
+   "vi": "Chúng tôi dùng Backlog và GitHub."
+  },
+  {
+   "en": "The server in Tokyo is down.",
+   "vi": "Server ở Tokyo đang sập."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We have a new member. ___ new member is from Da Nang.",
+   "explain_vi": "Nhắc lần thứ hai → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "The",
+    "A",
+    "—"
+   ],
+   "answer": 0,
+   "id": "P1-02c-q1"
+  },
+  {
+   "question": "Please send me ___ report for last week.",
+   "explain_vi": "Có cụm xác định \"for last week\" → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "the",
+    "—",
+    "a"
+   ],
+   "answer": 0,
+   "id": "P1-02c-q2"
+  },
+  {
+   "question": "___ communication is key to success.",
+   "explain_vi": "Nói chung, danh từ không đếm được → không mạo từ.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "The",
+    "A",
+    "—"
+   ],
+   "answer": 2,
+   "id": "P1-02c-q3"
+  },
+  {
+   "question": "We manage tasks in ___ Backlog.",
+   "explain_vi": "Tên riêng (Backlog) không dùng mạo từ.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "the",
+    "—",
+    "a"
+   ],
+   "answer": 1,
+   "id": "P1-02c-q4"
+  },
+  {
+   "question": "___ deadline of this project is March 31.",
+   "explain_vi": "Chỉ có một deadline đã xác định → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "A",
+    "—",
+    "The"
+   ],
+   "answer": 2,
+   "id": "P1-02c-q5"
+  },
+  {
+   "question": "I found ___ bug yesterday. ___ bug was in the cart page.",
+   "explain_vi": "Lần đầu: a; lần hai: the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "a / A",
+    "a / The",
+    "the / A"
+   ],
+   "answer": 1,
+   "id": "P1-02c-q6"
+  },
+  {
+   "question": "Our team speaks ___ Japanese.",
+   "explain_vi": "Tên ngôn ngữ không dùng mạo từ.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "the",
+    "a"
+   ],
+   "answer": 0,
+   "id": "P1-02c-q7"
+  },
+  {
+   "question": "___ developers usually like clear requirements.",
+   "explain_vi": "Nói chung về lập trình viên → số nhiều không mạo từ.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "A",
+    "—",
+    "The"
+   ],
+   "answer": 1,
+   "id": "P1-02c-q8"
+  },
+  {
+   "question": "Fill in: Please check ___ server in Tokyo.",
+   "explain_vi": "Có cụm xác định \"in Tokyo\" → the.",
+   "errorType": "article_the",
+   "kind": "fill_blank",
+   "answers": [
+    "the"
+   ],
+   "id": "P1-02c-q9"
+  },
+  {
+   "question": "Fill in: We had ___ meeting this morning.",
+   "explain_vi": "Nhắc lần đầu, chưa xác định → a.",
+   "errorType": "article_a_an",
+   "kind": "fill_blank",
+   "answers": [
+    "a"
+   ],
+   "id": "P1-02c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "I sent an email to the client. ___ email was about the delay.",
+   "explain_vi": "Nhắc lần hai → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "The",
+    "An"
+   ],
+   "answer": 1,
+   "id": "P1-02c-a1"
+  },
+  {
+   "question": "___ testing takes a lot of time.",
+   "explain_vi": "Nói chung → không mạo từ.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "The",
+    "A"
+   ],
+   "answer": 0,
+   "id": "P1-02c-a2"
+  },
+  {
+   "question": "Please open ___ file I sent you.",
+   "explain_vi": "File đã xác định (I sent you) → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "the",
+    "a"
+   ],
+   "answer": 1,
+   "id": "P1-02c-a3"
+  },
+  {
+   "question": "We store code on ___ GitHub.",
+   "explain_vi": "Tên riêng → không mạo từ.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "a",
+    "—",
+    "the"
+   ],
+   "answer": 1,
+   "id": "P1-02c-a4"
+  },
+  {
+   "question": "Fill in: Who is ___ PM of this project?",
+   "explain_vi": "Một PM xác định của dự án → the.",
+   "errorType": "article_the",
+   "kind": "fill_blank",
+   "answers": [
+    "the"
+   ],
+   "id": "P1-02c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 2 cặp câu: câu đầu dùng a/an, câu sau nhắc lại bằng the (ví dụ a bug → the bug).",
+ "vocab": [
+  {
+   "en": "report",
+   "vi": "báo cáo",
+   "example": "Please check the report for Q3."
+  },
+  {
+   "en": "deadline",
+   "vi": "hạn chót",
+   "example": "The deadline is March 31."
+  },
+  {
+   "en": "communication",
+   "vi": "giao tiếp",
+   "example": "Communication is important."
+  },
+  {
+   "en": "member",
+   "vi": "thành viên",
+   "example": "The new member is from Da Nang."
+  },
+  {
+   "en": "demo",
+   "vi": "buổi trình diễn sản phẩm",
+   "example": "The client wants a demo on Friday."
+  }
+ ]
+}

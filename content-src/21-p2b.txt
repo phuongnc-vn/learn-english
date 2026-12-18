@@ -1,0 +1,488 @@
+@lesson P2-05a
+title: Bị động hiện tại đơn
+formula: Chủ động: S + V + O\nBị động: O + am / is / are + V3 (+ by ...)\nThe tester checks the tickets. → The tickets are checked by the tester.
+theory:
+Câu **bị động** nhấn mạnh **việc được làm**, không nhấn mạnh ai làm. Rất phổ biến trong tài liệu kỹ thuật, quy trình, báo cáo.
+Cấu trúc: **be + V3**. Thì do **be** quyết định.
+- Hiện tại đơn: **am / is / are + V3**: *The data **is stored** in MySQL.*
+- Số nhiều: *The tickets **are checked** every day.*
+Thêm **by + người làm** chỉ khi cần: *The code **is reviewed by** the team leader.*
+Phủ định: **isn't / aren't + V3**: *Personal data **isn't shared** with third parties.*
+ex: The data is stored in MySQL. | Dữ liệu được lưu trong MySQL.
+ex: The tickets are checked every day. | Ticket được kiểm tra hằng ngày.
+ex: The code is reviewed by the team leader. | Code được trưởng nhóm review.
+ex: The report is sent to the client every Friday. | Báo cáo được gửi cho khách mỗi thứ Sáu.
+ex: Personal data isn't shared with third parties. | Dữ liệu cá nhân không được chia sẻ cho bên thứ ba.
+ex: Backups are created at midnight. | Bản sao lưu được tạo lúc nửa đêm.
+q: The logs ___ every hour. | rotate by system | *are rotated | is rotated | logs số nhiều → are + V3. | passive_present
+q: The data ___ in the cloud. | stores | *is stored | are stored | data (không đếm được) → is + V3. | passive_present
+q: The pull requests ___ by the team leader. | approve | *are approved | is approve | Số nhiều → are approved. | passive_present
+q: Choose the passive sentence. | The tester checks the app. | *The app is checked by the tester. | The tester is checking the app. | Bị động: be + V3. | passive_present
+q: Passwords ___ in plain text. | aren't store | *aren't stored | don't stored | Phủ định bị động: aren't + V3. | passive_present
+q: The weekly report ___ to the client every Friday. | sends | *is sent | is send | report số ít → is sent. | passive_present
+q: English ___ in all our meetings. | uses | *is used | are used | English → is used. | passive_present
+q: The servers ___ by an external company. | manage | *are managed | is managed | servers số nhiều → are managed. | passive_present
+q: Fill in: The invoice ___ ___ (create) automatically. | =is created | invoice số ít → is created. | passive_present
+q: Fill in: All test cases ___ ___ (write) in Excel. | =are written | Số nhiều → are written. | passive_present
+a: The backups ___ at midnight. | create | *are created | is created | Số nhiều → are created. | passive_present
+a: This API ___ by three systems. | uses | *is used | are used | Số ít → is used. | passive_present
+a: Choose the passive sentence. | We deploy the app on Friday. | *The app is deployed on Friday. | The app deploys on Friday. | Bị động: be + V3. | passive_present
+a: Customer data ___ with other companies. | isn't share | *isn't shared | doesn't shared | Phủ định bị động: isn't + V3. | passive_present
+a: Fill in: The meetings ___ ___ (hold) online. | =are held | hold → held; số nhiều → are held. | passive_present
+write: Viết 3 câu bị động mô tả quy trình/hệ thống của dự án (is/are + V3).
+v: store | lưu trữ | The data is stored in MySQL.
+v: third party | bên thứ ba | Personal data isn't shared with third parties.
+v: automatically | tự động | The invoice is created automatically.
+v: external | bên ngoài | The servers are managed by an external company.
+v: plain text | văn bản thô (không mã hoá) | Passwords aren't stored in plain text.
+
+@lesson P2-05b
+title: Bị động quá khứ đơn
+formula: O + was / were + V3 (+ by ...)\nThe bug was fixed by the backend team.\nPhủ định: wasn't / weren't + V3 · Câu hỏi: Was / Were + O + V3?
+theory:
+Bị động quá khứ dùng **was / were + V3**. Rất hay dùng trong báo cáo sự cố và báo cáo tuần.
+- *The bug **was fixed** by the backend team.*
+- *Two servers **were added** last month.*
+- *The email **wasn't sent** because of a network error.*
+- ***Was** the contract **signed**?*
+Dùng bị động khi **không biết** hoặc **không cần nói** ai làm: *The password **was changed** yesterday.*
+ex: The bug was fixed by the backend team. | Bug đã được team backend sửa.
+ex: Two servers were added last month. | Tháng trước đã thêm 2 server.
+ex: The email wasn't sent because of a network error. | Email không được gửi do lỗi mạng.
+ex: Was the contract signed? | Hợp đồng đã được ký chưa?
+ex: The issue was reported by a user on Monday. | Vấn đề được người dùng báo hôm thứ Hai.
+ex: The meeting was cancelled. | Cuộc họp đã bị huỷ.
+q: The bug ___ yesterday. | fixed | *was fixed | were fixed | bug số ít, quá khứ → was fixed. | passive_past
+q: Three new features ___ last sprint. | released | *were released | was released | Số nhiều → were released. | passive_past
+q: The meeting ___ because the client was sick. | cancelled was | *was cancelled | is cancelled | Quá khứ → was cancelled. | passive_past
+q: ___ the invoice paid? | Did | *Was | Were | invoice số ít → Was + V3. | passive_past
+q: The data ___ because of a script error. | wasn't save | *wasn't saved | didn't saved | Phủ định → wasn't + V3. | passive_past
+q: The issue ___ by a user on Monday. | reported | *was reported | is report | Bị động quá khứ → was reported. | passive_past
+q: The project ___ in 2024. | started by us | *was started | were started | project số ít → was started. | passive_past
+q: The new office ___ last month. | open | *was opened | opened by | Bị động quá khứ → was opened. | passive_past
+q: Fill in: The contract ___ ___ (sign) last Friday. | =was signed | Số ít, quá khứ → was signed. | passive_past
+q: Fill in: The test cases ___ ___ (write) by Lan. | =were written | Số nhiều → were written. | passive_past
+a: The server ___ at 3 AM. | restarted by | *was restarted | were restarted | Số ít → was restarted. | passive_past
+a: All tickets ___ before the release. | closed | *were closed | was closed | Số nhiều → were closed. | passive_past
+a: ___ the users informed about the maintenance? | Was | *Were | Did | users số nhiều → Were. | passive_past
+a: The design ___ by the client. | approve | *was approved | is approve | Bị động quá khứ → was approved. | passive_past
+a: Fill in: The application ___ ___ (build) in six months. | =was built | Số ít → was built. | passive_past
+write: Viết 3 câu bị động quá khứ báo cáo những việc đã được làm tuần trước.
+v: cancel | huỷ | The meeting was cancelled.
+v: network error | lỗi mạng | The email wasn't sent because of a network error.
+v: pay | thanh toán | Was the invoice paid?
+v: inform | thông báo | Were the users informed?
+v: maintenance | bảo trì | The users were informed about the maintenance.
+
+@lesson P2-05c
+title: Bị động hiện tại hoàn thành, tương lai và với modal
+formula: Hiện tại hoàn thành: have / has been + V3\nTương lai: will be + V3\nModal: can / should / must be + V3
+theory:
+Công thức chung: **be** chia theo thì, sau đó **V3**.
+- Hiện tại hoàn thành: **has / have been + V3**: *All bugs **have been fixed**.*
+- Tương lai: **will be + V3**: *The new version **will be released** on May 10.*
+- Modal: **can / should / must be + V3**: *This report **must be submitted** by Friday. The data **can be exported** to CSV.*
+Rất hay gặp trong email và spec: *The issue **has been resolved**. The account **will be created** tomorrow.*
+ex: All critical bugs have been fixed. | Mọi bug nghiêm trọng đã được sửa.
+ex: The new version will be released on May 10. | Bản mới sẽ được phát hành ngày 10/5.
+ex: This report must be submitted by Friday. | Báo cáo này phải được nộp trước thứ Sáu.
+ex: The data can be exported to CSV. | Dữ liệu có thể xuất ra CSV.
+ex: The issue has been resolved. | Vấn đề đã được giải quyết.
+ex: Your account will be created tomorrow. | Tài khoản của bạn sẽ được tạo ngày mai.
+q: All bugs ___ fixed. | has been | *have been | have | Số nhiều → have been + V3. | passive_other
+q: The issue ___ resolved. You can try again now. | have been | *has been | is be | Số ít → has been. | passive_other
+q: The new version ___ released next week. | will | *will be | is being will | Tương lai bị động → will be + V3. | passive_other
+q: This form must ___ by the client. | sign | *be signed | signed | must be + V3. | passive_other
+q: The data can ___ to Excel. | export | *be exported | exported | can be + V3. | passive_other
+q: The server ___ yet. | hasn't upgraded | *hasn't been upgraded | wasn't been upgraded | Hiện tại hoàn thành bị động phủ định → hasn't been + V3. | passive_other
+q: Passwords should ___ every 90 days. | change | *be changed | changing | should be + V3. | passive_other
+q: Your account ___ tomorrow morning. | will create | *will be created | will created | will be + V3. | passive_other
+q: Fill in: The documents ___ ___ ___ (translate) into Japanese. (đã) | =have been translated | Số nhiều, đã xong → have been translated. | passive_other
+q: Fill in: The meeting ___ ___ ___ (hold) online. (sẽ) | =will be held | hold → held; tương lai → will be held. | passive_other
+a: The test environment ___ prepared. | have been | *has been | has | Số ít → has been. | passive_other
+a: The release notes will ___ tomorrow. | send | *be sent | sent | will be + V3. | passive_other
+a: This bug must ___ before the release. | fix | *be fixed | fixed | must be + V3. | passive_other
+a: Three new members ___ added to the team. | has been | *have been | was been | Số nhiều → have been. | passive_other
+a: Fill in: The report can ___ ___ (download) from Backlog. | =be downloaded | can be + V3. | passive_other
+write: Viết email 3 câu thông báo cho khách: việc đã được làm (has been), sẽ được làm (will be), cần được làm (must/should be).
+v: resolve | giải quyết | The issue has been resolved.
+v: export | xuất (dữ liệu) | The data can be exported to CSV.
+v: form | biểu mẫu | This form must be signed.
+v: account | tài khoản | Your account will be created tomorrow.
+v: download | tải xuống | The report can be downloaded from Backlog.
+
+@lesson P2-05d
+title: Bị động trong báo cáo và tài liệu
+formula: Đặc tả: The data is validated before it is saved.\nBáo cáo: 45 test cases were executed, and 3 bugs were found.\nEmail: The issue has been fixed and will be deployed tonight.
+theory:
+Bị động giúp văn bản **khách quan, trang trọng**, tập trung vào **hệ thống và kết quả**. Ba loại văn bản hay dùng:
+- **Đặc tả (spec)**: *The input **is validated** before it **is saved**. An email **is sent** when the order **is confirmed**.*
+- **Báo cáo test**: *45 test cases **were executed**. 3 bugs **were found** and 2 **have been fixed**.*
+- **Email thông báo**: *The issue **has been fixed** and **will be deployed** tonight.*
+Lưu ý: không lạm dụng. Khi cần nói rõ trách nhiệm, dùng chủ động: *We will fix it by Friday.*
+ex: The input is validated before it is saved. | Dữ liệu nhập được kiểm tra trước khi lưu.
+ex: An email is sent when the order is confirmed. | Email được gửi khi đơn hàng được xác nhận.
+ex: 45 test cases were executed and 3 bugs were found. | Đã chạy 45 test case và tìm thấy 3 bug.
+ex: Two bugs have been fixed. | 2 bug đã được sửa.
+ex: The fix will be deployed tonight. | Bản sửa sẽ được deploy tối nay.
+ex: The remaining bug will be fixed in the next sprint. | Bug còn lại sẽ được sửa ở sprint sau.
+q: Spec: "The password ___ before it is saved." | encrypts | *is encrypted | was encrypt | Quy trình hệ thống → is + V3. | passive_present
+q: Spec: "A notification ___ when the status changes." | sends | *is sent | is send | is + V3. | passive_present
+q: Test report: "50 test cases ___ yesterday." | executed | *were executed | are executed | Quá khứ, số nhiều → were executed. | passive_past
+q: Test report: "Four bugs ___ during the test." | found | *were found | was found | Số nhiều, quá khứ → were found. | passive_past
+q: Email: "The issue ___ and the system is working now." | fixed | *has been fixed | have been fixed | Đã xong, số ít → has been fixed. | passive_other
+q: Email: "The patch ___ tonight at 10 PM." | will deploy | *will be deployed | deploys | Tương lai bị động → will be deployed. | passive_other
+q: Spec: "The report can ___ as PDF." | download | *be downloaded | downloaded | can be + V3. | passive_other
+q: "The remaining two bugs ___ in the next sprint." | will fix | *will be fixed | are fix | will be + V3. | passive_other
+q: Fill in: Spec: "Old logs ___ ___ (delete) after 30 days." | =are deleted | Quy trình, số nhiều → are deleted. | passive_present
+q: Fill in: Report: "The root cause ___ ___ (identify) on Tuesday." | =was identified | Quá khứ → was identified. | passive_past
+a: Spec: "The user ___ to the home page after login." | redirects | *is redirected | redirected | is + V3. | passive_present
+a: Report: "The performance test ___ last week." | completed | *was completed | is completed | Quá khứ → was completed. | passive_past
+a: Email: "Your request ___ and we are working on it." | received | *has been received | have been received | Số ít, đã xong → has been received. | passive_other
+a: Spec: "Inactive accounts must ___ after 90 days." | lock | *be locked | locked | must be + V3. | passive_other
+a: Fill in: Report: "Two bugs ___ ___ (report) by the client last week." | =were reported | Số nhiều, quá khứ → were reported. | passive_past
+write: Viết một đoạn test report 4 câu bằng bị động: số test case đã chạy, số bug tìm thấy, đã sửa, sẽ sửa.
+v: validate | kiểm tra hợp lệ | The input is validated before it is saved.
+v: execute | thực thi, chạy | 45 test cases were executed.
+v: notification | thông báo | A notification is sent when the status changes.
+v: identify | xác định | The root cause was identified on Tuesday.
+v: remaining | còn lại | The remaining bug will be fixed next sprint.
+
+@lesson P2-06a
+title: Mệnh đề quan hệ với who
+formula: Người + who + V ...\nThe developer who wrote this module is on leave.
+theory:
+Mệnh đề quan hệ giúp **ghép hai câu**, bổ sung thông tin cho danh từ đứng trước.
+**who** dùng cho **người**:
+- *The developer is on leave. He wrote this module.* → *The developer **who wrote this module** is on leave.*
+- *We need a tester **who speaks** Japanese.*
+Động từ sau who chia theo danh từ đứng trước: *a tester who **speaks**, testers who **speak***.
+Không lặp lại đại từ: ~~The developer who he wrote~~.
+ex: The developer who wrote this module is on leave. | Dev viết module này đang nghỉ phép.
+ex: We need a tester who speaks Japanese. | Chúng tôi cần một tester nói tiếng Nhật.
+ex: The client who called yesterday wants a demo. | Khách hàng gọi hôm qua muốn demo.
+ex: People who join late should read the minutes. | Ai vào muộn nên đọc biên bản.
+ex: The BrSE who works with us is very helpful. | BrSE làm với chúng tôi rất nhiệt tình.
+q: The developer ___ fixed the bug is Minh. | which | *who | whose | Người → who. | relative_who
+q: We need someone ___ knows AWS. | which | *who | what | Người → who. | relative_who
+q: The tester who ___ the bug is new. | find | *found | finding | Quá khứ → found. | relative_who
+q: Choose the correct sentence. | The PM who he manages us is kind. | *The PM who manages us is kind. | The PM which manages us is kind. | Không lặp đại từ; người → who. | relative_who
+q: Developers who ___ unit tests make fewer bugs. | writes | *write | writing | Developers số nhiều → write. | relative_who
+q: A BrSE is a person who ___ between the client and the team. | communicate | *communicates | communicating | a person số ít → communicates. | relative_who
+q: The client ___ visited us last week sent a thank-you email. | which | *who | where | Người → who. | relative_who
+q: The engineer who ___ responsible for security is Lan. | are | *is | be | The engineer số ít → is. | relative_who
+q: Fill in: The member ___ joined last week is from Hue. | =who / that | Người → who (hoặc that). | relative_who
+q: Fill in: We are looking for a designer ___ has mobile experience. | =who / that | Người → who. | relative_who
+a: The manager ___ approved the budget is on holiday. | which | *who | whose | Người → who. | relative_who
+a: Testers who ___ automation are in high demand. | knows | *know | knowing | Số nhiều → know. | relative_who
+a: Choose the correct sentence. | The user who he reported the bug is angry. | *The user who reported the bug is angry. | The user which reported the bug is angry. | Không lặp đại từ. | relative_who
+a: The person who ___ the meeting is our CTO. | lead | *leads | leading | Số ít → leads. | relative_who
+a: Fill in: Anyone ___ needs access should ask the PM. | =who / that | Người → who. | relative_who
+write: Viết 3 câu mô tả người trong dự án dùng who (the person who..., we need someone who...).
+v: on leave | đang nghỉ phép | The developer is on leave.
+v: responsible for | chịu trách nhiệm về | Lan is responsible for security.
+v: in high demand | được săn đón | Testers who know automation are in high demand.
+v: thank-you email | email cảm ơn | The client sent a thank-you email.
+v: CTO | giám đốc công nghệ | The person who leads the meeting is our CTO.
+
+@lesson P2-06b
+title: Mệnh đề quan hệ với which / that
+formula: Vật + which / that + V ...\nThe feature which / that the client requested is ready.\nthat dùng được cho cả người và vật
+theory:
+**which** dùng cho **vật, sự việc**. **that** dùng cho **cả người và vật** (thân mật, rất phổ biến).
+- *The feature **which** the client requested is ready.*
+- *This is the server **that** crashed last night.*
+Khi **which/that là tân ngữ** (sau nó có chủ ngữ khác), có thể **lược bỏ**:
+- *The feature (that) **the client requested** is ready.*
+Khi **which/that là chủ ngữ** (sau nó là động từ), **không** được bỏ: *The server **that crashed**...*
+Không dùng **what** làm đại từ quan hệ: ~~The feature what you need~~.
+ex: The feature which the client requested is ready. | Tính năng khách yêu cầu đã xong.
+ex: This is the server that crashed last night. | Đây là server bị sập đêm qua.
+ex: The tool we use for tasks is Backlog. | Công cụ chúng tôi dùng quản lý task là Backlog.
+ex: Bugs that block the release must be fixed first. | Bug chặn phát hành phải sửa trước.
+ex: The document that you sent is very clear. | Tài liệu bạn gửi rất rõ ràng.
+q: The module ___ handles payments is very complex. | who | *which | what | Vật → which. | relative_which_that
+q: This is the bug ___ the client reported. | who | *that | what | Vật → that/which. | relative_which_that
+q: Choose the correct sentence. | The API what we use is slow. | *The API that we use is slow. | The API who we use is slow. | Không dùng what; vật → that. | relative_which_that
+q: Bugs which ___ the release must be fixed first. | blocks | *block | blocking | Bugs số nhiều → block. | relative_which_that
+q: In which sentence can "that" be removed? | The server that crashed is old. | *The report that you wrote is good. | The bug that blocks us is serious. | that là tân ngữ (you wrote) → có thể bỏ. | relative_which_that
+q: The library ___ we chose is open source. | who | *which | where | Vật → which. | relative_which_that
+q: The meeting ___ was planned for today is cancelled. | who | *that | what | Vật → that. | relative_which_that
+q: I read the email ___ you sent me. | who | *that | what | Vật → that. | relative_which_that
+q: Fill in: The tool ___ we use for CI is GitHub Actions. | =that / which | Vật → that/which. | relative_which_that
+q: Fill in: This is the test case ___ failed yesterday. | =that / which | Vật, làm chủ ngữ → that/which. | relative_which_that
+a: The screen ___ shows the orders is slow. | who | *that | what | Vật → that. | relative_which_that
+a: The requirements ___ the client changed are in the new spec. | who | *which | what | Vật → which. | relative_which_that
+a: Choose the correct sentence. | The task what I am doing is urgent. | *The task I am doing is urgent. | The task who I am doing is urgent. | Tân ngữ → có thể bỏ that. | relative_which_that
+a: Features that ___ high risk need more testing. | has | *have | having | Features số nhiều → have. | relative_which_that
+a: Fill in: The bug ___ blocks the payment must be fixed today. | =that / which | Vật → that/which. | relative_which_that
+write: Viết 3 câu mô tả task, tính năng, công cụ trong dự án dùng which/that.
+v: handle | xử lý | The module handles payments.
+v: library | thư viện | The library we chose is open source.
+v: open source | mã nguồn mở | The library is open source.
+v: block | chặn | Bugs that block the release must be fixed.
+v: clear | rõ ràng | The document you sent is very clear.
+
+@lesson P2-06c
+title: whose và rút gọn mệnh đề quan hệ
+formula: whose + N: của người/vật đó\nThe client whose system we maintain is in Osaka.\nRút gọn: The bug (which was) reported yesterday → The bug reported yesterday
+theory:
+**whose** = "của" (sở hữu), đứng **trước danh từ**:
+- *The client **whose system** we maintain is in Osaka.*
+- *We need a vendor **whose price** is reasonable.*
+**Rút gọn mệnh đề quan hệ** làm câu ngắn gọn hơn:
+- Bị động → **V3**: *The bug **which was reported** yesterday* → *The bug **reported** yesterday*
+- Chủ động → **V-ing**: *The team **which works** on mobile* → *The team **working** on mobile*
+Dạng rút gọn này rất hay gặp trong tài liệu và đề PMP.
+ex: The client whose system we maintain is in Osaka. | Khách hàng mà chúng tôi bảo trì hệ thống ở Osaka.
+ex: We need a vendor whose price is reasonable. | Chúng tôi cần nhà cung cấp có giá hợp lý.
+ex: The bug reported yesterday has been fixed. | Bug được báo hôm qua đã được sửa.
+ex: The team working on mobile needs one more tester. | Team làm mobile cần thêm 1 tester.
+ex: Documents written in Japanese are sent to the BrSE. | Tài liệu viết bằng tiếng Nhật được gửi cho BrSE.
+q: The developer ___ laptop was stolen needs a new one. | who | *whose | which | Sở hữu (laptop của anh ấy) → whose. | relative_whose
+q: We work with a client ___ office is in Tokyo. | who | *whose | which | Sở hữu → whose. | relative_whose
+q: The bug ___ yesterday is critical. | reporting | *reported | reports | Rút gọn bị động → V3. | relative_whose
+q: The team ___ on the API is in Da Nang. | worked | *working | works | Rút gọn chủ động → V-ing. | relative_whose
+q: "The report which was sent yesterday" = "The report ___ yesterday" | sending | *sent | send | Bị động → V3. | relative_whose
+q: "People who use the app" = "People ___ the app" | used | *using | use | Chủ động → V-ing. | relative_whose
+q: A stakeholder is a person ___ interests are affected by the project. | who | *whose | which | Sở hữu (interests của người đó) → whose. | relative_whose
+q: Features ___ in the last sprint are ready for UAT. | develop | *developed | developing | Rút gọn bị động → V3. | relative_whose
+q: Fill in: We chose the vendor ___ product was the cheapest. | =whose | Sở hữu → whose. | relative_whose
+q: Fill in: The tester ___ (check) this module is Lan. (rút gọn) | =checking | Chủ động → V-ing. | relative_whose
+a: The project ___ budget was cut is now delayed. | which | *whose | who | Sở hữu → whose. | relative_whose
+a: The data ___ from the old system has errors. | migrating | *migrated | migrates | Rút gọn bị động → V3. | relative_whose
+a: Developers ___ on legacy code need more time. | worked | *working | works | Chủ động → V-ing. | relative_whose
+a: I talked to the user ___ account was locked. | who | *whose | which | Sở hữu → whose. | relative_whose
+a: Fill in: Tickets ___ (create) after Friday will go to the next sprint. (rút gọn) | =created | Bị động → V3. | relative_whose
+write: Viết 3 câu: một câu với whose, một câu rút gọn V3, một câu rút gọn V-ing.
+v: maintain | bảo trì | We maintain the client's system.
+v: reasonable | hợp lý | We need a vendor whose price is reasonable.
+v: stakeholder | bên liên quan | A stakeholder's interests are affected by the project.
+v: legacy code | code cũ | Developers working on legacy code need more time.
+v: budget cut | cắt giảm ngân sách | The project whose budget was cut is delayed.
+
+@lesson P2-07a
+title: Động từ + to V: want, need, plan, decide
+formula: want / need / plan / decide / hope / agree / promise / try / expect + to V\nWe need to update the plan.
+theory:
+Một số động từ luôn đi với **to + V nguyên mẫu** phía sau:
+- **want** to, **need** to, **plan** to, **decide** to, **hope** to, **agree** to, **promise** to, **try** to, **expect** to, **forget** to, **would like** to
+*We **need to update** the plan. The client **decided to postpone** the release.*
+Lỗi hay gặp: bỏ "to" hoặc dùng V-ing: ~~We need update~~, ~~We plan releasing~~.
+**would like to** = muốn (lịch sự): *I **would like to** confirm the schedule.*
+ex: We need to update the plan. | Chúng ta cần cập nhật kế hoạch.
+ex: The client decided to postpone the release. | Khách hàng quyết định hoãn phát hành.
+ex: We plan to launch in Q3. | Chúng tôi dự định ra mắt quý 3.
+ex: I would like to confirm the schedule. | Tôi muốn xác nhận lịch trình.
+ex: The team agreed to work on Saturday. | Team đồng ý làm thứ Bảy.
+ex: Don't forget to update the ticket status. | Đừng quên cập nhật trạng thái ticket.
+q: We need ___ the server. | upgrade | *to upgrade | upgrading | need + to V. | to_v
+q: The client decided ___ the contract. | extending | *to extend | extend | decide + to V. | to_v
+q: I would like ___ our meeting time. | confirming | *to confirm | confirm | would like + to V. | to_v
+q: We plan ___ the beta version in May. | releasing | *to release | release | plan + to V. | to_v
+q: The vendor promised ___ the bug by Friday. | fixing | *to fix | fix | promise + to V. | to_v
+q: Choose the correct sentence. | We want finish early. | *We want to finish early. | We want finishing early. | want + to V. | to_v
+q: Don't forget ___ the minutes. | sending | *to send | send | forget + to V (đừng quên làm). | to_v
+q: The team agreed ___ the deadline. | extending | *to extend | extend | agree + to V. | to_v
+q: Fill in: We hope ___ ___ (finish) the migration this week. | =to finish | hope + to V. | to_v
+q: Fill in: The client expects ___ ___ (receive) the report every Monday. | =to receive | expect + to V. | to_v
+a: I'm trying ___ the root cause. | finding | *to find | find | try + to V (cố gắng). | to_v
+a: The PM decided ___ more testers. | hiring | *to hire | hire | decide + to V. | to_v
+a: We would like ___ you to the kick-off. | inviting | *to invite | invite | would like + to V. | to_v
+a: Choose the correct sentence. | They need checking the logs. | *They need to check the logs. | They need check the logs. | need + to V. | to_v
+a: Fill in: We plan ___ ___ (migrate) to PHP 8.4. | =to migrate | plan + to V. | to_v
+write: Viết 3 câu nói kế hoạch và nhu cầu của team (need to, plan to, would like to).
+v: confirm | xác nhận | I would like to confirm the schedule.
+v: promise | hứa | The vendor promised to fix the bug.
+v: expect | mong đợi | The client expects to receive the report.
+v: invite | mời | We would like to invite you to the kick-off.
+v: beta version | bản thử nghiệm | We plan to release the beta version.
+
+@lesson P2-07b
+title: Động từ + V-ing: suggest, avoid, finish
+formula: suggest / recommend / avoid / finish / consider / mind / keep / delay / postpone / enjoy + V-ing\nI suggest adding a buffer.
+theory:
+Một số động từ luôn đi với **V-ing** phía sau. Nhiều động từ trong nhóm này PM dùng để **đề xuất và đàm phán**:
+- **suggest / recommend** + V-ing: *I **suggest adding** a buffer.*
+- **avoid** + V-ing: *We should **avoid changing** the scope.*
+- **finish** + V-ing: *We **finished testing** yesterday.*
+- **consider** + V-ing: *We are **considering using** AWS.*
+- **mind** + V-ing (lịch sự): *Would you **mind sending** the file again?*
+- **keep, delay, postpone, enjoy** + V-ing
+Lỗi hay gặp: ~~I suggest to add~~ → *I suggest **adding**.*
+ex: I suggest adding a buffer to the plan. | Tôi đề xuất thêm buffer vào kế hoạch.
+ex: We should avoid changing the scope now. | Nên tránh thay đổi phạm vi lúc này.
+ex: We finished testing yesterday. | Hôm qua chúng tôi test xong.
+ex: We are considering using AWS. | Chúng tôi đang cân nhắc dùng AWS.
+ex: Would you mind sending the file again? | Phiền bạn gửi lại file được không?
+ex: The client keeps changing the requirements. | Khách hàng liên tục thay đổi yêu cầu.
+q: I suggest ___ a meeting with the client. | to have | *having | have | suggest + V-ing. | v_ing
+q: We should avoid ___ on Fridays. | to deploy | *deploying | deploy | avoid + V-ing. | v_ing
+q: The team finished ___ the test cases. | to write | *writing | write | finish + V-ing. | v_ing
+q: We are considering ___ a new tool. | to buy | *buying | buy | consider + V-ing. | v_ing
+q: Would you mind ___ the meeting to 3 PM? | to move | *moving | move | mind + V-ing. | v_ing
+q: Choose the correct sentence. | I recommend to use Redis. | *I recommend using Redis. | I recommend use Redis. | recommend + V-ing. | v_ing
+q: The client keeps ___ new features. | to add | *adding | add | keep + V-ing. | v_ing
+q: We need ___ the plan, and I suggest ___ two more days. | updating / to add | *to update / adding | update / add | need + to V; suggest + V-ing. | v_ing
+q: Fill in: We postponed ___ (release) the app. | =releasing | postpone + V-ing. | v_ing
+q: Fill in: I suggest ___ (split) the task into two. | =splitting | suggest + V-ing; split → splitting. | v_ing
+a: We finished ___ the data at 2 AM. | to migrate | *migrating | migrate | finish + V-ing. | v_ing
+a: Please avoid ___ personal email for work. | to use | *using | use | avoid + V-ing. | v_ing
+a: Would you mind ___ this document? | to check | *checking | check | mind + V-ing. | v_ing
+a: The vendor delayed ___ the hardware. | to deliver | *delivering | deliver | delay + V-ing. | v_ing
+a: Fill in: We are considering ___ (hire) a freelancer. | =hiring | consider + V-ing. | v_ing
+write: Viết 3 câu đề xuất với khách hàng dùng I suggest / I recommend / Would you mind + V-ing.
+v: suggest | đề xuất | I suggest adding a buffer.
+v: recommend | khuyến nghị | I recommend using Redis.
+v: consider | cân nhắc | We are considering using AWS.
+v: avoid | tránh | We should avoid changing the scope.
+v: freelancer | người làm tự do | We are considering hiring a freelancer.
+
+@lesson P2-07c
+title: Giới từ + V-ing
+formula: Giới từ (about, for, of, in, on, without, before, after, by) + V-ing\nThank you for sending the report.\nlook forward to + V-ing · be used to + V-ing
+theory:
+Sau **giới từ**, động từ luôn ở dạng **V-ing**:
+- *Thank you **for sending** the report.*
+- *We are interested **in using** your API.*
+- *Please read the spec **before starting** the task.*
+- *He left **without saying** goodbye.*
+- *We improved speed **by adding** a cache.*
+Hai cụm đặc biệt có **to** là giới từ (không phải to V):
+- **look forward to + V-ing**: *I look forward **to hearing** from you.* (câu kết email kinh điển)
+- **be used to + V-ing** (quen với): *The team is used **to working** with Japanese clients.*
+ex: Thank you for sending the report. | Cảm ơn bạn đã gửi báo cáo.
+ex: I look forward to hearing from you. | Mong sớm nhận phản hồi của bạn.
+ex: Please read the spec before starting the task. | Hãy đọc đặc tả trước khi làm task.
+ex: We improved the speed by adding a cache. | Chúng tôi tăng tốc độ bằng cách thêm cache.
+ex: The team is used to working with Japanese clients. | Team đã quen làm với khách Nhật.
+ex: We are interested in using your API. | Chúng tôi quan tâm đến việc dùng API của các bạn.
+q: Thank you for ___ the meeting. | join | *joining | to join | for + V-ing. | prep_ving
+q: I look forward to ___ from you. | hear | *hearing | heard | look forward to + V-ing. | prep_ving
+q: Please test it before ___ . | merge | *merging | to merge | before + V-ing. | prep_ving
+q: We reduced the cost by ___ open-source tools. | use | *using | to use | by + V-ing. | prep_ving
+q: The team is used to ___ overtime. | work | *working | worked | be used to + V-ing. | prep_ving
+q: Choose the correct sentence. | I look forward to meet you. | *I look forward to meeting you. | I look forward meet you. | look forward to + V-ing. | prep_ving
+q: He deployed the code without ___ it. | test | *testing | to test | without + V-ing. | prep_ving
+q: We are interested in ___ a long-term contract. | sign | *signing | to sign | in + V-ing. | prep_ving
+q: Fill in: Thank you for ___ (reply) so quickly. | =replying | for + V-ing. | prep_ving
+q: Fill in: After ___ (finish) the test, please update the ticket. | =finishing | after + V-ing. | prep_ving
+a: We are thinking about ___ the framework. | change | *changing | to change | about + V-ing. | prep_ving
+a: I look forward to ___ with you. | work | *working | worked | look forward to + V-ing. | prep_ving
+a: She is good at ___ problems. | solve | *solving | to solve | at + V-ing. | prep_ving
+a: We fixed the bug by ___ the library. | update | *updating | to update | by + V-ing. | prep_ving
+a: Fill in: Thank you for ___ (approve) the change request. | =approving | for + V-ing. | prep_ving
+write: Viết phần kết email 2–3 câu: cảm ơn (Thank you for + V-ing) và mong phản hồi (I look forward to + V-ing).
+v: look forward to | mong đợi | I look forward to hearing from you.
+v: be used to | quen với | The team is used to working with Japanese clients.
+v: interested in | quan tâm đến | We are interested in using your API.
+v: cache | bộ nhớ đệm | We improved the speed by adding a cache.
+v: long-term | dài hạn | We are interested in a long-term contract.
+
+@lesson P2-08a
+title: Từ nối chỉ nguyên nhân và kết quả: because / so
+formula: Kết quả + because + nguyên nhân\nNguyên nhân, so + kết quả\nbecause of + danh từ / V-ing
+theory:
+- **because** + mệnh đề **nguyên nhân**: *We were late **because** the API changed.*
+- **so** + mệnh đề **kết quả**: *The API changed, **so** we were late.*
+- **because of** + **danh từ**: *We were late **because of** the API change.*
+- **due to** (trang trọng, trong báo cáo) + danh từ: *The release was delayed **due to** a security issue.*
+Không dùng cả because và so trong cùng một câu: ~~Because the API changed, so we were late.~~ (lỗi do dịch "vì... nên...")
+ex: We were late because the API changed. | Chúng tôi trễ vì API thay đổi.
+ex: The API changed, so we were late. | API thay đổi nên chúng tôi trễ.
+ex: The release was delayed due to a security issue. | Phát hành bị trễ do vấn đề bảo mật.
+ex: We cancelled the meeting because of the typhoon. | Chúng tôi huỷ họp vì bão.
+ex: The test data is wrong, so we need to prepare it again. | Dữ liệu test sai nên cần chuẩn bị lại.
+q: We missed the deadline ___ the server crashed. | so | *because | because of | Theo sau là mệnh đề nguyên nhân → because. | linker_cause
+q: The server crashed, ___ we missed the deadline. | because | *so | due to | Theo sau là kết quả → so. | linker_cause
+q: The flight was cancelled ___ the bad weather. | because | *because of | so | Theo sau là danh từ → because of. | linker_cause
+q: Choose the correct sentence. | Because it rained, so we stayed home. | *Because it rained, we stayed home. | Because of it rained, we stayed home. | Không dùng because và so cùng câu. | linker_cause
+q: The release was delayed ___ a security issue. | because | *due to | so | Danh từ → due to (trang trọng). | linker_cause
+q: The client is busy, ___ the meeting is moved to Friday. | because | *so | because of | Kết quả → so. | linker_cause
+q: We need more time ___ the scope has increased. | so | *because | due to | Mệnh đề nguyên nhân → because. | linker_cause
+q: The project stopped ___ budget problems. | because | *because of | so | Danh từ → because of. | linker_cause
+q: Fill in: The test failed, ___ we didn't deploy. | =so | Kết quả → so. | linker_cause
+q: Fill in: We didn't deploy ___ the test failed. | =because | Nguyên nhân → because. | linker_cause
+a: I can't join ___ I have another meeting. | so | *because | because of | Nguyên nhân là mệnh đề → because. | linker_cause
+a: The API is slow, ___ we added a cache. | because | *so | due to | Kết quả → so. | linker_cause
+a: The office was closed ___ the holiday. | because | *because of | so | Danh từ → because of. | linker_cause
+a: The delivery was late ___ a shipping problem. | because | *due to | so | Danh từ, văn trang trọng → due to. | linker_cause
+a: Fill in: The client was unhappy ___ ___ the delay. | =because of | Danh từ → because of. | linker_cause
+write: Viết 3 câu giải thích nguyên nhân chậm tiến độ (because / so / due to).
+v: due to | do, bởi vì (trang trọng) | The release was delayed due to a security issue.
+v: typhoon | bão | We cancelled the meeting because of the typhoon.
+v: increase | tăng | The scope has increased.
+v: shipping | vận chuyển | The delivery was late due to a shipping problem.
+v: unhappy | không hài lòng | The client was unhappy because of the delay.
+
+@lesson P2-08b
+title: Từ nối chỉ sự tương phản: although / however / but
+formula: Although + mệnh đề, mệnh đề\nCâu 1. However, câu 2.\nmệnh đề, but mệnh đề\ndespite / in spite of + danh từ / V-ing
+theory:
+- **but**: nối hai ý trái ngược trong một câu: *The test passed, **but** performance is low.*
+- **although**: đứng đầu một mệnh đề: ***Although** the test passed, performance is low.*
+- **however**: bắt đầu **câu mới**, có dấu phẩy sau: *The test passed. **However**, performance is low.*
+- **despite / in spite of** + **danh từ / V-ing**: ***Despite** the delay, the client was happy.*
+Lỗi do dịch "tuy... nhưng...": ~~Although it was hard, but we finished.~~ → bỏ but.
+ex: The test passed, but the performance is low. | Test pass nhưng hiệu năng thấp.
+ex: Although the test passed, the performance is low. | Mặc dù test pass, hiệu năng vẫn thấp.
+ex: We finished on time. However, there are still minor bugs. | Chúng tôi xong đúng hạn. Tuy nhiên vẫn còn bug nhỏ.
+ex: Despite the delay, the client was happy. | Dù trễ, khách hàng vẫn hài lòng.
+ex: In spite of working overtime, we missed the deadline. | Dù làm thêm giờ, chúng tôi vẫn trễ.
+q: ___ the task was difficult, we finished it. | However | *Although | Despite | Mệnh đề phía sau → Although. | linker_contrast
+q: The design is nice. ___ , it is hard to use. | Although | *However | Despite | Câu mới, có dấu phẩy → However. | linker_contrast
+q: ___ the bad weather, everyone came to the workshop. | Although | *Despite | However | Danh từ → Despite. | linker_contrast
+q: Choose the correct sentence. | Although it was late, but we deployed. | *Although it was late, we deployed. | Despite it was late, we deployed. | Không dùng although và but cùng câu. | linker_contrast
+q: We tested it carefully, ___ the client found a bug. | although | *but | despite | Nối trong một câu → but. | linker_contrast
+q: In spite of ___ hard, we couldn't finish. | work | *working | worked | in spite of + V-ing. | linker_contrast
+q: The budget is small. ___ , we will deliver all features. | Although | *However | Despite of | However + dấu phẩy, câu mới. | linker_contrast
+q: ___ the server is old, it is still stable. | Despite | *Although | However | Mệnh đề → Although. | linker_contrast
+q: Fill in: ___ the problems, the project was successful. (danh từ) | =Despite / In spite of | Danh từ → Despite. | linker_contrast
+q: Fill in: The plan looks good. ___ , we need to check the cost. (câu mới) | =However | Câu mới → However. | linker_contrast
+a: ___ we had a small team, we finished on time. | However | *Although | Despite | Mệnh đề → Although. | linker_contrast
+a: The app is fast. ___ , the UI needs improvement. | Although | *However | Despite | Câu mới → However. | linker_contrast
+a: ___ the delay, the client signed a new contract. | Although | *Despite | However | Danh từ → Despite. | linker_contrast
+a: The feature is ready, ___ we haven't tested it on iOS. | although | *but | despite | Nối trong câu → but. | linker_contrast
+a: Fill in: ___ he is new, he learns very fast. | =Although / Though | Mệnh đề → Although. | linker_contrast
+write: Viết 3 câu báo cáo có cả tin tốt và tin chưa tốt (although / however / despite).
+v: minor | nhỏ, không đáng kể | There are still minor bugs.
+v: difficult | khó | The task was difficult.
+v: improvement | cải thiện | The UI needs improvement.
+v: despite | mặc dù | Despite the delay, the client was happy.
+v: stable | ổn định | The server is still stable.
+
+@lesson P2-08c
+title: Từ nối bổ sung và kết luận: therefore / in addition
+formula: Bổ sung: In addition, / Also, / Moreover, + câu\nKết luận: Therefore, / As a result, / Thus, + câu\nTóm lại: In summary, / Overall,
+theory:
+Các từ nối trang trọng giúp email và báo cáo **mạch lạc, chuyên nghiệp**. Đặt ở **đầu câu**, có **dấu phẩy** sau.
+- **Bổ sung thông tin**: **In addition**, **Also**, **Moreover**: *We fixed 10 bugs. **In addition**, we improved the speed.*
+- **Kết quả / kết luận**: **Therefore**, **As a result**: *The API was delayed. **Therefore**, we need two more days.*
+- **Tóm tắt**: **In summary**, **Overall**: ***Overall**, the project is on track.*
+**therefore** là câu mới (khác **so** dùng trong cùng câu).
+ex: We fixed ten bugs. In addition, we improved the speed. | Chúng tôi sửa 10 bug. Ngoài ra còn cải thiện tốc độ.
+ex: The API was delayed. Therefore, we need two more days. | API bị trễ. Vì vậy chúng tôi cần thêm 2 ngày.
+ex: The server crashed. As a result, users couldn't log in. | Server sập. Kết quả là người dùng không đăng nhập được.
+ex: Overall, the project is on track. | Nhìn chung dự án đúng tiến độ.
+ex: In summary, we need your approval by Friday. | Tóm lại, chúng tôi cần bạn duyệt trước thứ Sáu.
+q: The test failed. ___ , we postponed the release. | In addition | *Therefore | However | Kết quả → Therefore. | linker_add_result
+q: We finished the login page. ___ , we started the profile page. | Therefore | *In addition | However | Bổ sung → In addition. | linker_add_result
+q: ___ , the sprint was successful. (tóm lại) | Moreover | *Overall | Therefore | Tóm lại → Overall. | linker_add_result
+q: The server crashed. ___ , 200 orders were lost. | In addition | *As a result | Although | Kết quả → As a result. | linker_add_result
+q: Which is correct punctuation? | We were late therefore we apologize. | *We were late. Therefore, we apologize. | We were late, therefore we apologize. | Therefore: câu mới + dấu phẩy. | linker_add_result
+q: The price is low. ___ , the support is excellent. | Therefore | *Moreover | As a result | Bổ sung → Moreover. | linker_add_result
+q: ___ , we need the test data by Monday. (tóm lại) | In addition | *In summary | However | Tóm tắt → In summary. | linker_add_result
+q: The scope increased. ___ , the cost will increase. | In addition | *Therefore | Overall | Kết quả → Therefore. | linker_add_result
+q: Fill in: We updated the UI. ___ ___ , we fixed five bugs. (ngoài ra) | =In addition | Bổ sung → In addition. | linker_add_result
+q: Fill in: The license expired. ___ , the system stopped. (vì vậy) | =Therefore / As a result | Kết quả → Therefore. | linker_add_result
+a: The data was wrong. ___ , the report was wrong. | In addition | *As a result | However | Kết quả → As a result. | linker_add_result
+a: We delivered on time. ___ , we stayed under budget. | Therefore | *In addition | However | Bổ sung → In addition. | linker_add_result
+a: ___ , the team did a great job this quarter. | Moreover | *Overall | Therefore | Tổng kết → Overall. | linker_add_result
+a: The client approved the design. ___ , we can start coding. | Moreover | *Therefore | Overall | Kết quả → Therefore. | linker_add_result
+a: Fill in: The new tool is cheaper. ___ , it is easier to use. (hơn nữa) | =Moreover / In addition / Also | Bổ sung → Moreover. | linker_add_result
+write: Viết đoạn tổng kết sprint 4 câu dùng In addition, Therefore, Overall.
+v: on track | đúng tiến độ | Overall, the project is on track.
+v: as a result | kết quả là | As a result, users couldn't log in.
+v: under budget | dưới ngân sách | We stayed under budget.
+v: in summary | tóm lại | In summary, we need your approval.
+v: apologize | xin lỗi | We apologize for the delay.

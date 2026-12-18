@@ -1,0 +1,253 @@
+{
+ "id": "P1-07a",
+ "phase": "P1",
+ "topic": "P1-07",
+ "title": "Giới từ thời gian in / on / at",
+ "type": "lesson",
+ "theory_md": "## 1. Giới từ chỉ thời gian là gì?\nGiới từ (preposition) là từ nhỏ đứng **trước** danh từ để chỉ thời gian, nơi chốn, hướng... Với thời gian, có **3 giới từ cơ bản**: **at, on, in**. Tiếng Việt chỉ dùng \"vào/lúc\", còn tiếng Anh phải chọn đúng từ theo **độ dài** của khoảng thời gian.\n\n## 2. Quy tắc \"cái phễu\": at → on → in\n| Giới từ | Dùng cho | Ví dụ |\n|---|---|---|\n| **at** | Thời điểm chính xác (giờ, khoảnh khắc) | at 10 AM, at 9:30, at noon, at midnight, at the end of the sprint |\n| **on** | Ngày cụ thể, thứ trong tuần, ngày tháng | on Monday, on May 5th, on Friday morning, on the release day |\n| **in** | Khoảng thời gian dài: tháng, quý, năm, mùa, buổi | in May, in Q3, in 2027, in the morning, in two weeks |\n\nNhớ: **at** nhỏ nhất (một điểm), **on** vừa (một ngày), **in** lớn nhất (tháng, quý, năm).\n\n## 3. Các trường hợp đặc biệt\n- **in the morning / in the afternoon / in the evening**, nhưng **at night**.\n- **on Monday morning**: khi có thứ cụ thể thì dùng **on** (không dùng in).\n- **at the weekend** (Anh) = **on the weekend** (Mỹ). Cả hai đều đúng.\n- Không dùng giới từ trước **this, next, last, every, tomorrow, yesterday, today**: *We meet **next Monday**.* (không nói ~~on next Monday~~)\n- **in + khoảng thời gian** = \"sau bao lâu nữa\": *The demo starts **in** 10 minutes.* (10 phút nữa)\n\n## 4. Lỗi hay gặp của người Việt\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| in Monday | **on** Monday | Thứ trong tuần dùng on. |\n| on 10 AM | **at** 10 AM | Giờ chính xác dùng at. |\n| at Q3 | **in** Q3 | Quý là khoảng dài, dùng in. |\n| on next Friday | next Friday | Có next thì bỏ giới từ. |\n| in Friday morning | **on** Friday morning | Có thứ cụ thể thì dùng on. |\n\n## 5. Cách chọn nhanh\n1. Có **giờ** (10 AM, 3:30) → **at**.\n2. Có **thứ** hoặc **ngày tháng cụ thể** → **on**.\n3. Có **tháng, quý, năm, buổi** → **in**.\n4. Có **next / last / this / every** → **không dùng** giới từ.\n\n> Mẹo: khi viết lịch họp cho khách hàng Nhật hoặc quốc tế, luôn ghi kèm múi giờ: *at 10 AM (JST)*, *at 9 AM (ICT)* để tránh nhầm.\n\n## 6. Áp dụng trong công việc PM\n- Mời họp: *The weekly meeting is **on Monday at 10 AM**.*\n- Kế hoạch dài hạn: *We will release version 2.0 **in Q3**.*\n- Nhắc deadline: *The UAT starts **on May 5th**.*\n- Thông báo: *The server will be down **at midnight on Saturday**.*\n",
+ "formula": "at + giờ: at 10 AM, at noon\non + ngày / thứ / ngày tháng: on Monday, on March 5\nin + tháng / năm / quý / buổi: in May, in 2026, in Q3, in the morning",
+ "examples": [
+  {
+   "en": "The daily meeting is at 9 AM.",
+   "vi": "Họp hằng ngày lúc 9 giờ."
+  },
+  {
+   "en": "We release on Friday.",
+   "vi": "Chúng tôi phát hành vào thứ Sáu."
+  },
+  {
+   "en": "The project starts in April.",
+   "vi": "Dự án bắt đầu vào tháng Tư."
+  },
+  {
+   "en": "We plan the go-live in Q3.",
+   "vi": "Chúng tôi dự kiến go-live trong quý 3."
+  },
+  {
+   "en": "The deadline is on March 31.",
+   "vi": "Deadline là ngày 31 tháng 3."
+  },
+  {
+   "en": "We will finish in two weeks.",
+   "vi": "Chúng tôi sẽ xong sau 2 tuần nữa."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The meeting starts ___ 10 AM.",
+   "explain_vi": "Giờ cụ thể → at.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 1,
+   "id": "P1-07a-q1"
+  },
+  {
+   "question": "We deploy ___ Thursday.",
+   "explain_vi": "Thứ trong tuần → on.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 1,
+   "id": "P1-07a-q2"
+  },
+  {
+   "question": "The contract ends ___ December.",
+   "explain_vi": "Tháng → in.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 0,
+   "id": "P1-07a-q3"
+  },
+  {
+   "question": "The go-live is ___ Q2 2027.",
+   "explain_vi": "Quý → in.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 2,
+   "id": "P1-07a-q4"
+  },
+  {
+   "question": "The demo is ___ March 15.",
+   "explain_vi": "Ngày tháng cụ thể → on.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 2,
+   "id": "P1-07a-q5"
+  },
+  {
+   "question": "We have a review ___ the end of each sprint.",
+   "explain_vi": "at the end of → cố định.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "id": "P1-07a-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không dùng giới từ trước next.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "We meet in next Monday.",
+    "We meet next Monday.",
+    "We meet on next Monday."
+   ],
+   "answer": 1,
+   "id": "P1-07a-q7"
+  },
+  {
+   "question": "I check emails ___ the morning.",
+   "explain_vi": "in the morning.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 0,
+   "id": "P1-07a-q8"
+  },
+  {
+   "question": "Fill in: The client replies ___ Friday afternoon.",
+   "explain_vi": "Ngày cụ thể (Friday afternoon) → on.",
+   "errorType": "prep_time",
+   "kind": "fill_blank",
+   "answers": [
+    "on"
+   ],
+   "id": "P1-07a-q9"
+  },
+  {
+   "question": "Fill in: We started this project ___ 2025.",
+   "explain_vi": "Năm → in.",
+   "errorType": "prep_time",
+   "kind": "fill_blank",
+   "answers": [
+    "in"
+   ],
+   "id": "P1-07a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "Lunch is ___ noon.",
+   "explain_vi": "at noon.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": 0,
+   "id": "P1-07a-a1"
+  },
+  {
+   "question": "The kick-off is ___ June.",
+   "explain_vi": "Tháng → in.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": 2,
+   "id": "P1-07a-a2"
+  },
+  {
+   "question": "The server restarts ___ midnight.",
+   "explain_vi": "at midnight.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 1,
+   "id": "P1-07a-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không dùng giới từ trước tomorrow.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "See you on tomorrow.",
+    "See you tomorrow.",
+    "See you in tomorrow."
+   ],
+   "answer": 1,
+   "id": "P1-07a-a4"
+  },
+  {
+   "question": "Fill in: The release is ___ April 10.",
+   "explain_vi": "Ngày cụ thể → on.",
+   "errorType": "prep_time",
+   "kind": "fill_blank",
+   "answers": [
+    "on"
+   ],
+   "id": "P1-07a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết lịch tuần này của dự án bằng 4 câu có in/on/at.",
+ "vocab": [
+  {
+   "en": "go-live",
+   "vi": "chính thức vận hành",
+   "example": "We plan the go-live in Q3."
+  },
+  {
+   "en": "contract",
+   "vi": "hợp đồng",
+   "example": "The contract ends in December."
+  },
+  {
+   "en": "restart",
+   "vi": "khởi động lại",
+   "example": "The server restarts at midnight."
+  },
+  {
+   "en": "noon",
+   "vi": "buổi trưa (12 giờ)",
+   "example": "Lunch is at noon."
+  },
+  {
+   "en": "end of the sprint",
+   "vi": "cuối sprint",
+   "example": "We have a review at the end of the sprint."
+  }
+ ]
+}

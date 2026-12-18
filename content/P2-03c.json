@@ -1,0 +1,249 @@
+{
+ "id": "P2-03c",
+ "phase": "P2",
+ "topic": "P2-03",
+ "title": "Nói về rủi ro bằng câu điều kiện loại 1",
+ "type": "lesson",
+ "theory_md": "## 1. Câu điều kiện loại 1 trong quản lý rủi ro\nTrong PMP và thực tế, một rủi ro (risk) được mô tả rõ nhất theo dạng **nguyên nhân → tác động**. Câu điều kiện loại 1 chính là công cụ để viết điều này.\n*If the vendor **delays** the API, the integration test **will be** postponed by one week.*\n\n## 2. Cấu trúc viết rủi ro chuẩn\n| Phần | Cấu trúc | Ví dụ |\n|---|---|---|\n| Risk (nguyên nhân + tác động) | If + S + V (hiện tại đơn), S + will/may/might + V | If the key developer leaves, the project may be delayed. |\n| Probability | The probability is high / medium / low. | The probability is medium. |\n| Impact | The impact is high / medium / low. | The impact is high. |\n| Mitigation (giảm thiểu) | To reduce this risk, we will + V | To reduce this risk, we will document the code. |\n| Contingency (dự phòng) | If it happens, we will + V | If it happens, we will move Lan to this module. |\n\n## 3. Chọn will, may hay might\n| Từ | Mức độ chắc chắn | Khi nào dùng |\n|---|---|---|\n| will | Gần như chắc chắn | Tác động rõ ràng, trực tiếp |\n| may | Có khả năng | Tác động có thể xảy ra |\n| might | Khả năng thấp hơn | Tác động gián tiếp |\n\n## 4. Từ vựng rủi ro hay dùng\n**risk, issue** (vấn đề đã xảy ra), **impact, probability, mitigation, contingency plan, dependency, delay, bottleneck, escalate**.\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| If the vendor will delay, ... | If the vendor **delays**, ... | Vế If dùng hiện tại đơn. |\n| If the server is down, we delay. | If the server is down, we **will** delay the release. | Vế kết quả cần will/may. |\n| The risk is the API. | The risk is that the API **may be** late. | Mô tả rủi ro phải có tác động. |\n\n> Mẹo: phân biệt **risk** (chưa xảy ra, dùng If... will) và **issue** (đã xảy ra, dùng hiện tại hoàn thành: *The API **has been** delayed.*).\n\n## 6. Áp dụng: mục rủi ro trong báo cáo\n*Risk 1: **If** the client **doesn't confirm** the requirements by June 10, the development **will start** late. The probability is medium and the impact is high. To reduce this risk, we **will send** a reminder every two days.*\n",
+ "formula": "Risk: If + nguyên nhân (hiện tại đơn), + tác động (will / may / might + V)\nMitigation: To reduce this risk, we will + V",
+ "examples": [
+  {
+   "en": "If the client delays the feedback, the go-live will slip by two weeks.",
+   "vi": "Nếu khách chậm phản hồi, go-live trễ 2 tuần."
+  },
+  {
+   "en": "If the key developer leaves, we may lose knowledge of the module.",
+   "vi": "Nếu dev chính nghỉ, có thể mất kiến thức về module."
+  },
+  {
+   "en": "If the third-party API changes, we might need extra effort.",
+   "vi": "Nếu API bên thứ 3 đổi, có thể cần thêm công."
+  },
+  {
+   "en": "To reduce this risk, we will send a reminder every Monday.",
+   "vi": "Để giảm rủi ro này, chúng tôi sẽ nhắc mỗi thứ Hai."
+  },
+  {
+   "en": "If the risk happens, we will use the buffer of five days.",
+   "vi": "Nếu rủi ro xảy ra, chúng tôi dùng 5 ngày dự phòng."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "If the vendor ___ the hardware late, the project will slip.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "delivered",
+    "will deliver",
+    "delivers"
+   ],
+   "answer": 2,
+   "id": "P2-03c-q1"
+  },
+  {
+   "question": "If the key developer leaves, we ___ lose important knowledge. (có thể)",
+   "explain_vi": "Có thể → may.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will must",
+    "may",
+    "are"
+   ],
+   "answer": 1,
+   "id": "P2-03c-q2"
+  },
+  {
+   "question": "Which word shows the result is less certain?",
+   "explain_vi": "might = có thể, ít chắc chắn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "might",
+    "must"
+   ],
+   "answer": 1,
+   "id": "P2-03c-q3"
+  },
+  {
+   "question": "\"If the client changes the scope, the cost ___ .\"",
+   "explain_vi": "Kết quả → will + V.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will increase",
+    "increased",
+    "increase"
+   ],
+   "answer": 0,
+   "id": "P2-03c-q4"
+  },
+  {
+   "question": "\"___ reduce this risk, we will hold weekly reviews.\"",
+   "explain_vi": "Mục đích → To + V.",
+   "errorType": "vocab_pm",
+   "kind": "single_choice",
+   "options": [
+    "For",
+    "To",
+    "By"
+   ],
+   "answer": 1,
+   "id": "P2-03c-q5"
+  },
+  {
+   "question": "If the test environment ___ ready by Monday, we will start testing.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "will be",
+    "was"
+   ],
+   "answer": 0,
+   "id": "P2-03c-q6"
+  },
+  {
+   "question": "If we ___ the requirement early, we will avoid rework.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "clarified",
+    "clarify",
+    "will clarify"
+   ],
+   "answer": 1,
+   "id": "P2-03c-q7"
+  },
+  {
+   "question": "\"If the risk happens, we ___ the buffer.\"",
+   "explain_vi": "will + V.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "use will",
+    "used",
+    "will use"
+   ],
+   "answer": 2,
+   "id": "P2-03c-q8"
+  },
+  {
+   "question": "Fill in: If the API documentation ___ (be) wrong, the integration will take longer.",
+   "explain_vi": "Mệnh đề If, số ít → is.",
+   "errorType": "cond1",
+   "kind": "fill_blank",
+   "answers": [
+    "is"
+   ],
+   "id": "P2-03c-q9"
+  },
+  {
+   "question": "Fill in: If the server load increases, the response time ___ (might / go up).",
+   "explain_vi": "might + V nguyên mẫu.",
+   "errorType": "cond1",
+   "kind": "fill_blank",
+   "answers": [
+    "might go up"
+   ],
+   "id": "P2-03c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "If the client ___ the test data, we can't start UAT.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn (phủ định).",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "won't provide",
+    "doesn't provide",
+    "didn't provide"
+   ],
+   "answer": 1,
+   "id": "P2-03c-a1"
+  },
+  {
+   "question": "If two people get sick, the sprint ___ fail. (có thể)",
+   "explain_vi": "Có thể → might.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "might",
+    "will must",
+    "is"
+   ],
+   "answer": 0,
+   "id": "P2-03c-a2"
+  },
+  {
+   "question": "If the license ___ , the system will stop.",
+   "explain_vi": "Mệnh đề If → hiện tại đơn.",
+   "errorType": "cond1",
+   "kind": "single_choice",
+   "options": [
+    "will expire",
+    "expires",
+    "expired"
+   ],
+   "answer": 1,
+   "id": "P2-03c-a3"
+  },
+  {
+   "question": "\"To ___ this risk, we will train a backup developer.\"",
+   "explain_vi": "To + V nguyên mẫu.",
+   "errorType": "vocab_pm",
+   "kind": "single_choice",
+   "options": [
+    "reduce",
+    "reducing",
+    "reduces"
+   ],
+   "answer": 0,
+   "id": "P2-03c-a4"
+  },
+  {
+   "question": "Fill in: If the scope ___ (grow), we will need a change request.",
+   "explain_vi": "Số ít → grows.",
+   "errorType": "cond1",
+   "kind": "fill_blank",
+   "answers": [
+    "grows"
+   ],
+   "id": "P2-03c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 2 rủi ro thật của dự án bạn theo mẫu: If ..., ... will/may ... . To reduce this risk, we will ... .",
+ "vocab": [
+  {
+   "en": "risk register",
+   "vi": "danh sách rủi ro",
+   "example": "We add this risk to the risk register."
+  },
+  {
+   "en": "slip",
+   "vi": "trễ (tiến độ)",
+   "example": "The go-live will slip by two weeks."
+  },
+  {
+   "en": "rework",
+   "vi": "làm lại",
+   "example": "We will avoid rework."
+  },
+  {
+   "en": "vendor",
+   "vi": "nhà cung cấp",
+   "example": "The vendor delivers the hardware late."
+  },
+  {
+   "en": "expire",
+   "vi": "hết hạn",
+   "example": "If the license expires, the system will stop."
+  }
+ ]
+}

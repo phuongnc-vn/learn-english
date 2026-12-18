@@ -1,0 +1,249 @@
+{
+ "id": "P2-03b",
+ "phase": "P2",
+ "topic": "P2-03",
+ "title": "unless và as long as",
+ "type": "lesson",
+ "theory_md": "## 1. unless và as long as\n- **unless** = **if ... not** (trừ khi, nếu không).\n- **as long as** = **miễn là**, với điều kiện là.\nCả hai đều theo quy tắc của câu điều kiện loại 1: vế điều kiện dùng **hiện tại đơn**.\n\n## 2. Cấu trúc unless\n| Câu với if not | Câu với unless |\n|---|---|\n| If we **don't get** the data today, we will miss the deadline. | **Unless** we **get** the data today, we will miss the deadline. |\n| We can't start if the client **doesn't approve**. | We can't start **unless** the client **approves**. |\n\nQuan trọng: sau **unless** dùng câu **khẳng định** (vì unless đã mang nghĩa phủ định).\n\n## 3. Cấu trúc as long as\n*We **will** finish on time **as long as** the requirements **don't change**.*\n*You can work from home **as long as** you **attend** the daily meeting.*\n\n## 4. Bảng so sánh\n| Từ | Nghĩa | Sắc thái |\n|---|---|---|\n| if | nếu | Trung lập |\n| unless | trừ khi, nếu không | Nhấn mạnh điều kiện bắt buộc |\n| as long as | miễn là | Đặt điều kiện, thể hiện sự đồng ý có điều kiện |\n| provided that | với điều kiện là | Trang trọng, dùng trong hợp đồng |\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Unless we don't get the data, ... | Unless we **get** the data, ... | Không phủ định hai lần. |\n| Unless the client will approve, ... | Unless the client **approves**, ... | Vế điều kiện dùng hiện tại đơn. |\n| As long as you will attend, ... | As long as you **attend**, ... | Không dùng will. |\n\n> Mẹo: khi đàm phán phạm vi với khách hàng, \"**as long as**\" giúp bạn đồng ý nhưng vẫn giữ điều kiện: *We can add this feature **as long as** we can move the deadline by one week.*\n\n## 6. Áp dụng trong công việc PM\n- Nhấn mạnh phụ thuộc: *We cannot start UAT **unless** the staging server **is** ready.*\n- Cam kết có điều kiện: *We will meet the deadline **as long as** the scope **stays** the same.*\n",
+ "formula": "unless = if ... not: Unless + S + V (khẳng định), S + will + V\nWe will miss the deadline unless we get the data today.\nas long as = miễn là",
+ "examples": [
+  {
+   "en": "We will miss the deadline unless we get the data today.",
+   "vi": "Sẽ trễ deadline trừ khi hôm nay có dữ liệu."
+  },
+  {
+   "en": "Unless the client confirms, we can't start.",
+   "vi": "Trừ khi khách xác nhận, chúng tôi không bắt đầu được."
+  },
+  {
+   "en": "We can deliver on time as long as the scope doesn't change.",
+   "vi": "Có thể bàn giao đúng hạn miễn là phạm vi không đổi."
+  },
+  {
+   "en": "Don't deploy unless all tests pass.",
+   "vi": "Đừng deploy trừ khi mọi test đều pass."
+  },
+  {
+   "en": "The server will stop unless we add more memory.",
+   "vi": "Server sẽ dừng trừ khi thêm RAM."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We can't start ___ the client signs the contract.",
+   "explain_vi": "Trừ khi → unless.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "if",
+    "unless",
+    "as long"
+   ],
+   "answer": 1,
+   "id": "P2-03b-q1"
+  },
+  {
+   "question": "Unless we ___ more people, we will be late.",
+   "explain_vi": "Sau unless dùng khẳng định, hiện tại đơn.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "will get",
+    "get",
+    "don't get"
+   ],
+   "answer": 1,
+   "id": "P2-03b-q2"
+  },
+  {
+   "question": "\"Unless you hurry\" means:",
+   "explain_vi": "unless = if not.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "If you hurry",
+    "As long as you hurry",
+    "If you don't hurry"
+   ],
+   "answer": 2,
+   "id": "P2-03b-q3"
+  },
+  {
+   "question": "Don't merge ___ the reviewer approves.",
+   "explain_vi": "Đừng merge trừ khi được duyệt → unless.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "if",
+    "unless",
+    "so"
+   ],
+   "answer": 1,
+   "id": "P2-03b-q4"
+  },
+  {
+   "question": "We will finish on time ___ the requirements don't change.",
+   "explain_vi": "Miễn là không đổi → as long as.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "unless",
+    "as long as",
+    "because"
+   ],
+   "answer": 1,
+   "id": "P2-03b-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "unless + khẳng định, hiện tại đơn.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "Unless the tests will pass, we won't deploy.",
+    "Unless the tests don't pass, we won't deploy.",
+    "Unless the tests pass, we won't deploy."
+   ],
+   "answer": 2,
+   "id": "P2-03b-q6"
+  },
+  {
+   "question": "The app will crash ___ we fix the memory leak.",
+   "explain_vi": "Sẽ crash trừ khi sửa → unless.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "unless",
+    "as long as",
+    "if"
+   ],
+   "answer": 0,
+   "id": "P2-03b-q7"
+  },
+  {
+   "question": "If we don't get approval, we can't continue. = ___ we get approval, we can't continue.",
+   "explain_vi": "if ... not = unless.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "Unless",
+    "As long as",
+    "If"
+   ],
+   "answer": 0,
+   "id": "P2-03b-q8"
+  },
+  {
+   "question": "Fill in: We won't release ___ all critical bugs are fixed. (trừ khi)",
+   "explain_vi": "Trừ khi → unless.",
+   "errorType": "unless",
+   "kind": "fill_blank",
+   "answers": [
+    "unless"
+   ],
+   "id": "P2-03b-q9"
+  },
+  {
+   "question": "Fill in: Unless the client ___ (reply) today, we will postpone the meeting.",
+   "explain_vi": "unless + hiện tại đơn khẳng định.",
+   "errorType": "unless",
+   "kind": "fill_blank",
+   "answers": [
+    "replies"
+   ],
+   "id": "P2-03b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "___ we test it, we can't be sure.",
+   "explain_vi": "Trừ khi test → Unless.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "As long as",
+    "If",
+    "Unless"
+   ],
+   "answer": 2,
+   "id": "P2-03b-a1"
+  },
+  {
+   "question": "Unless the budget ___ , we can't hire more people.",
+   "explain_vi": "unless + khẳng định.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "will increase",
+    "increases",
+    "doesn't increase"
+   ],
+   "answer": 1,
+   "id": "P2-03b-a2"
+  },
+  {
+   "question": "You can work from home ___ you join the daily meeting.",
+   "explain_vi": "Miễn là → as long as.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "as long as",
+    "because",
+    "unless"
+   ],
+   "answer": 0,
+   "id": "P2-03b-a3"
+  },
+  {
+   "question": "\"We'll be late unless we start now\" = We'll be late ___ .",
+   "explain_vi": "unless = if not.",
+   "errorType": "unless",
+   "kind": "single_choice",
+   "options": [
+    "as long as we start now",
+    "if we don't start now",
+    "if we start now"
+   ],
+   "answer": 1,
+   "id": "P2-03b-a4"
+  },
+  {
+   "question": "Fill in: Don't send the invoice ___ the client accepts the delivery.",
+   "explain_vi": "Đừng ... trừ khi → unless.",
+   "errorType": "unless",
+   "kind": "fill_blank",
+   "answers": [
+    "unless"
+   ],
+   "id": "P2-03b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu nêu điều kiện tiên quyết với khách hàng (unless / as long as).",
+ "vocab": [
+  {
+   "en": "confirm",
+   "vi": "xác nhận",
+   "example": "Unless the client confirms, we can't start."
+  },
+  {
+   "en": "memory leak",
+   "vi": "rò rỉ bộ nhớ",
+   "example": "We must fix the memory leak."
+  },
+  {
+   "en": "hurry",
+   "vi": "vội, nhanh lên",
+   "example": "We'll be late unless we hurry."
+  },
+  {
+   "en": "delivery",
+   "vi": "sự bàn giao",
+   "example": "The client accepts the delivery."
+  },
+  {
+   "en": "reviewer",
+   "vi": "người review",
+   "example": "Don't merge unless the reviewer approves."
+  }
+ ]
+}

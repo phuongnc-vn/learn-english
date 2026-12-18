@@ -1,0 +1,253 @@
+{
+ "id": "P1-03c",
+ "phase": "P1",
+ "topic": "P1-03",
+ "title": "Luyện tổng hợp: mô tả quy trình làm việc của team",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu bài học\nBài này không có ngữ pháp mới. Bạn sẽ **ghép** những gì đã học (to be, danh từ số nhiều, mạo từ, hiện tại đơn, trạng từ tần suất) để **mô tả quy trình làm việc** của team bằng tiếng Anh. Đây là kỹ năng dùng ngay khi giới thiệu team với khách hàng mới.\n\n## 2. Bố cục một đoạn mô tả quy trình\n| Phần | Nội dung | Mẫu câu |\n|---|---|---|\n| Mở đầu | Team là ai, làm theo mô hình gì | Our team **has** 8 members. We **work** in two-week sprints. |\n| Các bước | Mỗi câu một bước, theo thứ tự | **First**, ... **Then**, ... **After that**, ... |\n| Ai làm gì | Rõ vai trò | The BrSE **translates** ... The tester **checks** ... |\n| Tần suất | Khi nào, bao lâu một lần | ... **every Friday**. We **usually** ... |\n| Kết | Bước cuối | **Finally**, we **have** a retrospective. |\n\n## 3. Từ nối chỉ trình tự\n| Từ nối | Nghĩa | Ghi chú |\n|---|---|---|\n| First / First of all | Đầu tiên | Đứng đầu câu, có dấu phẩy |\n| Then / Next | Sau đó / Tiếp theo | Then thường không cần dấu phẩy |\n| After that | Sau đó | Có dấu phẩy |\n| Before + V-ing / N | Trước khi | Before release, ... |\n| Finally / Lastly | Cuối cùng | Có dấu phẩy |\n\n## 4. Danh sách kiểm tra trước khi viết xong\n1. Mỗi câu có **chủ ngữ** và **động từ** chưa?\n2. Chủ ngữ số ít (the team, the PM, the client) → động từ có **-s** chưa?\n3. Câu có tính từ (ready, busy, responsible) → có **to be** chưa?\n4. Danh từ đếm được số ít → có **a/an/the** chưa?\n5. Trạng từ tần suất đứng **trước động từ thường**, **sau to be** chưa?\n\n## 5. Đoạn mẫu phân tích\n*Our team **works** in two-week sprints. **First**, the PM and the team **hold** a sprint planning. **Then** the developers **write** code, and the tester **checks** each ticket on **the** staging server. The BrSE **usually sends** a report to **the** client every Friday. **Finally**, we **have** a retrospective.*\n- works, checks, sends: chủ ngữ số ít → có -s.\n- hold, write, have: chủ ngữ số nhiều/we → không -s.\n- the staging server, the client: đã xác định → the.\n\n## 6. Từ vựng quy trình nên nhớ\n| Từ | Nghĩa |\n|---|---|\n| sprint planning | họp lập kế hoạch sprint |\n| daily meeting / stand-up | họp hằng ngày |\n| code review | review mã nguồn |\n| staging / production | môi trường staging / môi trường thật |\n| release | phát hành |\n| retrospective | họp nhìn lại để cải tiến |\n",
+ "formula": "Ai + làm gì (V / V-s) + khi nào / bao lâu một lần\nThe team holds a sprint planning every two weeks.",
+ "examples": [
+  {
+   "en": "Our team works in two-week sprints.",
+   "vi": "Team làm việc theo sprint 2 tuần."
+  },
+  {
+   "en": "First, we hold a sprint planning.",
+   "vi": "Đầu tiên, chúng tôi họp lập kế hoạch sprint."
+  },
+  {
+   "en": "Then the developers write code.",
+   "vi": "Sau đó lập trình viên viết code."
+  },
+  {
+   "en": "The tester checks each ticket.",
+   "vi": "Tester kiểm tra từng ticket."
+  },
+  {
+   "en": "The BrSE sends a report every Friday.",
+   "vi": "BrSE gửi báo cáo mỗi thứ Sáu."
+  },
+  {
+   "en": "Finally, we have a retrospective.",
+   "vi": "Cuối cùng, chúng tôi họp retrospective."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Our team ___ in two-week sprints.",
+   "explain_vi": "Our team số ít → works.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "work",
+    "works",
+    "working"
+   ],
+   "answer": 1,
+   "id": "P1-03c-q1"
+  },
+  {
+   "question": "___ , we hold a sprint planning. Then we start coding.",
+   "explain_vi": "Bước đầu tiên → First.",
+   "errorType": "vocab_pm",
+   "kind": "single_choice",
+   "options": [
+    "Finally",
+    "After",
+    "First"
+   ],
+   "answer": 2,
+   "id": "P1-03c-q2"
+  },
+  {
+   "question": "The tester ___ each ticket before release.",
+   "explain_vi": "The tester số ít → checks.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "is check",
+    "checks",
+    "check"
+   ],
+   "answer": 1,
+   "id": "P1-03c-q3"
+  },
+  {
+   "question": "The developers ___ code reviews before merging.",
+   "explain_vi": "The developers số nhiều → do.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "does",
+    "do",
+    "is do"
+   ],
+   "answer": 1,
+   "id": "P1-03c-q4"
+  },
+  {
+   "question": "The BrSE ___ Japanese very well.",
+   "explain_vi": "Ngôi 3 số ít → speaks.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "speak",
+    "is speak",
+    "speaks"
+   ],
+   "answer": 2,
+   "id": "P1-03c-q5"
+  },
+  {
+   "question": "We ___ a retrospective at the end of every sprint.",
+   "explain_vi": "We → have.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "are have",
+    "has",
+    "have"
+   ],
+   "answer": 2,
+   "id": "P1-03c-q6"
+  },
+  {
+   "question": "The client ___ in Tokyo.",
+   "explain_vi": "The client → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": 1,
+   "id": "P1-03c-q7"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Trạng từ trước động từ, PM số ít → sends.",
+   "errorType": "adverb_freq",
+   "kind": "single_choice",
+   "options": [
+    "The PM always send the report.",
+    "The PM always sends the report.",
+    "The PM sends always the report."
+   ],
+   "answer": 1,
+   "id": "P1-03c-q8"
+  },
+  {
+   "question": "Fill in: The QA team ___ (test) every feature on staging.",
+   "explain_vi": "The QA team số ít → tests.",
+   "errorType": "present_simple_s",
+   "kind": "fill_blank",
+   "answers": [
+    "tests"
+   ],
+   "id": "P1-03c-q9"
+  },
+  {
+   "question": "Fill in: There ___ five developers in my team.",
+   "explain_vi": "five developers số nhiều → are.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "are"
+   ],
+   "id": "P1-03c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The PM ___ the meeting minutes.",
+   "explain_vi": "Ngôi 3 số ít → writes.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "write",
+    "writes",
+    "writting"
+   ],
+   "answer": 1,
+   "id": "P1-03c-a1"
+  },
+  {
+   "question": "Our sprints ___ two weeks long.",
+   "explain_vi": "Our sprints số nhiều → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": 1,
+   "id": "P1-03c-a2"
+  },
+  {
+   "question": "___ , we deploy to production. That is the last step.",
+   "explain_vi": "Bước cuối → Finally.",
+   "errorType": "vocab_pm",
+   "kind": "single_choice",
+   "options": [
+    "Then",
+    "Finally",
+    "First"
+   ],
+   "answer": 1,
+   "id": "P1-03c-a3"
+  },
+  {
+   "question": "The team leader ___ the pull requests.",
+   "explain_vi": "Ngôi 3 số ít → approves.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "approve",
+    "approves",
+    "approving"
+   ],
+   "answer": 1,
+   "id": "P1-03c-a4"
+  },
+  {
+   "question": "Fill in: The client ___ (usually / join) the sprint review.",
+   "explain_vi": "Trạng từ trước động từ; client số ít → joins.",
+   "errorType": "adverb_freq",
+   "kind": "fill_blank",
+   "answers": [
+    "usually joins"
+   ],
+   "id": "P1-03c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết một đoạn 5–6 câu mô tả quy trình một sprint của team bạn, dùng First/Then/After that/Finally.",
+ "vocab": [
+  {
+   "en": "sprint planning",
+   "vi": "họp lập kế hoạch sprint",
+   "example": "First, we hold a sprint planning."
+  },
+  {
+   "en": "ticket",
+   "vi": "phiếu công việc",
+   "example": "The tester checks each ticket."
+  },
+  {
+   "en": "staging",
+   "vi": "môi trường staging",
+   "example": "The QA team tests every feature on staging."
+  },
+  {
+   "en": "production",
+   "vi": "môi trường thật (production)",
+   "example": "We deploy to production."
+  },
+  {
+   "en": "meeting minutes",
+   "vi": "biên bản họp",
+   "example": "The PM writes the meeting minutes."
+  }
+ ]
+}

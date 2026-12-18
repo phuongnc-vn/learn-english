@@ -1,0 +1,256 @@
+{
+ "id": "P1-04a",
+ "phase": "P1",
+ "topic": "P1-04",
+ "title": "Phủ định hiện tại đơn: don't / doesn't",
+ "type": "lesson",
+ "theory_md": "## 1. Vì sao cần do / does?\nVới **động từ thường** (work, need, use, have...) ở thì hiện tại đơn, tiếng Anh **không** thêm not trực tiếp vào động từ. Phải mượn **trợ động từ do / does**.\n- ~~The client not need it.~~ → *The client **does not need** it.*\n\n## 2. Cấu trúc phủ định\n| Chủ ngữ | Trợ động từ | Động từ | Ví dụ |\n|---|---|---|---|\n| I / You / We / They / số nhiều | do not = **don't** | V nguyên mẫu | We **don't work** on Saturdays. |\n| He / She / It / số ít | does not = **doesn't** | V nguyên mẫu | The API **doesn't return** an error. |\n\n**Quy tắc vàng**: khi đã có **does / doesn't**, động từ chính **trở về nguyên mẫu**, bỏ -s. Vì -s đã \"chuyển\" sang does.\n- The client want**s** → The client **doesn't want** (không phải ~~doesn't wants~~)\n- The project ha**s** → The project **doesn't have** (không phải ~~doesn't has~~)\n\n## 3. Phân biệt to be và động từ thường khi phủ định\n| Loại câu | Phủ định bằng | Ví dụ |\n|---|---|---|\n| Có to be (am/is/are) + tính từ, danh từ, nơi chốn | **isn't / aren't** | The server **isn't** stable. We **aren't** ready. |\n| Có động từ thường | **don't / doesn't** + V | The server **doesn't respond**. We **don't need** it. |\n\n## 4. Lỗi người Việt hay mắc\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The client doesn't wants it. | The client doesn't **want** it. | Sau doesn't dùng V nguyên mẫu. |\n| The server doesn't stable. | The server **isn't** stable. | stable là tính từ → dùng to be. |\n| I not understand. | I **don't** understand. | Phải có do. |\n| The team don't use Jira. | The team **doesn't** use Jira. | team là số ít → doesn't. |\n| We aren't need it. | We **don't** need it. | need là động từ thường. |\n\n> Mẹo: trong câu chỉ có **một** chỗ mang dấu hiệu ngôi 3 số ít. Nếu đã dùng does/doesn't thì động từ chính không có -s nữa.\n\n## 5. Cách nói phủ định lịch sự trong công việc\nNói \"không\" trực tiếp đôi khi hơi gắt với khách hàng Nhật. Có thể làm mềm:\n| Trực tiếp | Mềm hơn |\n|---|---|\n| We don't support IE. | Unfortunately, the system **doesn't support** IE. |\n| I don't agree. | I'm **not sure** I agree with this point. |\n| We don't have time. | I'm afraid we **don't have** enough time for this. |\n\n## 6. Áp dụng trong công việc PM\n- *The current plan **doesn't include** the admin module.*\n- *We **don't know** the root cause yet. We are investigating.*\n- *This version **doesn't support** Japanese input. We will add it in v2.*\n",
+ "formula": "I / You / We / They + don't + V\nHe / She / It / danh từ số ít + doesn't + V (nguyên mẫu)",
+ "examples": [
+  {
+   "en": "The client doesn't need this feature.",
+   "vi": "Khách hàng không cần tính năng này."
+  },
+  {
+   "en": "We don't work on Saturdays.",
+   "vi": "Chúng tôi không làm thứ Bảy."
+  },
+  {
+   "en": "The API doesn't return an error code.",
+   "vi": "API không trả về mã lỗi."
+  },
+  {
+   "en": "Our testers don't use automation tools yet.",
+   "vi": "Tester của chúng tôi chưa dùng công cụ tự động."
+  },
+  {
+   "en": "This module doesn't have unit tests.",
+   "vi": "Module này không có unit test."
+  },
+  {
+   "en": "I don't understand this requirement.",
+   "vi": "Tôi không hiểu yêu cầu này."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The client ___ want a mobile version.",
+   "explain_vi": "The client số ít → doesn't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "isn't",
+    "doesn't",
+    "don't"
+   ],
+   "answer": 1,
+   "id": "P1-04a-q1"
+  },
+  {
+   "question": "We ___ deploy on Fridays.",
+   "explain_vi": "We → don't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "aren't",
+    "doesn't",
+    "don't"
+   ],
+   "answer": 2,
+   "id": "P1-04a-q2"
+  },
+  {
+   "question": "The system doesn't ___ Japanese input.",
+   "explain_vi": "Sau doesn't dùng V nguyên mẫu.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "support",
+    "supports",
+    "supporting"
+   ],
+   "answer": 0,
+   "id": "P1-04a-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "stable là tính từ → dùng to be (isn't), không dùng doesn't.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "The server don't stable.",
+    "The server doesn't stable.",
+    "The server isn't stable."
+   ],
+   "answer": 2,
+   "id": "P1-04a-q4"
+  },
+  {
+   "question": "My team ___ use Jira. We use Backlog.",
+   "explain_vi": "My team số ít → doesn't + V nguyên mẫu.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "doesn't uses",
+    "don't use",
+    "doesn't use"
+   ],
+   "answer": 2,
+   "id": "P1-04a-q5"
+  },
+  {
+   "question": "The developers ___ like long meetings.",
+   "explain_vi": "The developers số nhiều → don't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "don't",
+    "isn't",
+    "doesn't"
+   ],
+   "answer": 0,
+   "id": "P1-04a-q6"
+  },
+  {
+   "question": "This page ___ load on Safari.",
+   "explain_vi": "This page số ít → doesn't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "don't",
+    "isn't",
+    "doesn't"
+   ],
+   "answer": 2,
+   "id": "P1-04a-q7"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "I → don't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "I don't understand.",
+    "I doesn't understand.",
+    "I not understand."
+   ],
+   "answer": 0,
+   "id": "P1-04a-q8"
+  },
+  {
+   "question": "Fill in: The tester ___ (not / have) access to production.",
+   "explain_vi": "Ngôi 3 số ít → doesn't + have.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "doesn't have",
+    "does not have"
+   ],
+   "id": "P1-04a-q9"
+  },
+  {
+   "question": "Fill in: We ___ (not / know) the root cause yet.",
+   "explain_vi": "We → don't + know.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "don't know",
+    "do not know"
+   ],
+   "id": "P1-04a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The app ___ work offline.",
+   "explain_vi": "The app số ít → doesn't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 0,
+   "id": "P1-04a-a1"
+  },
+  {
+   "question": "Our clients ___ read long emails.",
+   "explain_vi": "Our clients số nhiều → don't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "aren't",
+    "don't",
+    "doesn't"
+   ],
+   "answer": 1,
+   "id": "P1-04a-a2"
+  },
+  {
+   "question": "The script doesn't ___ on Windows.",
+   "explain_vi": "Sau doesn't dùng V nguyên mẫu.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "runs",
+    "run",
+    "running"
+   ],
+   "answer": 1,
+   "id": "P1-04a-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "include là động từ thường → doesn't + include.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "The report isn't include costs.",
+    "The report don't include costs.",
+    "The report doesn't include costs."
+   ],
+   "answer": 2,
+   "id": "P1-04a-a4"
+  },
+  {
+   "question": "Fill in: She ___ (not / attend) the daily meeting on Monday.",
+   "explain_vi": "Ngôi 3 số ít → doesn't + attend.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "doesn't attend",
+    "does not attend"
+   ],
+   "id": "P1-04a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu phủ định về những gì team/khách hàng KHÔNG làm hoặc KHÔNG cần.",
+ "vocab": [
+  {
+   "en": "support",
+   "vi": "hỗ trợ",
+   "example": "The system doesn't support Japanese input."
+  },
+  {
+   "en": "access",
+   "vi": "quyền truy cập",
+   "example": "The tester doesn't have access to production."
+  },
+  {
+   "en": "root cause",
+   "vi": "nguyên nhân gốc",
+   "example": "We don't know the root cause yet."
+  },
+  {
+   "en": "unit test",
+   "vi": "kiểm thử đơn vị",
+   "example": "This module doesn't have unit tests."
+  },
+  {
+   "en": "automation tool",
+   "vi": "công cụ tự động hoá",
+   "example": "Our testers don't use automation tools yet."
+  }
+ ]
+}

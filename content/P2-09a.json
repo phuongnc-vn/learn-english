@@ -1,0 +1,249 @@
+{
+ "id": "P2-09a",
+ "phase": "P2",
+ "topic": "P2-09",
+ "title": "Câu tường thuật: câu kể",
+ "type": "lesson",
+ "theory_md": "## 1. Câu tường thuật là gì?\nCâu tường thuật (reported speech) dùng để **kể lại lời người khác nói**. PM dùng rất nhiều khi viết **biên bản họp** hoặc **báo lại ý kiến khách hàng** cho team.\n- Trực tiếp: *The client said, \"The deadline **is** fixed.\"*\n- Tường thuật: *The client said **(that)** the deadline **was** fixed.*\n\n## 2. Quy tắc lùi thì\nKhi động từ tường thuật ở quá khứ (said, told), động từ trong lời nói **lùi một thì**:\n| Lời nói trực tiếp | Câu tường thuật |\n|---|---|\n| am / is | was |\n| are | were |\n| V (hiện tại đơn) | V2 |\n| am/is/are + V-ing | was/were + V-ing |\n| V2 (quá khứ đơn) | had + V3 |\n| have/has + V3 | had + V3 |\n| will | would |\n| can | could |\n\n## 3. Đổi đại từ và từ chỉ thời gian\n| Trực tiếp | Tường thuật |\n|---|---|\n| I / we | he, she / they |\n| today | that day |\n| tomorrow | the next day |\n| yesterday | the day before |\n| next week | the following week |\n| this | that |\n\nVí dụ: *\"We **will** send the data **tomorrow**.\"* → *They said they **would** send the data **the next day**.*\n\n## 4. said và told\n- **said (that)** + mệnh đề: *He **said** that he was busy.*\n- **told + người + (that)** + mệnh đề: *He **told me** that he was busy.*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| He said me that... | He **told** me that... / He said that... | said không có người ngay sau. |\n| She told that... | She **said** that... / She told **us** that... | told cần người. |\n| They said they will send it. | They said they **would** send it. | Lùi will → would. |\n\n> Mẹo: nếu điều được nói **vẫn còn đúng** ở hiện tại, có thể không lùi thì: *The client said the deadline **is** June 30.* Cả hai cách đều được chấp nhận.\n\n## 6. Áp dụng trong công việc PM\n- Biên bản họp: *Mr. Tanaka **said that** the budget **was** limited.*\n- Báo lại cho team: *The client **told us that** they **would** send feedback by Friday.*\n",
+ "formula": "S + said (that) + S + V (lùi một thì)\nis → was · are → were · will → would · can → could\nV (hiện tại) → V2 · V2 → had + V3 · have + V3 → had + V3",
+ "examples": [
+  {
+   "en": "The client said that the deadline was fixed.",
+   "vi": "Khách hàng nói deadline là cố định."
+  },
+  {
+   "en": "They said they would send the data on Monday.",
+   "vi": "Họ nói sẽ gửi dữ liệu thứ Hai."
+  },
+  {
+   "en": "He told me he could join the meeting.",
+   "vi": "Anh ấy nói với tôi là có thể tham gia họp."
+  },
+  {
+   "en": "She said the team needed more time.",
+   "vi": "Cô ấy nói team cần thêm thời gian."
+  },
+  {
+   "en": "The BrSE told us the client was happy with the demo.",
+   "vi": "BrSE nói với chúng tôi khách hài lòng với demo."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "\"The spec is final.\" → The client said the spec ___ final.",
+   "explain_vi": "is → was.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "will be",
+    "was",
+    "is"
+   ],
+   "answer": 1,
+   "id": "P2-09a-q1"
+  },
+  {
+   "question": "\"We will deliver it on Friday.\" → They said they ___ deliver it on Friday.",
+   "explain_vi": "will → would.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "would",
+    "can"
+   ],
+   "answer": 1,
+   "id": "P2-09a-q2"
+  },
+  {
+   "question": "\"I can help.\" → She said she ___ help.",
+   "explain_vi": "can → could.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "could",
+    "can"
+   ],
+   "answer": 1,
+   "id": "P2-09a-q3"
+  },
+  {
+   "question": "\"We need two more testers.\" → He said they ___ two more testers.",
+   "explain_vi": "Hiện tại → quá khứ.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "need",
+    "needed",
+    "needs"
+   ],
+   "answer": 1,
+   "id": "P2-09a-q4"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "tell + người; say không có người ngay sau.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "He said me that he was busy.",
+    "He told me that he was busy.",
+    "He told that he was busy."
+   ],
+   "answer": 1,
+   "id": "P2-09a-q5"
+  },
+  {
+   "question": "\"I am working on it.\" → Minh said he ___ working on it.",
+   "explain_vi": "am → was.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": 0,
+   "id": "P2-09a-q6"
+  },
+  {
+   "question": "\"We have finished the test.\" → They said they ___ the test.",
+   "explain_vi": "have finished → had finished.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "had finished",
+    "finished have",
+    "have finished"
+   ],
+   "answer": 0,
+   "id": "P2-09a-q7"
+  },
+  {
+   "question": "The client ___ us that the budget was approved.",
+   "explain_vi": "told + us.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "say",
+    "said",
+    "told"
+   ],
+   "answer": 2,
+   "id": "P2-09a-q8"
+  },
+  {
+   "question": "Fill in: \"The server is down.\" → He said the server ___ down.",
+   "explain_vi": "is → was.",
+   "errorType": "reported_statement",
+   "kind": "fill_blank",
+   "answers": [
+    "was"
+   ],
+   "id": "P2-09a-q9"
+  },
+  {
+   "question": "Fill in: \"We will call you.\" → They said they ___ call us.",
+   "explain_vi": "will → would.",
+   "errorType": "reported_statement",
+   "kind": "fill_blank",
+   "answers": [
+    "would"
+   ],
+   "id": "P2-09a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "\"The price is too high.\" → The client said the price ___ too high.",
+   "explain_vi": "is → was.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "be",
+    "is",
+    "was"
+   ],
+   "answer": 2,
+   "id": "P2-09a-a1"
+  },
+  {
+   "question": "\"We can start in May.\" → The vendor said they ___ start in May.",
+   "explain_vi": "can → could.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "could",
+    "can",
+    "will"
+   ],
+   "answer": 0,
+   "id": "P2-09a-a2"
+  },
+  {
+   "question": "\"I don't understand the requirement.\" → He said he ___ understand the requirement.",
+   "explain_vi": "don't → didn't.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "doesn't",
+    "don't",
+    "didn't"
+   ],
+   "answer": 2,
+   "id": "P2-09a-a3"
+  },
+  {
+   "question": "She ___ me she would be late.",
+   "explain_vi": "told + me.",
+   "errorType": "reported_statement",
+   "kind": "single_choice",
+   "options": [
+    "said",
+    "told",
+    "say"
+   ],
+   "answer": 1,
+   "id": "P2-09a-a4"
+  },
+  {
+   "question": "Fill in: \"We want a demo.\" → The client said they ___ a demo.",
+   "explain_vi": "want → wanted.",
+   "errorType": "reported_statement",
+   "kind": "fill_blank",
+   "answers": [
+    "wanted"
+   ],
+   "id": "P2-09a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Kể lại 3 ý khách hàng nói trong buổi họp gần nhất bằng câu tường thuật (The client said that...).",
+ "vocab": [
+  {
+   "en": "final",
+   "vi": "cuối cùng, đã chốt",
+   "example": "The spec is final."
+  },
+  {
+   "en": "fixed",
+   "vi": "cố định",
+   "example": "The client said the deadline was fixed."
+  },
+  {
+   "en": "say",
+   "vi": "nói (không có người nghe ngay sau)",
+   "example": "He said that he was busy."
+  },
+  {
+   "en": "tell",
+   "vi": "nói với ai",
+   "example": "He told me that he was busy."
+  },
+  {
+   "en": "too high",
+   "vi": "quá cao",
+   "example": "The price is too high."
+  }
+ ]
+}

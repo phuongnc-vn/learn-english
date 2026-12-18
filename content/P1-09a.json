@@ -1,0 +1,256 @@
+{
+ "id": "P1-09a",
+ "phase": "P1",
+ "topic": "P1-09",
+ "title": "Tương lai với will",
+ "type": "lesson",
+ "theory_md": "## 1. will là gì?\n**will** là trợ động từ dùng để nói về **tương lai**. Cấu trúc rất đơn giản: **will + động từ nguyên mẫu**, giống nhau cho mọi chủ ngữ.\n*We **will release** version 2.0 on Friday.*\n\nwill thường dùng để:\n- **Dự đoán** chung: *The client **will** like this design.*\n- **Quyết định ngay lúc nói**: *OK, I **will** check it now.*\n- **Hứa hẹn, cam kết**: *We **will** send the report by Monday.*\n- **Thông báo lịch trình chính thức** trong văn bản: *The system **will** be unavailable on Sunday.*\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Ví dụ |\n|---|---|---|\n| Khẳng định | S + will ('ll) + V1 | We'll fix it tomorrow. |\n| Phủ định | S + will not (won't) + V1 | It won't take long. |\n| Câu hỏi | Will + S + V1? | Will you join the meeting? |\n\n## 3. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We will to release it. | We will **release** it. | Sau will không có to. |\n| She will sends it. | She will **send** it. | Sau will dùng V1, không thêm -s. |\n| I will can finish. | I **will be able to** finish. | Không dùng hai trợ động từ liền nhau. |\n| Will you are there? | Will you **be** there? | Sau will dùng be. |\n\n## 4. Dấu hiệu thời gian\n**tomorrow, next week, next sprint, in Q3, soon, later, by Friday, in two days**.\n\n## 5. Will trong yêu cầu lịch sự\n*Will you please review this document?* lịch sự hơn ra lệnh trực tiếp, nhưng *Could you...?* còn lịch sự hơn nữa (học ở P1-10a).\n\n> Mẹo: will là **lời cam kết mạnh**. Với khách hàng, chỉ nói \"We will...\" khi bạn chắc chắn làm được. Nếu chưa chắc, dùng \"We plan to...\" hoặc \"We expect to...\".\n\n## 6. Áp dụng trong công việc PM\n- Cam kết: *We **will** deliver the first milestone on June 15.*\n- Trả lời nhanh: *Thanks for the report. I **will** look into it.*\n- Thông báo: *The new feature **will** be available next week.*\n",
+ "formula": "S + will + V (nguyên mẫu)\nPhủ định: won't + V · Câu hỏi: Will + S + V?\nRút gọn: I'll, we'll, it'll",
+ "examples": [
+  {
+   "en": "We will send the report by Friday.",
+   "vi": "Chúng tôi sẽ gửi báo cáo trước thứ Sáu."
+  },
+  {
+   "en": "I'll check the logs now.",
+   "vi": "Tôi sẽ kiểm tra log ngay."
+  },
+  {
+   "en": "The new feature will be ready next week.",
+   "vi": "Tính năng mới sẽ sẵn sàng tuần sau."
+  },
+  {
+   "en": "I think the client will accept this solution.",
+   "vi": "Tôi nghĩ khách hàng sẽ chấp nhận giải pháp này."
+  },
+  {
+   "en": "We won't change the database design.",
+   "vi": "Chúng tôi sẽ không đổi thiết kế database."
+  },
+  {
+   "en": "Will you join the demo tomorrow?",
+   "vi": "Ngày mai bạn sẽ tham gia demo chứ?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "Don't worry. We ___ fix it today.",
+   "explain_vi": "Hứa hẹn → will + V.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "fix",
+    "are",
+    "will"
+   ],
+   "answer": 2,
+   "id": "P1-09a-q1"
+  },
+  {
+   "question": "The team will ___ the release notes tomorrow.",
+   "explain_vi": "will + V nguyên mẫu.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "sends",
+    "send",
+    "to send"
+   ],
+   "answer": 1,
+   "id": "P1-09a-q2"
+  },
+  {
+   "question": "The phone is ringing. – I ___ answer it.",
+   "explain_vi": "Quyết định ngay lúc nói → I'll.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "am answer",
+    "'ll",
+    "will to"
+   ],
+   "answer": 1,
+   "id": "P1-09a-q3"
+  },
+  {
+   "question": "We ___ finish on time. We need two more days.",
+   "explain_vi": "Không kịp → won't.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "don't will",
+    "won't"
+   ],
+   "answer": 2,
+   "id": "P1-09a-q4"
+  },
+  {
+   "question": "___ the client accept the new price?",
+   "explain_vi": "Câu hỏi tương lai → Will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "Does",
+    "Is",
+    "Will"
+   ],
+   "answer": 2,
+   "id": "P1-09a-q5"
+  },
+  {
+   "question": "I think the users ___ like the new UI.",
+   "explain_vi": "Dự đoán → will + V.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "likes",
+    "are",
+    "will"
+   ],
+   "answer": 2,
+   "id": "P1-09a-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "will + V nguyên mẫu, không chia.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "She will send the invoice.",
+    "She wills send the invoice.",
+    "She will sends the invoice."
+   ],
+   "answer": 0,
+   "id": "P1-09a-q7"
+  },
+  {
+   "question": "The meeting ___ about one hour.",
+   "explain_vi": "will + V nguyên mẫu.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "wills take",
+    "will take",
+    "will takes"
+   ],
+   "answer": 1,
+   "id": "P1-09a-q8"
+  },
+  {
+   "question": "Fill in: We ___ (not) change the scope without your approval.",
+   "explain_vi": "Phủ định → won't.",
+   "errorType": "future_will",
+   "kind": "fill_blank",
+   "answers": [
+    "won't",
+    "will not"
+   ],
+   "id": "P1-09a-q9"
+  },
+  {
+   "question": "Fill in: OK, I ___ call the client right now. (quyết định ngay)",
+   "explain_vi": "Quyết định ngay → I'll.",
+   "errorType": "future_will",
+   "kind": "fill_blank",
+   "answers": [
+    "'ll",
+    "will"
+   ],
+   "id": "P1-09a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We ___ deliver the first version in May.",
+   "explain_vi": "Cam kết → will + V.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "delivers",
+    "are"
+   ],
+   "answer": 0,
+   "id": "P1-09a-a1"
+  },
+  {
+   "question": "The server is slow. – I ___ restart it.",
+   "explain_vi": "Quyết định ngay → I'll.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "'ll",
+    "will to",
+    "restarting"
+   ],
+   "answer": 0,
+   "id": "P1-09a-a2"
+  },
+  {
+   "question": "The tester won't ___ this week.",
+   "explain_vi": "won't + V nguyên mẫu.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "working",
+    "work",
+    "works"
+   ],
+   "answer": 1,
+   "id": "P1-09a-a3"
+  },
+  {
+   "question": "___ the new API be faster?",
+   "explain_vi": "Câu hỏi tương lai → Will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "Is",
+    "Will",
+    "Does"
+   ],
+   "answer": 1,
+   "id": "P1-09a-a4"
+  },
+  {
+   "question": "Fill in: The patch ___ (be) ready tomorrow.",
+   "explain_vi": "will + be.",
+   "errorType": "future_will",
+   "kind": "fill_blank",
+   "answers": [
+    "will be",
+    "'ll be"
+   ],
+   "id": "P1-09a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu cam kết với khách hàng về tiến độ (dùng will / won't).",
+ "vocab": [
+  {
+   "en": "deliver",
+   "vi": "bàn giao",
+   "example": "We will deliver the first version in May."
+  },
+  {
+   "en": "accept",
+   "vi": "chấp nhận",
+   "example": "The client will accept this solution."
+  },
+  {
+   "en": "release notes",
+   "vi": "ghi chú phát hành",
+   "example": "The team will send the release notes."
+  },
+  {
+   "en": "patch",
+   "vi": "bản vá",
+   "example": "The patch will be ready tomorrow."
+  },
+  {
+   "en": "approval",
+   "vi": "sự phê duyệt",
+   "example": "We won't change the scope without your approval."
+  }
+ ]
+}

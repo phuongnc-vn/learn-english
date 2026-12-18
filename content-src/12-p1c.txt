@@ -1,0 +1,415 @@
+@lesson P1-09a
+title: Tương lai với will
+formula: S + will + V (nguyên mẫu)\nPhủ định: won't + V · Câu hỏi: Will + S + V?\nRút gọn: I'll, we'll, it'll
+theory:
+**will** dùng cho:
+- **Quyết định ngay lúc nói**: *The build failed? OK, I**'ll** check it now.*
+- **Hứa hẹn, cam kết** với khách hàng: *We **will** send the report by Friday.*
+- **Dự đoán** (không có bằng chứng rõ): *I think the client **will** like this design.*
+Sau will luôn là **V nguyên mẫu**, mọi ngôi giống nhau: ~~will sends, will to send~~.
+Phủ định **won't** (= will not): *We **won't** finish on time.*
+ex: We will send the report by Friday. | Chúng tôi sẽ gửi báo cáo trước thứ Sáu.
+ex: I'll check the logs now. | Tôi sẽ kiểm tra log ngay.
+ex: The new feature will be ready next week. | Tính năng mới sẽ sẵn sàng tuần sau.
+ex: I think the client will accept this solution. | Tôi nghĩ khách hàng sẽ chấp nhận giải pháp này.
+ex: We won't change the database design. | Chúng tôi sẽ không đổi thiết kế database.
+ex: Will you join the demo tomorrow? | Ngày mai bạn sẽ tham gia demo chứ?
+q: Don't worry. We ___ fix it today. | fix | *will | are | Hứa hẹn → will + V. | future_will
+q: The team will ___ the release notes tomorrow. | sends | *send | to send | will + V nguyên mẫu. | future_will
+q: The phone is ringing. – I ___ answer it. | am answer | *'ll | will to | Quyết định ngay lúc nói → I'll. | future_will
+q: We ___ finish on time. We need two more days. | will | *won't | don't will | Không kịp → won't. | future_will
+q: ___ the client accept the new price? | Does | *Will | Is | Câu hỏi tương lai → Will. | future_will
+q: I think the users ___ like the new UI. | likes | *will | are | Dự đoán → will + V. | future_will
+q: Choose the correct sentence. | She will sends the invoice. | *She will send the invoice. | She wills send the invoice. | will + V nguyên mẫu, không chia. | future_will
+q: The meeting ___ about one hour. | will takes | *will take | wills take | will + V nguyên mẫu. | future_will
+q: Fill in: We ___ (not) change the scope without your approval. | =won't / will not | Phủ định → won't. | future_will
+q: Fill in: OK, I ___ call the client right now. (quyết định ngay) | ='ll / will | Quyết định ngay → I'll. | future_will
+a: We ___ deliver the first version in May. | delivers | *will | are | Cam kết → will + V. | future_will
+a: The server is slow. – I ___ restart it. | restarting | *'ll | will to | Quyết định ngay → I'll. | future_will
+a: The tester won't ___ this week. | works | *work | working | won't + V nguyên mẫu. | future_will
+a: ___ the new API be faster? | Does | *Will | Is | Câu hỏi tương lai → Will. | future_will
+a: Fill in: The patch ___ (be) ready tomorrow. | =will be / 'll be | will + be. | future_will
+write: Viết 3 câu cam kết với khách hàng về tiến độ (dùng will / won't).
+v: deliver | bàn giao | We will deliver the first version in May.
+v: accept | chấp nhận | The client will accept this solution.
+v: release notes | ghi chú phát hành | The team will send the release notes.
+v: patch | bản vá | The patch will be ready tomorrow.
+v: approval | sự phê duyệt | We won't change the scope without your approval.
+
+@lesson P1-09b
+title: Tương lai với be going to
+formula: S + am / is / are + going to + V\nPhủ định: isn't / aren't going to + V\nCâu hỏi: Are you going to + V?
+theory:
+**be going to** dùng cho:
+- **Dự định đã quyết từ trước**: *We **are going to** migrate to AWS next quarter.*
+- **Dự đoán có bằng chứng** ngay trước mắt: *Look at the burndown chart. We **are going to** miss the deadline.*
+Cấu trúc: **am/is/are + going to + V nguyên mẫu**. Đừng quên to be: ~~We going to~~.
+ex: We are going to migrate to AWS next quarter. | Quý tới chúng tôi định chuyển sang AWS.
+ex: Look at the chart. We are going to miss the deadline. | Nhìn biểu đồ xem. Chúng ta sắp trễ deadline.
+ex: The client is going to visit our office in March. | Khách hàng định thăm văn phòng vào tháng Ba.
+ex: I'm going to hire two more testers. | Tôi định tuyển thêm 2 tester.
+ex: We aren't going to use microservices. | Chúng tôi không định dùng microservices.
+ex: Are you going to update the plan? | Bạn có định cập nhật kế hoạch không?
+q: We ___ going to hire a new BrSE. | is | *are | will | We → are going to. | going_to
+q: The client is going to ___ the contract next week. | signs | *sign | signing | going to + V nguyên mẫu. | going_to
+q: Choose the correct sentence. | I going to call the client. | *I'm going to call the client. | I'm going call the client. | am + going to + V. | going_to
+q: Look at the burndown chart. We ___ miss the deadline. | will to | *are going to | going | Dự đoán có bằng chứng → be going to. | going_to
+q: She ___ going to join the project in April. | are | *is | am | She → is. | going_to
+q: We ___ going to use React. We chose Vue. | are | *aren't | isn't | Phủ định với We → aren't. | going_to
+q: ___ you going to update the schedule? | Do | *Are | Will | Câu hỏi: Are + you + going to. | going_to
+q: The team is going to ___ the old system next year. | replaces | *replace | replaced | going to + V nguyên mẫu. | going_to
+q: Fill in: I ___ ___ ___ prepare the slides tonight. (định) | =am going to / 'm going to | I → am going to. | going_to
+q: Fill in: The server is very slow. It ___ crash. (dự đoán có bằng chứng) | =is going to / 's going to | Có dấu hiệu rõ → is going to. | going_to
+a: They ___ going to test on real devices. | is | *are | am | They → are. | going_to
+a: The PM is going to ___ a new estimate. | makes | *make | making | going to + V. | going_to
+a: Choose the correct sentence. | We are going to deploys tonight. | *We are going to deploy tonight. | We going to deploy tonight. | going to + V nguyên mẫu, có to be. | going_to
+a: ___ the client going to renew the contract? | Does | *Is | Are | the client số ít → Is. | going_to
+a: Fill in: We ___ ___ ___ change the plan. (không định, rút gọn) | =aren't going to / are not going to | Phủ định → aren't going to. | going_to
+write: Viết 3 câu về kế hoạch quý tới của team (be going to).
+v: hire | tuyển dụng | I'm going to hire two more testers.
+v: burndown chart | biểu đồ burndown | Look at the burndown chart.
+v: sign | ký | The client is going to sign the contract.
+v: renew | gia hạn | Is the client going to renew the contract?
+v: replace | thay thế | The team is going to replace the old system.
+
+@lesson P1-09c
+title: Phân biệt will và be going to, cam kết với khách hàng
+formula: will: quyết định ngay, hứa hẹn, dự đoán chung\nbe going to: dự định có trước, dự đoán có bằng chứng\nhiện tại tiếp diễn: lịch đã sắp xếp
+theory:
+So sánh nhanh:
+- Khách báo lỗi, bạn quyết ngay: *I**'ll** check it right away.* → **will**
+- Kế hoạch đã họp chốt từ trước: *We**'re going to** refactor the module next sprint.* → **going to**
+- Lịch đã book: *We**'re meeting** the client at 2 PM tomorrow.* → **tiếp diễn**
+- Hứa với khách: *We **will** send you the updated estimate tomorrow.* → **will**
+Câu cam kết lịch sự trong email: *We **will** keep you updated.* / *I **will** get back to you by Friday.*
+ex: I'll check it right away. | Tôi sẽ kiểm tra ngay.
+ex: We're going to refactor this module next sprint. | Sprint sau chúng tôi định refactor module này.
+ex: We will keep you updated. | Chúng tôi sẽ cập nhật thông tin cho bạn.
+ex: I will get back to you by Friday. | Tôi sẽ phản hồi bạn trước thứ Sáu.
+ex: It's 5 PM and 40% of the tests are failing. We're going to be late. | 5 giờ chiều và 40% test lỗi. Ta sắp trễ.
+ex: We're meeting the client at 2 PM tomorrow. | 2 giờ chiều mai chúng tôi họp khách hàng.
+q: Client: "The login page is broken!" – PM: "Sorry, we ___ check it right away." | are going to | *will | are checking | Quyết định ngay lúc nói → will. | future_will
+q: We decided last week. We ___ move to GitHub Actions. | will | *are going to | move | Dự định đã quyết trước → going to. | going_to
+q: Email: "I ___ get back to you by Friday." | am going | *will | going to | Lời hứa trong email → will. | future_will
+q: Half of the tests are failing. We ___ miss the release date. | will to | *are going to | going | Dự đoán có bằng chứng → going to. | going_to
+q: Choose the best sentence for a booked meeting. | We will meet the client at 2 PM tomorrow, maybe. | *We're meeting the client at 2 PM tomorrow. | We meet the client tomorrow maybe. | Lịch đã book → hiện tại tiếp diễn. | present_continuous
+q: "We ___ keep you updated." (cam kết) | are keeping | *will | going to | Cam kết → will. | future_will
+q: "Do you need help?" – "Yes, thanks. I think I ___ need you tomorrow." | am going | *will | going | Dự đoán chung → will. | future_will
+q: The team ___ going to refactor the payment module. | are | *is | will | The team số ít → is going to. | going_to
+q: Fill in: Don't worry. We ___ fix it before the demo. (hứa) | =will / 'll | Hứa hẹn → will. | future_will
+q: Fill in: We have already planned it. We ___ ___ ___ upgrade PHP next month. | =are going to / 're going to | Dự định có trước → are going to. | going_to
+a: Client: "Can you send the file?" – "Sure, I ___ send it now." | am going to | *will | sending | Quyết định ngay → will. | future_will
+a: Our plan for Q3: we ___ launch the mobile app. | will to | *are going to | launch going | Kế hoạch có trước → going to. | going_to
+a: "I ___ reply to you by tomorrow." | going to | *will | am replying to | Hứa trong email → will. | future_will
+a: Look at the sky. It ___ rain. | will to | *is going to | rains | Bằng chứng trước mắt → going to. | going_to
+a: Fill in: We ___ ___ the new tester on Monday. It's arranged. (meet) | =are meeting / 're meeting | Lịch đã sắp xếp → are meeting. | present_continuous
+write: Viết một email ngắn 3 câu trả lời khách hàng báo lỗi: xin lỗi, hứa kiểm tra (will), nêu kế hoạch đã có (going to).
+v: right away | ngay lập tức | I'll check it right away.
+v: keep someone updated | cập nhật thông tin cho ai | We will keep you updated.
+v: get back to someone | phản hồi lại ai | I will get back to you by Friday.
+v: refactor | tái cấu trúc code | We're going to refactor this module.
+v: launch | ra mắt | We are going to launch the mobile app.
+
+@lesson P1-10a
+title: can / could: khả năng, xin phép, đề nghị
+formula: S + can / could + V (nguyên mẫu)\nPhủ định: can't / couldn't · Câu hỏi: Can / Could + S + V?
+theory:
+**can** = có thể (khả năng, được phép). **could** = quá khứ của can, hoặc **lịch sự hơn** khi nhờ vả.
+- Khả năng: *Minh **can** speak Japanese.*
+- Xin phép: ***Can** I share my screen?*
+- Nhờ lịch sự (dùng với khách hàng): ***Could** you send us the API document?*
+- Quá khứ: *We **couldn't** access the server yesterday.*
+Sau can/could là **V nguyên mẫu**, không thêm -s, không có to: ~~can to send, can sends~~.
+ex: Minh can speak Japanese. | Minh nói được tiếng Nhật.
+ex: Could you send us the API document? | Bạn có thể gửi tài liệu API không?
+ex: Can I share my screen? | Tôi chia sẻ màn hình được không?
+ex: We can't deploy today because of the freeze. | Hôm nay không deploy được vì đang freeze.
+ex: We couldn't access the server yesterday. | Hôm qua chúng tôi không truy cập được server.
+ex: We can deliver it by Friday. | Chúng tôi có thể bàn giao trước thứ Sáu.
+q: Our team ___ support you on weekends. | can to | *can | cans | can + V nguyên mẫu. | modal_can
+q: ___ you send me the meeting link, please? (lịch sự với khách) | Do | *Could | Will to | Nhờ lịch sự → Could you. | modal_can
+q: She can ___ Japanese and English. | speaks | *speak | to speak | can + V nguyên mẫu. | modal_can
+q: We ___ log in yesterday. The VPN was down. | can't | *couldn't | didn't can | Quá khứ → couldn't. | modal_can
+q: ___ I ask a question? | Do | *Can | Am | Xin phép → Can I. | modal_can
+q: Choose the correct sentence. | We can delivers it on Monday. | *We can deliver it on Monday. | We can to deliver it on Monday. | can + V nguyên mẫu. | modal_can
+q: We ___ deploy today. There is a code freeze. | can | *can't | could | Không thể → can't. | modal_can
+q: Could you ___ the estimate by Wednesday? | to update | *update | updating | Could + V nguyên mẫu. | modal_can
+q: Fill in: ___ you explain this requirement again? (lịch sự) | =Could / Can | Nhờ vả → Could (lịch sự hơn) hoặc Can. | modal_can
+q: Fill in: I ___ (not) find the file. Where is it? | =can't / cannot | Không thể → can't. | modal_can
+a: The new tester ___ write automation scripts. | cans | *can | can to | can + V. | modal_can
+a: ___ you check my pull request when you have time? | Are | *Could | Do to | Nhờ lịch sự → Could you. | modal_can
+a: We ___ connect to the database last night. | can't | *couldn't | not could | Quá khứ phủ định → couldn't. | modal_can
+a: Can I ___ the meeting 10 minutes late? | joins | *join | to join | Can + V nguyên mẫu. | modal_can
+a: Fill in: We ___ start the project in May if you agree. | =can | Khả năng → can. | modal_can
+write: Viết 3 câu nhờ khách hàng việc gì đó một cách lịch sự (Could you...?).
+v: code freeze | đóng băng code (không deploy) | We can't deploy because of the code freeze.
+v: share screen | chia sẻ màn hình | Can I share my screen?
+v: explain | giải thích | Could you explain this requirement?
+v: connect | kết nối | We couldn't connect to the database.
+v: support | hỗ trợ | Our team can support you.
+
+@lesson P1-10b
+title: should: lời khuyên, đề xuất
+formula: S + should + V (nguyên mẫu)\nPhủ định: shouldn't + V · Câu hỏi: Should + S + V?
+theory:
+**should** = nên. PM dùng should rất nhiều để **đề xuất, khuyên, ưu tiên**.
+- *We **should** fix this bug first.* (đề xuất ưu tiên)
+- *You **shouldn't** push directly to main.* (khuyên không nên)
+- ***Should** we inform the client now?* (hỏi ý kiến)
+Mềm hơn khi nói với khách: ***I think** we **should** postpone the release.*
+Sau should là **V nguyên mẫu**: ~~should to fix, should fixes~~.
+ex: We should fix this bug first. | Chúng ta nên sửa bug này trước.
+ex: You shouldn't push directly to the main branch. | Không nên push thẳng vào nhánh main.
+ex: Should we inform the client now? | Có nên báo khách hàng bây giờ không?
+ex: I think we should postpone the release. | Tôi nghĩ chúng ta nên hoãn phát hành.
+ex: The team should write more unit tests. | Team nên viết thêm unit test.
+ex: We should add a buffer to the estimate. | Chúng ta nên thêm buffer vào estimate.
+q: The bug is critical. We ___ fix it first. | should to | *should | shoulds | should + V nguyên mẫu. | modal_should
+q: You ___ share passwords in the chat. | should | *shouldn't | don't should | Khuyên không nên → shouldn't. | modal_should
+q: ___ we tell the client about the delay? | Do | *Should | Are | Hỏi ý kiến → Should we. | modal_should
+q: I think we should ___ a buffer to the plan. | adds | *add | adding | should + V nguyên mẫu. | modal_should
+q: The developer ___ test the code before merging. | should tests | *should test | should to test | should + V nguyên mẫu. | modal_should
+q: Choose the softest suggestion for a client. | You must change it. | *I think we should change it. | Change it. | "I think we should" mềm, lịch sự. | modal_should
+q: We ___ start coding before the spec is fixed. | should | *shouldn't | should not to | Không nên → shouldn't. | modal_should
+q: The PM should ___ the risk to the steering committee. | reports | *report | reported | should + V nguyên mẫu. | modal_should
+q: Fill in: We ___ (not) skip the regression test. | =shouldn't / should not | Không nên → shouldn't. | modal_should
+q: Fill in: ___ we schedule a meeting with the client? | =Should | Hỏi ý kiến → Should. | modal_should
+a: The team ___ update the documents. They are old. | should to | *should | shoulds | should + V. | modal_should
+a: You ___ work every weekend. It's not healthy. | should | *shouldn't | don't should | Khuyên không nên → shouldn't. | modal_should
+a: ___ I send the report today or tomorrow? | Do | *Should | Am | Hỏi ý kiến → Should I. | modal_should
+a: We should ___ the database before the migration. | backs up | *back up | to back up | should + V nguyên mẫu. | modal_should
+a: Fill in: I think we ___ ask the client for more details. | =should | Đề xuất → should. | modal_should
+write: Viết 3 đề xuất cải tiến quy trình cho team, dùng "I think we should...".
+v: postpone | hoãn | I think we should postpone the release.
+v: inform | thông báo | Should we inform the client now?
+v: buffer | khoảng dự phòng | We should add a buffer to the estimate.
+v: regression test | kiểm thử hồi quy | We shouldn't skip the regression test.
+v: steering committee | ban chỉ đạo | The PM should report the risk to the steering committee.
+
+@lesson P1-10c
+title: must / have to: bắt buộc
+formula: must + V: bắt buộc (quy định, người nói yêu cầu)\nhave to / has to + V: bắt buộc (do hoàn cảnh)\nmustn't: cấm · don't have to: không cần
+theory:
+- **must**: bắt buộc mạnh, thường là **quy định**: *All developers **must** follow the coding rules.*
+- **have to / has to**: bắt buộc do **hoàn cảnh bên ngoài**: *We **have to** finish by Friday because the client has a demo.*
+- Quá khứ dùng **had to**: *We **had to** work late yesterday.*
+Rất hay nhầm ở thể phủ định:
+- **mustn't** = **cấm**: *You **mustn't** share the client's data.*
+- **don't have to** = **không cần** (có thể làm hoặc không): *You **don't have to** join the meeting.*
+Ngôi 3 số ít: he/she/it **has to**.
+ex: All developers must follow the coding rules. | Mọi lập trình viên phải theo quy tắc code.
+ex: We have to finish by Friday. | Chúng tôi phải xong trước thứ Sáu.
+ex: You mustn't share the client's data. | Cấm chia sẻ dữ liệu của khách hàng.
+ex: You don't have to join the meeting. | Bạn không cần tham gia họp.
+ex: The tester has to check every ticket. | Tester phải kiểm tra mọi ticket.
+ex: We had to work late yesterday. | Hôm qua chúng tôi phải làm muộn.
+q: All staff ___ wear their ID cards. It is the company rule. | should | *must | can | Quy định bắt buộc → must. | modal_must
+q: You ___ share the client's source code outside the company. | don't have to | *mustn't | must | Cấm → mustn't. | modal_must
+q: The meeting is optional. You ___ join. | mustn't | *don't have to | must | Không bắt buộc → don't have to. | modal_must
+q: The BrSE ___ translate all the documents. | have to | *has to | must to | Ngôi 3 số ít → has to. | modal_must
+q: Yesterday we ___ stay late to fix the bug. | must | *had to | have to | Quá khứ → had to. | modal_must
+q: Choose the correct sentence. | We must to send it today. | *We must send it today. | We musts send it today. | must + V nguyên mẫu, không có to. | modal_must
+q: We ___ finish by Friday because the client has a demo. | mustn't | *have to | don't have to | Bắt buộc do hoàn cảnh → have to. | modal_must
+q: Does the tester ___ test on Safari too? | has to | *have to | must to | Câu hỏi với does → have to. | modal_must
+q: Fill in: You ___ (cấm) push to the main branch directly. | =mustn't / must not | Cấm → mustn't. | modal_must
+q: Fill in: She ___ ___ go to Tokyo next week for the kick-off. (phải, do hoàn cảnh) | =has to | Ngôi 3 số ít → has to. | modal_must
+a: Passwords ___ have at least 12 characters. It's a security rule. | can | *must | could | Quy định → must. | modal_must
+a: You ___ bring your laptop. We have PCs in the room. | mustn't | *don't have to | must | Không cần → don't have to. | modal_must
+a: You ___ use personal email for project files. | don't have to | *mustn't | have to | Cấm → mustn't. | modal_must
+a: Last month the team ___ work on two Saturdays. | must | *had to | has to | Quá khứ → had to. | modal_must
+a: Fill in: The PM ___ ___ report to the client every week. | =has to | Ngôi 3 số ít → has to. | modal_must
+write: Viết 4 quy định của dự án: 2 câu must/mustn't, 2 câu have to/don't have to.
+v: coding rules | quy tắc viết code | All developers must follow the coding rules.
+v: security | bảo mật | It's a security rule.
+v: optional | không bắt buộc | The meeting is optional.
+v: translate | dịch | The BrSE has to translate the documents.
+v: personal | cá nhân | You mustn't use personal email.
+
+@lesson P1-11a
+title: So sánh hơn
+formula: Tính từ ngắn: adj + -er + than → cheaper than, faster than\nTính từ dài: more + adj + than → more expensive than\nBất quy tắc: good → better, bad → worse, far → farther
+theory:
+So sánh hơn giúp PM **so sánh phương án** khi đề xuất với khách hàng.
+- Tính từ 1 âm tiết: thêm **-er**: cheap → cheap**er**, fast → fast**er**, safe → saf**er**
+- Gấp đôi phụ âm: big → bi**gg**er, hot → ho**tt**er
+- Tận cùng **y**: easy → eas**ier**, busy → bus**ier**
+- Tính từ dài (2–3 âm tiết trở lên): **more** + adj: **more** expensive, **more** stable, **more** flexible
+- Bất quy tắc: good → **better**, bad → **worse**
+Không dùng cả hai: ~~more cheaper~~. Nhớ **than** sau so sánh.
+ex: Option B is cheaper than option A. | Phương án B rẻ hơn A.
+ex: The new server is faster than the old one. | Server mới nhanh hơn server cũ.
+ex: Microservices are more flexible but more complex. | Microservices linh hoạt hơn nhưng phức tạp hơn.
+ex: This sprint was busier than the last one. | Sprint này bận hơn sprint trước.
+ex: The new version is better than the old one. | Bản mới tốt hơn bản cũ.
+ex: The situation is worse than we expected. | Tình hình tệ hơn chúng tôi dự đoán.
+q: Option A is ___ than option B. | cheap | *cheaper | more cheaper | Tính từ ngắn + er + than. | comparative
+q: AWS is ___ than our on-premise server. | flexibler | *more flexible | most flexible | Tính từ dài → more + adj. | comparative
+q: The new design is ___ than the old one. | gooder | *better | more good | good → better. | comparative
+q: This bug is ___ than the last one. | badder | *worse | more bad | bad → worse. | comparative
+q: Laravel is ___ to learn than Symfony for our team. | more easy | *easier | easyer | easy → easier. | comparative
+q: Choose the correct sentence. | Plan B is more faster. | *Plan B is faster than plan A. | Plan B is fast than plan A. | fast → faster than; không dùng more + er. | comparative
+q: The new API is ___ stable than the old one. | much | *more | most | Tính từ dài → more stable. | comparative
+q: This project is ___ than our last project. | big | *bigger | biger | big → bigger (gấp đôi g). | comparative
+q: Fill in: The new server is ___ (fast) than the old one. | =faster | fast → faster. | comparative
+q: Fill in: Option C is ___ ___ (expensive) than option B. | =more expensive | Tính từ dài → more expensive. | comparative
+a: Our new process is ___ than before. | simple more | *simpler | more simpler | simple → simpler. | comparative
+a: This solution is ___ secure than the old one. | most | *more | much | Tính từ dài → more secure. | comparative
+a: The results this month are ___ than last month. | gooder | *better | more better | good → better. | comparative
+a: This week is ___ than last week. | busyer | *busier | more busy than | busy → busier. | comparative
+a: Fill in: The delay is ___ (bad) than we expected. | =worse | bad → worse. | comparative
+write: So sánh 2 phương án kỹ thuật cho khách hàng trong 3 câu (giá, tốc độ, độ phức tạp).
+v: option | phương án | Option B is cheaper than option A.
+v: flexible | linh hoạt | Microservices are more flexible.
+v: complex | phức tạp | Microservices are more complex.
+v: on-premise | máy chủ tại chỗ | AWS is more flexible than our on-premise server.
+v: expect | dự đoán, mong đợi | The situation is worse than we expected.
+
+@lesson P1-11b
+title: So sánh nhất
+formula: Tính từ ngắn: the + adj-est → the cheapest\nTính từ dài: the most + adj → the most important\nBất quy tắc: good → the best, bad → the worst
+theory:
+So sánh nhất chọn **một** trong nhóm 3 trở lên. Luôn có **the**.
+- Tính từ ngắn: **the** + adj **-est**: the cheap**est**, the fast**est**, the bigg**est**, the eas**iest**
+- Tính từ dài: **the most** + adj: the most important, the most difficult
+- Bất quy tắc: good → **the best**, bad → **the worst**
+Câu PM hay dùng: *This is **the most important** task in this sprint. Option B is **the best** choice for your budget.*
+ex: This is the most important task in this sprint. | Đây là task quan trọng nhất sprint này.
+ex: Option B is the cheapest option. | Phương án B rẻ nhất.
+ex: Lan is the most experienced tester in our team. | Lan là tester giàu kinh nghiệm nhất team.
+ex: This is the best choice for your budget. | Đây là lựa chọn tốt nhất với ngân sách của bạn.
+ex: Last week was the worst week of the project. | Tuần trước là tuần tệ nhất của dự án.
+ex: The payment module is the biggest risk. | Module thanh toán là rủi ro lớn nhất.
+q: This is ___ important feature for the client. | more | *the most | most the | Tính từ dài, so sánh nhất → the most. | superlative
+q: Option C is ___ option. | the cheaper | *the cheapest | the most cheap | cheap → the cheapest. | superlative
+q: Lan is the ___ tester in the team. | more experienced | *most experienced | experiencedest | Tính từ dài → the most experienced. | superlative
+q: This is ___ choice for a small budget. | the better | *the best | the goodest | good → the best. | superlative
+q: Last sprint was ___ sprint of the year. | the baddest | *the worst | the most bad | bad → the worst. | superlative
+q: The payment module is ___ risk. | the bigest | *the biggest | the most big | big → the biggest. | superlative
+q: Choose the correct sentence. | It is most easy solution. | *It is the easiest solution. | It is the easyest solution. | easy → the easiest. | superlative
+q: Which sentence compares two options? | Option A is the cheapest. | *Option A is cheaper than option B. | Option A is the most cheap. | Hai phương án → so sánh hơn. | comparative
+q: Fill in: This is the ___ (difficult) part of the project. | =most difficult | Tính từ dài → most difficult. | superlative
+q: Fill in: AWS is the ___ (popular) cloud service in our company. | =most popular | Tính từ dài → most popular. | superlative
+a: This is ___ server we have. | the faster | *the fastest | the most fast | fast → the fastest. | superlative
+a: Security is ___ requirement. | the more important | *the most important | most important the | → the most important. | superlative
+a: This is ___ result of the year. | the goodest | *the best | the better | good → the best. | superlative
+a: Monday is ___ day of the week for our team. | the busyest | *the busiest | the most busy | busy → the busiest. | superlative
+a: Fill in: This is the ___ (bad) bug we have ever had. | =worst | bad → worst. | superlative
+write: Viết 3 câu xác định ưu tiên hoặc rủi ro lớn nhất của dự án (the most..., the biggest...).
+v: priority | ưu tiên | This is the highest priority.
+v: experienced | giàu kinh nghiệm | Lan is the most experienced tester.
+v: choice | lựa chọn | This is the best choice for your budget.
+v: popular | phổ biến | AWS is the most popular cloud service.
+v: difficult | khó | This is the most difficult part.
+
+@lesson P1-12a
+title: Ôn tổng hợp P1-01 → P1-06
+formula: to be · danh từ số nhiều · a/an/the · hiện tại đơn (-s) · do/does · hiện tại tiếp diễn · there is/are
+theory:
+Bài ôn tổng hợp 6 chủ đề đầu. Trước khi làm, đọc lại 5 lỗi hay gặp nhất:
+- Thiếu to be: ~~The server down~~ → *The server **is** down.*
+- Quên -s ngôi 3: ~~The client want~~ → *The client **wants**.*
+- Thêm -s sau doesn't: ~~doesn't wants~~ → *doesn't **want**.*
+- Thiếu a/an: ~~We need new server~~ → *We need **a** new server.*
+- Dùng have thay there be: ~~It has three bugs~~ → ***There are** three bugs.*
+Mở sổ lỗi để xem lỗi trọng điểm của riêng bạn trước khi làm bài.
+ex: The server is down, so we are checking the logs. | Server sập nên chúng tôi đang kiểm tra log.
+ex: The client wants a demo, but he doesn't need a report. | Khách muốn demo nhưng không cần báo cáo.
+ex: There are three bugs in the login page. | Có 3 bug ở trang đăng nhập.
+ex: Does the team use Scrum? – Yes, it does. | Team có dùng Scrum không? – Có.
+ex: We usually deploy on Friday. | Chúng tôi thường deploy thứ Sáu.
+q: The database ___ slow today. | *is | are | does | Số ít + tính từ → is. | to_be
+q: We fixed five ___ yesterday. | bug | *bugs | bugses | Số nhiều → bugs. | plural_noun
+q: I have ___ idea for the new feature. | a | *an | the | idea bắt đầu bằng nguyên âm → an. | article_a_an
+q: The client ___ a weekly report. | need | *needs | needing | Ngôi 3 số ít → needs. | present_simple_s
+q: The app ___ work on old Android phones. | don't | *doesn't | isn't | Số ít + động từ thường → doesn't. | do_does
+q: ___ the developers use Docker? | Does | *Do | Are | Số nhiều → Do. | do_does
+q: Right now we ___ the new release. | test | *are testing | tests | Right now → tiếp diễn. | present_continuous
+q: ___ two blockers in this sprint. | There is | *There are | It has | Số nhiều → There are. | there_be
+q: I ___ what you mean. | am knowing | *know | knowing | know là động từ trạng thái. | simple_vs_continuous
+q: We found a bug in the API. ___ bug is serious. | A | *The | — | Nhắc lần hai → the. | article_the
+q: Fill in: She ___ (not / like) long meetings. | =doesn't like / does not like | Ngôi 3 số ít → doesn't + like. | do_does
+q: Fill in: How many testers ___ there in your team? | =are | How many + số nhiều → are there. | there_be
+a: My colleagues ___ very helpful. | is | *are | am | Số nhiều → are. | to_be
+a: We need more ___ about the users. | informations | *information | an information | Không đếm được. | plural_noun
+a: The BrSE ___ every email from the client. | read | *reads | reading | Ngôi 3 số ít → reads. | present_simple_s
+a: The tester ___ on the mobile app this week. | works | *is working | work | this week (tạm thời) → tiếp diễn. | simple_vs_continuous
+a: Fill in: ___ there a meeting this afternoon? | =Is | Số ít → Is there. | there_be
+write: Viết đoạn 5 câu giới thiệu dự án hiện tại: team, quy trình, tình hình tuần này, vấn đề đang có.
+v: helpful | hữu ích, nhiệt tình | My colleagues are very helpful.
+v: idea | ý tưởng | I have an idea for the new feature.
+v: serious | nghiêm trọng | The bug is serious.
+v: colleague | đồng nghiệp | My colleagues are helpful.
+v: log | nhật ký hệ thống | We are checking the logs.
+
+@lesson P1-12b
+title: Ôn tổng hợp P1-07 → P1-11
+formula: in/on/at · by/until · quá khứ đơn (was/were, -ed, bất quy tắc, did) · will / going to · can/should/must · so sánh
+theory:
+Bài ôn tổng hợp 5 chủ đề sau. Các lỗi hay gặp:
+- Quên đổi thì quá khứ: ~~Yesterday we deploy~~ → *Yesterday we **deployed**.*
+- Sai bất quy tắc: ~~sended, finded~~ → **sent, found**.
+- Động từ sau did/will/can/should không về nguyên mẫu: ~~didn't sent, will sends~~.
+- Nhầm by / until: deadline dùng **by**.
+- Nhầm mustn't (cấm) / don't have to (không cần).
+- So sánh: ~~more cheaper~~ → **cheaper**.
+ex: We deployed the hotfix on Friday at 10 PM. | Chúng tôi deploy hotfix lúc 10 giờ tối thứ Sáu.
+ex: The tester found a bug, so we didn't release. | Tester tìm thấy bug nên chúng tôi không phát hành.
+ex: We will send the report by Monday. | Chúng tôi sẽ gửi báo cáo trước thứ Hai.
+ex: You mustn't share the data, but you don't have to encrypt the test files. | Cấm chia sẻ dữ liệu, nhưng không cần mã hoá file test.
+ex: Option B is cheaper and the most flexible. | Phương án B rẻ hơn và linh hoạt nhất.
+q: The kick-off is ___ Monday ___ 9 AM. | in / at | *on / at | at / on | Thứ → on; giờ → at. | prep_time
+q: Please send the invoice ___ Friday. (chậm nhất) | until | *by | in | Deadline → by. | prep_deadline
+q: Yesterday the client ___ the spec. | approve | *approved | approves | Quá khứ → approved. | past_regular
+q: I ___ the file to you an hour ago. | sended | *sent | send | send → sent. | past_irregular
+q: We didn't ___ the root cause. | found | *find | finding | didn't + V nguyên mẫu. | past_neg_q
+q: The servers ___ down for two hours last night. | was | *were | are | Số nhiều, quá khứ → were. | past_be
+q: OK, I ___ call the client now. | am going | *will | going to | Quyết định ngay → will. | future_will
+q: The meeting is optional. You ___ join. | mustn't | *don't have to | must | Không cần → don't have to. | modal_must
+q: Could you ___ the document? | updates | *update | to update | Could + V nguyên mẫu. | modal_can
+q: Option A is ___ than option B. | more cheap | *cheaper | the cheapest | So sánh hơn → cheaper. | comparative
+q: Fill in: This is the ___ (good) solution for the client. | =best | good → the best. | superlative
+q: Fill in: We ___ (have to) work late yesterday. | =had to | Quá khứ → had to. | modal_must
+a: The release is ___ April 15. | in | *on | at | Ngày → on. | prep_time
+a: The tester ___ two critical bugs last week. | finded | *found | find | find → found. | past_irregular
+a: We ___ going to migrate the database next month. | is | *are | will | We → are. | going_to
+a: You ___ commit passwords to Git. | don't have to | *mustn't | should | Cấm → mustn't. | modal_must
+a: Fill in: We ___ fix this first. It is critical. (nên) | =should | Đề xuất → should. | modal_should
+write: Viết báo cáo ngắn 5 câu về tuần trước và kế hoạch tuần sau (quá khứ đơn + will/going to + by).
+v: encrypt | mã hoá | You don't have to encrypt the test files.
+v: report | báo cáo | We will send the report by Monday.
+v: commit | đưa code lên kho | You mustn't commit passwords to Git.
+v: solution | giải pháp | This is the best solution.
+v: plan | kế hoạch | Here is the plan for next week.
+
+@lesson P1-12c
+write: Viết đoạn 5 câu: giới thiệu dự án, việc tuần trước (quá khứ), việc đang làm (tiếp diễn), kế hoạch tuần sau (will / going to), một đề xuất (should). Dán vào project để Claude chấm.
+q: I ___ the PM of this project. | *am | is | are | I → am. | to_be
+q: The developers ___ in the meeting room now. | is | *are | am | Số nhiều → are. | to_be
+q: We found two ___ in the API. | issue | *issues | issuees | Số nhiều → issues. | plural_noun
+q: She is ___ excellent tester. | a | *an | the | excellent bắt đầu bằng nguyên âm → an. | article_a_an
+q: Please check ___ report I sent yesterday. | a | *the | — | Đã xác định → the. | article_the
+q: The client ___ English and Japanese. | speak | *speaks | speaking | Ngôi 3 số ít → speaks. | present_simple_s
+q: We ___ check the logs every morning. | usually are | *usually | are usually | Trạng từ trước động từ thường. | adverb_freq
+q: The tester ___ have admin access. | don't | *doesn't | isn't | Số ít → doesn't. | do_does
+q: ___ do you deploy? – Every Friday. | What | *When | Who | Hỏi thời gian → When. | question_word
+q: Be quiet. The client ___ . | presents | *is presenting | present | Đang diễn ra → is presenting. | present_continuous
+q: We ___ more time for testing. | are needing | *need | needs | need là động từ trạng thái. | simple_vs_continuous
+q: ___ a problem with the VPN. | There are | *There is | It has | Số ít → There is. | there_be
+q: How ___ developers are there? | much | *many | lot | Đếm được → many. | there_be
+q: The demo is ___ Thursday. | in | *on | at | Thứ → on. | prep_time
+q: The go-live is ___ Q4. | on | at | *in | Quý → in. | prep_time
+q: Please reply ___ tomorrow. (chậm nhất) | until | *by | on | Deadline → by. | prep_deadline
+q: The server is down ___ 6 PM. (kéo dài) | by | *until | at | Kéo dài → until. | prep_deadline
+q: The servers ___ slow yesterday. | was | *were | are | Số nhiều, quá khứ → were. | past_be
+q: The client ___ the design last week. | approve | *approved | approves | Quá khứ → approved. | past_regular
+q: Minh ___ the unit tests yesterday. | writed | *wrote | write | write → wrote. | past_irregular
+q: ___ you send the invoice last month? | Do | *Did | Were | Quá khứ → Did. | past_neg_q
+q: We didn't ___ the deadline. | missed | *miss | misses | didn't + V nguyên mẫu. | past_neg_q
+q: Don't worry, I ___ fix it today. | going to | *will | am fix | Hứa hẹn → will. | future_will
+q: Look at the chart. We ___ miss the deadline. | will to | *are going to | going | Bằng chứng → going to. | going_to
+q: ___ you send us the API document, please? | Do | *Could | Should to | Nhờ lịch sự → Could. | modal_can
+q: I think we ___ postpone the release. | must to | *should | shoulds | Đề xuất → should. | modal_should
+q: You ___ share client data outside the company. | don't have to | *mustn't | should | Cấm → mustn't. | modal_must
+q: This server is ___ than the old one. | more fast | *faster | fastest | So sánh hơn → faster. | comparative
+q: This is ___ important risk. | the more | *the most | most | So sánh nhất → the most. | superlative
+q: Fill in: The project ___ (begin) in January. | =began | begin → began. | past_irregular

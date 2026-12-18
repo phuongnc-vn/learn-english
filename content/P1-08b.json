@@ -1,0 +1,253 @@
+{
+ "id": "P1-08b",
+ "phase": "P1",
+ "topic": "P1-08",
+ "title": "Quá khứ đơn: động từ có quy tắc (-ed)",
+ "type": "lesson",
+ "theory_md": "## 1. Quá khứ đơn với động từ có quy tắc\nQuá khứ đơn (Past Simple) dùng cho hành động **đã xảy ra và kết thúc** tại một thời điểm trong quá khứ. Với **động từ có quy tắc**, chỉ cần thêm **-ed**:\n*We **deployed** the app yesterday.* (Chúng tôi đã deploy ứng dụng hôm qua)\nTiếng Việt dùng \"đã\", tiếng Anh thay đổi **chính động từ**.\n\n## 2. Quy tắc thêm -ed\n| Trường hợp | Cách thêm | Ví dụ |\n|---|---|---|\n| Thông thường | + ed | deploy → deployed, fix → fixed, test → tested |\n| Kết thúc bằng -e | + d | update → updated, release → released, approve → approved |\n| Phụ âm + y | đổi y → i + ed | try → tried, apply → applied, reply → replied |\n| Nguyên âm + y | + ed bình thường | delay → delayed, deploy → deployed |\n| Một nguyên âm + một phụ âm (từ ngắn, nhấn cuối) | gấp đôi phụ âm + ed | plan → planned, stop → stopped, commit → committed |\n\n## 3. Cách đọc đuôi -ed\n| Âm cuối của động từ | Đọc là | Ví dụ |\n|---|---|---|\n| /t/ hoặc /d/ | /ɪd/ | tested, updated, needed |\n| Âm vô thanh (p, k, s, sh, ch, f) | /t/ | fixed, checked, stopped |\n| Còn lại | /d/ | deployed, planned, called |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We deploy the app yesterday. | We **deployed** the app yesterday. | Có yesterday phải dùng quá khứ. |\n| They planed the sprint. | They **planned** the sprint. | Gấp đôi n. |\n| She replyed to the email. | She **replied** to the email. | Phụ âm + y → ied. |\n| We was fixed the bug. | We **fixed** the bug. | Không thêm was trước động từ thường. |\n\n## 5. Lưu ý: chủ ngữ nào cũng giống nhau\nKhác với hiện tại đơn (thêm -s cho he/she/it), quá khứ đơn **giữ nguyên một dạng** cho mọi chủ ngữ: *I fixed, she fixed, they fixed.*\n\n> Mẹo: trong daily stand-up, phần \"Hôm qua tôi làm gì\" luôn dùng quá khứ đơn: *Yesterday I **finished** the login API and **reviewed** two pull requests.*\n\n## 6. Áp dụng trong công việc PM\n- Daily: *Yesterday I **updated** the schedule.*\n- Báo cáo khách hàng: *We **completed** the integration test on Monday.*\n- Ghi nhận: *The client **approved** the design last week.*\n",
+ "formula": "S + V-ed (mọi ngôi giống nhau)\nwork → worked · update → updated · plan → planned · try → tried",
+ "examples": [
+  {
+   "en": "We deployed the new version yesterday.",
+   "vi": "Hôm qua chúng tôi deploy bản mới."
+  },
+  {
+   "en": "The client approved the spec last week.",
+   "vi": "Tuần trước khách hàng duyệt đặc tả."
+  },
+  {
+   "en": "Minh fixed three bugs this morning.",
+   "vi": "Sáng nay Minh sửa 3 bug."
+  },
+  {
+   "en": "We planned the sprint on Monday.",
+   "vi": "Thứ Hai chúng tôi lên kế hoạch sprint."
+  },
+  {
+   "en": "The tester tried every case.",
+   "vi": "Tester đã thử mọi trường hợp."
+  },
+  {
+   "en": "The server stopped two hours ago.",
+   "vi": "Server ngừng chạy từ 2 tiếng trước."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We ___ the hotfix last night.",
+   "explain_vi": "deploy (nguyên âm + y) → deployed.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "deployed",
+    "deploied",
+    "deploy"
+   ],
+   "answer": 0,
+   "id": "P1-08b-q1"
+  },
+  {
+   "question": "The client ___ the estimate yesterday.",
+   "explain_vi": "approve tận cùng e → thêm d.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "approveed",
+    "approve",
+    "approved"
+   ],
+   "answer": 2,
+   "id": "P1-08b-q2"
+  },
+  {
+   "question": "Yesterday Lan ___ two bugs.",
+   "explain_vi": "yesterday → quá khứ.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "fixed",
+    "fixes",
+    "fix"
+   ],
+   "answer": 0,
+   "id": "P1-08b-q3"
+  },
+  {
+   "question": "We ___ the release carefully.",
+   "explain_vi": "plan → planned (gấp đôi n).",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "plan",
+    "planned",
+    "planed"
+   ],
+   "answer": 1,
+   "id": "P1-08b-q4"
+  },
+  {
+   "question": "The tester ___ to log in, but it failed.",
+   "explain_vi": "Phụ âm + y → ied.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "tried",
+    "try",
+    "tryed"
+   ],
+   "answer": 0,
+   "id": "P1-08b-q5"
+  },
+  {
+   "question": "The build ___ at 3 PM because of a test error.",
+   "explain_vi": "stop → stopped.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "stoped",
+    "stopped",
+    "stop"
+   ],
+   "answer": 1,
+   "id": "P1-08b-q6"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "last week → V-ed.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "Last week we tests the app.",
+    "Last week we test the app.",
+    "Last week we tested the app."
+   ],
+   "answer": 2,
+   "id": "P1-08b-q7"
+  },
+  {
+   "question": "He ___ the meeting minutes after the call.",
+   "explain_vi": "share → shared.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "share",
+    "shareed",
+    "shared"
+   ],
+   "answer": 2,
+   "id": "P1-08b-q8"
+  },
+  {
+   "question": "Fill in: We ___ (update) the database two days ago.",
+   "explain_vi": "update → updated.",
+   "errorType": "past_regular",
+   "kind": "fill_blank",
+   "answers": [
+    "updated"
+   ],
+   "id": "P1-08b-q9"
+  },
+  {
+   "question": "Fill in: The client ___ (call) me this morning.",
+   "explain_vi": "call → called.",
+   "errorType": "past_regular",
+   "kind": "fill_blank",
+   "answers": [
+    "called"
+   ],
+   "id": "P1-08b-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The team ___ the user stories last Monday.",
+   "explain_vi": "Quá khứ → reviewed.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "reviewed",
+    "review",
+    "reviews"
+   ],
+   "answer": 0,
+   "id": "P1-08b-a1"
+  },
+  {
+   "question": "We ___ the new rule in April.",
+   "explain_vi": "apply → applied.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "applyed",
+    "applied",
+    "apply"
+   ],
+   "answer": 1,
+   "id": "P1-08b-a2"
+  },
+  {
+   "question": "The tests ___ last night.",
+   "explain_vi": "Quá khứ → passed.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "passes",
+    "pass",
+    "passed"
+   ],
+   "answer": 2,
+   "id": "P1-08b-a3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "ago → quá khứ.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "Two days ago she merges the branch.",
+    "Two days ago she merge the branch.",
+    "Two days ago she merged the branch."
+   ],
+   "answer": 2,
+   "id": "P1-08b-a4"
+  },
+  {
+   "question": "Fill in: I ___ (ask) the BrSE about the spec yesterday.",
+   "explain_vi": "ask → asked.",
+   "errorType": "past_regular",
+   "kind": "fill_blank",
+   "answers": [
+    "asked"
+   ],
+   "id": "P1-08b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu báo cáo việc team đã làm hôm qua (động từ có quy tắc).",
+ "vocab": [
+  {
+   "en": "approve",
+   "vi": "phê duyệt",
+   "example": "The client approved the spec."
+  },
+  {
+   "en": "merge",
+   "vi": "gộp (code)",
+   "example": "She merged the branch."
+  },
+  {
+   "en": "apply",
+   "vi": "áp dụng",
+   "example": "We applied the new rule in April."
+  },
+  {
+   "en": "ago",
+   "vi": "trước đây (cách đây)",
+   "example": "The server stopped two hours ago."
+  },
+  {
+   "en": "hotfix",
+   "vi": "bản vá khẩn",
+   "example": "We deployed the hotfix last night."
+  }
+ ]
+}

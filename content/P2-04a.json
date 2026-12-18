@@ -1,0 +1,250 @@
+{
+ "id": "P2-04a",
+ "phase": "P2",
+ "topic": "P2-04",
+ "title": "Câu điều kiện loại 2: cấu trúc",
+ "type": "lesson",
+ "theory_md": "## 1. Câu điều kiện loại 2 là gì?\nCâu điều kiện loại 2 nói về tình huống **giả định, không có thật ở hiện tại** hoặc **khó xảy ra**.\n*If we **had** two more developers, we **could finish** earlier.* (Thực tế: chúng ta không có thêm 2 dev)\nDù dùng động từ quá khứ (had), câu này nói về **hiện tại hoặc tương lai**.\n\n## 2. Cấu trúc\n| Vế | Thì | Ví dụ |\n|---|---|---|\n| Vế If | Quá khứ đơn (V2) | If we **had** more time, |\n| Vế chính | would / could / might + V1 | we **would add** more tests. |\n\nVới to be, dùng **were** cho mọi chủ ngữ: *If I **were** you, I **would** ask the client.*\n\n## 3. So sánh loại 1 và loại 2\n| | Loại 1 | Loại 2 |\n|---|---|---|\n| Khả năng | Có thể xảy ra thật | Giả định, khó xảy ra, không có thật |\n| Vế If | Hiện tại đơn | Quá khứ đơn |\n| Vế chính | will | would / could |\n| Ví dụ | If we get budget, we will hire a tester. (có khả năng được duyệt) | If we had budget, we would hire a tester. (thực tế không có) |\n\n## 4. would và could\n- **would** = sẽ (kết quả giả định): *If the server were faster, users **would** be happier.*\n- **could** = có thể (khả năng giả định): *If we had the data, we **could** start today.*\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| If we have more time, we would... | If we **had** more time, we would... | Loại 2 dùng V2 ở vế If. |\n| If I was you, ... | If I **were** you, ... | Văn viết chuẩn dùng were. |\n| If we had more devs, we will finish. | ..., we **would** finish. | Loại 2 dùng would. |\n| If we would have time, ... | If we **had** time, ... | Không dùng would ở vế If. |\n\n> Mẹo: câu **If I were you, I would...** là cách khuyên rất lịch sự và tự nhiên. Hãy học thuộc.\n\n## 6. Áp dụng trong công việc PM\n- Giải thích hạn chế: *If we **had** a staging server, we **could** test earlier.*\n- Khuyên đồng nghiệp: *If I **were** you, I **would** split this task.*\n",
+ "formula": "If + S + V2 (quá khứ đơn), S + would / could + V\nVới to be: If I were ..., (dùng were cho mọi ngôi)",
+ "examples": [
+  {
+   "en": "If we had two more developers, we could finish earlier.",
+   "vi": "Nếu có thêm 2 dev, chúng tôi xong sớm hơn."
+  },
+  {
+   "en": "If I were you, I would ask the client first.",
+   "vi": "Nếu tôi là bạn, tôi sẽ hỏi khách trước."
+  },
+  {
+   "en": "If the budget were bigger, we would use AWS.",
+   "vi": "Nếu ngân sách lớn hơn, chúng tôi dùng AWS."
+  },
+  {
+   "en": "If we didn't have this deadline, we would refactor the code.",
+   "vi": "Nếu không có deadline này, chúng tôi sẽ refactor."
+  },
+  {
+   "en": "What would you do if the client cancelled the project?",
+   "vi": "Bạn sẽ làm gì nếu khách huỷ dự án?"
+  }
+ ],
+ "quiz": [
+  {
+   "question": "If we ___ more time, we would write more tests.",
+   "explain_vi": "Loại 2: If + quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will have",
+    "had",
+    "have"
+   ],
+   "answer": 1,
+   "id": "P2-04a-q1"
+  },
+  {
+   "question": "If I were you, I ___ talk to the client.",
+   "explain_vi": "Loại 2: would + V.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "would",
+    "will",
+    "am"
+   ],
+   "answer": 0,
+   "id": "P2-04a-q2"
+  },
+  {
+   "question": "If I ___ the PM, I would change the process.",
+   "explain_vi": "Loại 2 với to be → were.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "was being",
+    "were"
+   ],
+   "answer": 2,
+   "id": "P2-04a-q3"
+  },
+  {
+   "question": "If the team ___ bigger, we could split the work.",
+   "explain_vi": "Loại 2 → were.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "will be",
+    "were"
+   ],
+   "answer": 2,
+   "id": "P2-04a-q4"
+  },
+  {
+   "question": "We ___ use microservices if the system were larger.",
+   "explain_vi": "Loại 2: would + V.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "would",
+    "did",
+    "will"
+   ],
+   "answer": 0,
+   "id": "P2-04a-q5"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "If + quá khứ đơn, would + V.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "If we would have money, we would buy it.",
+    "If we had money, we would buy it.",
+    "If we have money, we would buy it."
+   ],
+   "answer": 1,
+   "id": "P2-04a-q6"
+  },
+  {
+   "question": "What ___ you do if the server crashed during the demo?",
+   "explain_vi": "Giả định → would.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "did",
+    "will",
+    "would"
+   ],
+   "answer": 2,
+   "id": "P2-04a-q7"
+  },
+  {
+   "question": "If the client ___ English, communication would be easier.",
+   "explain_vi": "Loại 2: If + quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "will speak",
+    "spoke",
+    "speaks"
+   ],
+   "answer": 1,
+   "id": "P2-04a-q8"
+  },
+  {
+   "question": "Fill in: If I ___ (be) the client, I would want a weekly report.",
+   "explain_vi": "Loại 2 với to be → were.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "were"
+   ],
+   "id": "P2-04a-q9"
+  },
+  {
+   "question": "Fill in: If we had a bigger budget, we ___ ___ (hire) a designer.",
+   "explain_vi": "Loại 2 → would/could + hire.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "would hire",
+    "could hire"
+   ],
+   "id": "P2-04a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "If the office ___ closer, I would come every day.",
+   "explain_vi": "Loại 2 → were.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "were",
+    "is",
+    "will be"
+   ],
+   "answer": 0,
+   "id": "P2-04a-a1"
+  },
+  {
+   "question": "If we ___ the source code, we could fix it ourselves.",
+   "explain_vi": "Loại 2 → had.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "answer": 1,
+   "id": "P2-04a-a2"
+  },
+  {
+   "question": "I ___ accept this offer if I were you.",
+   "explain_vi": "Loại 2 → would.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "am",
+    "would",
+    "will"
+   ],
+   "answer": 1,
+   "id": "P2-04a-a3"
+  },
+  {
+   "question": "Choose the situation that is NOT real now.",
+   "explain_vi": "Loại 2 = giả định không có thật.",
+   "errorType": "cond2",
+   "kind": "single_choice",
+   "options": [
+    "If I had a million dollars, I would start a company.",
+    "If you call, I will answer.",
+    "If it rains, we will cancel."
+   ],
+   "answer": 0,
+   "id": "P2-04a-a4"
+  },
+  {
+   "question": "Fill in: If the tool ___ (support) Japanese, we would use it.",
+   "explain_vi": "Loại 2 → quá khứ đơn.",
+   "errorType": "cond2",
+   "kind": "fill_blank",
+   "answers": [
+    "supported"
+   ],
+   "id": "P2-04a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu \"If I were the client / If we had more..., ...\" về dự án của bạn.",
+ "vocab": [
+  {
+   "en": "split the work",
+   "vi": "chia việc",
+   "example": "If the team were bigger, we could split the work."
+  },
+  {
+   "en": "cancel",
+   "vi": "huỷ",
+   "example": "What would you do if the client cancelled the project?"
+  },
+  {
+   "en": "offer",
+   "vi": "lời đề nghị",
+   "example": "I would accept this offer."
+  },
+  {
+   "en": "source code",
+   "vi": "mã nguồn",
+   "example": "If we had the source code, we could fix it."
+  },
+  {
+   "en": "designer",
+   "vi": "nhà thiết kế",
+   "example": "We would hire a designer."
+  }
+ ]
+}

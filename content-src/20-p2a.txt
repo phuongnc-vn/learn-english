@@ -1,0 +1,481 @@
+@lesson P2-01a
+title: Hiện tại hoàn thành: have / has + V3
+formula: I / You / We / They + have + V3\nHe / She / It / số ít + has + V3\nPhủ định: haven't / hasn't + V3 · Câu hỏi: Have / Has + S + V3?
+theory:
+Hiện tại hoàn thành nói về việc **đã xảy ra, kết quả còn liên quan đến hiện tại**, và **không nói thời điểm cụ thể**. Đây là thì PM dùng nhiều nhất khi **báo cáo tiến độ**.
+*We **have completed** 80% of the tasks.* (đến giờ đã xong 80%)
+**V3** (quá khứ phân từ):
+- Có quy tắc: giống V-ed: complete → complet**ed**, test → test**ed**
+- Bất quy tắc (cột 3): write → **written**, send → **sent**, find → **found**, do → **done**, make → **made**, take → **taken**, give → **given**, begin → **begun**, see → **seen**, build → **built**
+Ngôi 3 số ít dùng **has**: *The client **has approved** the spec.*
+ex: We have completed 80% of the tasks. | Chúng tôi đã hoàn thành 80% công việc.
+ex: The client has approved the spec. | Khách hàng đã duyệt đặc tả.
+ex: Minh has fixed all critical bugs. | Minh đã sửa hết bug nghiêm trọng.
+ex: We haven't received the test data. | Chúng tôi chưa nhận được dữ liệu test.
+ex: Have you sent the invoice? | Bạn đã gửi hoá đơn chưa?
+ex: The team has written the user manual. | Team đã viết xong hướng dẫn sử dụng.
+q: We ___ finished the design phase. | has | *have | are | We → have. | present_perfect
+q: The client ___ approved the budget. | have | *has | is | The client số ít → has. | present_perfect
+q: I have ___ the report to the client. | send | *sent | sended | send → sent (V3). | present_perfect
+q: The team has ___ the API document. | wrote | *written | write | write → written (V3). | present_perfect
+q: We ___ received the files yet. | hasn't | *haven't | didn't have | We → haven't + V3. | present_perfect
+q: ___ the tester checked the new build? | Have | *Has | Did has | the tester số ít → Has. | present_perfect
+q: Choose the correct sentence. | She has finish the task. | *She has finished the task. | She have finished the task. | has + V3. | present_perfect
+q: We have ___ a lot of progress this month. | make | *made | maked | make → made. | present_perfect
+q: Fill in: The developers ___ ___ (build) the new module. | =have built | Số nhiều → have + built. | present_perfect
+q: Fill in: The client ___ ___ (not / reply) to our email. | =hasn't replied / has not replied | Số ít, phủ định → hasn't replied. | present_perfect
+a: Lan ___ tested all the screens. | have | *has | is | Lan → has. | present_perfect
+a: We have ___ the root cause. | find | *found | finded | find → found. | present_perfect
+a: The project has ___ . | begin | *begun | began | begin → begun (V3). | present_perfect
+a: ___ you seen the new design? | Has | *Have | Did | you → Have. | present_perfect
+a: Fill in: I ___ ___ (do) the code review. | =have done / 've done | do → done. | present_perfect
+write: Viết 3 câu báo cáo những gì team ĐÃ làm được đến nay (have/has + V3).
+v: complete | hoàn thành | We have completed 80% of the tasks.
+v: progress | tiến độ | We have made a lot of progress.
+v: user manual | hướng dẫn sử dụng | The team has written the user manual.
+v: test data | dữ liệu kiểm thử | We haven't received the test data.
+v: design phase | giai đoạn thiết kế | We have finished the design phase.
+
+@lesson P2-01b
+title: Hiện tại hoàn thành với for / since
+formula: for + khoảng thời gian: for 3 months, for two weeks\nsince + mốc bắt đầu: since January, since 2024, since last sprint\nHow long have you + V3?
+theory:
+Hiện tại hoàn thành còn dùng cho việc **bắt đầu trong quá khứ và vẫn còn tiếp diễn**.
+- **for** + **khoảng** thời gian: *I **have worked** here **for** five years.*
+- **since** + **mốc** bắt đầu: *The server **has been** down **since** 9 AM.*
+Hỏi: ***How long have** you **worked** on this project?*
+Lỗi hay gặp của người Việt: dùng hiện tại đơn: ~~I work here for five years~~ → *I **have worked** here for five years.*
+ex: I have worked as a PM for five years. | Tôi làm PM được 5 năm.
+ex: The server has been down since 9 AM. | Server sập từ 9 giờ sáng.
+ex: We have used Backlog since 2022. | Chúng tôi dùng Backlog từ năm 2022.
+ex: She has been in the team for six months. | Cô ấy ở team được 6 tháng.
+ex: How long have you known the client? | Bạn biết khách hàng này bao lâu rồi?
+ex: We haven't had a release since March. | Từ tháng Ba chúng tôi chưa có bản phát hành nào.
+q: I have worked here ___ 2019. | for | *since | from | 2019 là mốc → since. | for_since
+q: We have used Laravel ___ six years. | since | *for | during | six years là khoảng → for. | for_since
+q: The API ___ down since this morning. | is | *has been | was | Bắt đầu quá khứ, còn tiếp → has been. | present_perfect
+q: Choose the correct sentence. | I know him for 3 years. | *I have known him for 3 years. | I knew him since 3 years. | Kéo dài đến nay → have known + for. | for_since
+q: She has been our BrSE ___ last April. | for | *since | ago | last April là mốc → since. | for_since
+q: How long ___ you worked on this project? | do | *have | did | How long + have + S + V3. | present_perfect
+q: We haven't deployed ___ two weeks. | since | *for | ago | two weeks là khoảng → for. | for_since
+q: The team ___ in this office since 2021. | is | *has been | was | Kéo dài đến nay → has been. | present_perfect
+q: Fill in: We have waited for the client's answer ___ Monday. | =since | Monday là mốc → since. | for_since
+q: Fill in: He has been sick ___ three days. | =for | three days là khoảng → for. | for_since
+a: The bug has existed ___ version 2.1. | for | *since | from | version 2.1 là mốc → since. | for_since
+a: They have worked together ___ a long time. | since | *for | ago | a long time là khoảng → for. | for_since
+a: Choose the correct sentence. | We use AWS since 2020. | *We have used AWS since 2020. | We used AWS since 2020. | Kéo dài đến nay + since → have used. | for_since
+a: I ___ this client for ten years. | know | *have known | am knowing | Kéo dài → have known. | present_perfect
+a: Fill in: The project has run ___ eighteen months. | =for | Khoảng → for. | for_since
+write: Viết 3 câu giới thiệu kinh nghiệm của bạn và team (for / since).
+v: experience | kinh nghiệm | I have five years of experience as a PM.
+v: exist | tồn tại | The bug has existed since version 2.1.
+v: work together | làm việc cùng nhau | They have worked together for a long time.
+v: How long | bao lâu | How long have you known the client?
+v: as | với vai trò là | I have worked as a PM for five years.
+
+@lesson P2-01c
+title: already / yet / just
+formula: already: đã (sớm hơn mong đợi) – câu khẳng định, giữa have và V3\nyet: chưa / ... chưa? – cuối câu phủ định và câu hỏi\njust: vừa mới – giữa have và V3
+theory:
+Ba từ đi cùng hiện tại hoàn thành, dùng hằng ngày khi cập nhật trạng thái công việc:
+- **already**: đã xong rồi. *We have **already** sent the report.*
+- **yet**: dùng ở **cuối câu phủ định** (chưa) và **câu hỏi** (... chưa?). *We haven't received it **yet**. Have you finished **yet**?*
+- **just**: vừa mới. *The client has **just** called.*
+Vị trí: already và just đứng **giữa have/has và V3**; yet đứng **cuối câu**.
+ex: We have already sent the report. | Chúng tôi đã gửi báo cáo rồi.
+ex: The client has just approved the change. | Khách hàng vừa duyệt thay đổi.
+ex: We haven't fixed the bug yet. | Chúng tôi chưa sửa bug đó.
+ex: Have you reviewed the PR yet? | Bạn review PR chưa?
+ex: The build has just finished. | Build vừa chạy xong.
+ex: I've already told the team. | Tôi đã nói với team rồi.
+q: We have ___ deployed the hotfix. You can check it now. | yet | *already | still | Đã xong rồi → already. | already_yet_just
+q: We haven't received the payment ___ . | already | *yet | just | Cuối câu phủ định → yet. | already_yet_just
+q: Have you finished the estimate ___ ? | already | *yet | just | Câu hỏi "... chưa?" → yet. | already_yet_just
+q: The client has ___ called. He wants a meeting now. | yet | *just | ever | Vừa mới → just. | already_yet_just
+q: Choose the correct sentence. | I have sent already the email. | *I have already sent the email. | I already have sent yet the email. | already giữa have và V3. | already_yet_just
+q: Choose the correct sentence. | We haven't yet finished testing yet. | *We haven't finished testing yet. | We have finished testing yet. | yet ở cuối câu phủ định. | already_yet_just
+q: The meeting has ___ started. Please join quickly. | yet | *just | already yet | Vừa bắt đầu → just. | already_yet_just
+q: ___ you sent the minutes yet? | Did | *Have | Are | Have + S + V3 + yet? | present_perfect
+q: Fill in: The tester has ___ found three bugs, and it's only 10 AM. (đã) | =already | Đã (sớm) → already. | already_yet_just
+q: Fill in: The client hasn't signed the contract ___ . | =yet | Cuối câu phủ định → yet. | already_yet_just
+a: I've ___ finished the slides. Do you want to see them? | yet | *just | still | Vừa xong → just. | already_yet_just
+a: Has the server restarted ___ ? | already | *yet | just | Câu hỏi → yet. | already_yet_just
+a: Don't send it. I've ___ sent it. | yet | *already | ever | Đã gửi rồi → already. | already_yet_just
+a: We haven't decided ___ . | already | *yet | just | Phủ định cuối câu → yet. | already_yet_just
+a: Fill in: The new tester has ___ arrived. She is in the lobby now. (vừa) | =just | Vừa mới → just. | already_yet_just
+write: Viết 3 câu cập nhật trạng thái công việc dùng already, yet, just.
+v: payment | khoản thanh toán | We haven't received the payment yet.
+v: minutes | biên bản họp | Have you sent the minutes yet?
+v: slides | bài trình chiếu | I've just finished the slides.
+v: decide | quyết định | We haven't decided yet.
+v: lobby | sảnh | She is in the lobby now.
+
+@lesson P2-01d
+title: Báo cáo tiến độ bằng hiện tại hoàn thành
+formula: Đã làm được: We have + V3 ...\nChưa làm: We haven't + V3 ... yet\nĐang làm: We are + V-ing ...\nKế hoạch: We will / are going to + V ...
+theory:
+Một báo cáo tiến độ (status report) thường có 4 phần, mỗi phần một thì:
+- **Done** – hiện tại hoàn thành: *We **have completed** the login and profile screens.*
+- **Not yet** – hiện tại hoàn thành phủ định + yet: *We **haven't started** the payment module **yet**.*
+- **In progress** – hiện tại tiếp diễn: *We **are testing** the search feature.*
+- **Next** – will / going to: *We **will start** UAT on May 10.*
+Khi có **thời điểm cụ thể trong quá khứ** (yesterday, on Monday) thì dùng **quá khứ đơn**, không dùng hiện tại hoàn thành (học kỹ ở P2-02).
+ex: We have completed the login and profile screens. | Chúng tôi đã xong màn hình đăng nhập và hồ sơ.
+ex: We haven't started the payment module yet. | Chúng tôi chưa bắt đầu module thanh toán.
+ex: We are currently testing the search feature. | Chúng tôi đang test tính năng tìm kiếm.
+ex: We will start UAT on May 10. | Chúng tôi sẽ bắt đầu UAT ngày 10/5.
+ex: So far, we have fixed 45 of 50 bugs. | Đến nay chúng tôi đã sửa 45/50 bug.
+ex: The overall progress is 70%. | Tiến độ tổng thể là 70%.
+q: Status report – Done: "We ___ the API integration." | complete | *have completed | are completing | Đã xong (đến nay) → have completed. | present_perfect
+q: Not yet: "We ___ the payment module yet." | didn't start | *haven't started | don't start | Chưa làm + yet → haven't started. | present_perfect
+q: In progress: "We ___ the search feature." | have tested | *are testing | tested | Đang làm → are testing. | present_continuous
+q: Next: "We ___ UAT on May 10." | have started | *will start | started | Kế hoạch → will start. | future_will
+q: "So far, we ___ 45 of 50 bugs." | fixed | *have fixed | fix | So far (đến nay) → have fixed. | present_perfect
+q: "The client ___ the design yet." | didn't approve | *hasn't approved | doesn't approve | yet + chưa → hasn't approved. | present_perfect
+q: Choose the best sentence for a status report. | We finish 3 screens. | *We have finished 3 screens. | We have finish 3 screens. | Đã xong đến nay → have finished. | present_perfect
+q: "The team ___ two new members this month." | have added | *has added | added yesterday | The team số ít; this month chưa hết → has added. | present_perfect
+q: Fill in: "We ___ ___ (deploy) version 1.2 to staging." (đã) | =have deployed | Đã làm → have deployed. | present_perfect
+q: Fill in: "We ___ (test) the mobile app this week." (đang) | =are testing / 're testing | Đang làm → are testing. | present_continuous
+a: Done: "The BrSE ___ the spec into Japanese." | translates | *has translated | is translate | Đã xong → has translated. | present_perfect
+a: Not yet: "We haven't ___ the test cases yet." | wrote | *written | write | haven't + V3 (written). | present_perfect
+a: Next: "We ___ the release notes next Monday." | have sent | *will send | sent | Kế hoạch → will send. | future_will
+a: "So far, the team ___ 30 user stories." | complete | *has completed | completing | So far → has completed. | present_perfect
+a: Fill in: "We ___ ___ (not / receive) the server account yet." | =haven't received / have not received | Chưa + yet → haven't received. | present_perfect
+write: Viết một status report 4 phần (Done / Not yet / In progress / Next), mỗi phần 1–2 câu, về dự án thật của bạn.
+v: status report | báo cáo tình trạng | Here is our weekly status report.
+v: so far | đến nay | So far, we have fixed 45 bugs.
+v: overall | tổng thể | The overall progress is 70%.
+v: integration | tích hợp | We have completed the API integration.
+v: in progress | đang thực hiện | The search feature is in progress.
+
+@lesson P2-02a
+title: Hiện tại hoàn thành hay quá khứ đơn: dấu hiệu thời gian
+formula: Quá khứ đơn: yesterday, last week, on Monday, in 2024, ago, when...\nHiện tại hoàn thành: already, yet, just, so far, ever, never, since, for (đến nay), this week (chưa hết)
+theory:
+Câu hỏi then chốt: **có mốc thời gian quá khứ đã kết thúc không?**
+- Có mốc cụ thể (yesterday, last Friday, two days ago, in May) → **quá khứ đơn**: *We **deployed** it **yesterday**.*
+- Không nói mốc, hoặc khoảng thời gian chưa kết thúc (so far, this week, today) → **hiện tại hoàn thành**: *We **have deployed** it.* / *We **have fixed** 10 bugs **this week**.*
+Sai rất phổ biến: ~~We have deployed it yesterday~~.
+Câu hỏi **When** luôn dùng quá khứ đơn: ***When did** you **send** it?* (không phải ~~When have you sent~~)
+ex: We deployed the hotfix yesterday. | Hôm qua chúng tôi đã deploy hotfix.
+ex: We have deployed three hotfixes this month. | Tháng này chúng tôi đã deploy 3 hotfix.
+ex: The client approved the spec last Friday. | Thứ Sáu tuần trước khách hàng đã duyệt đặc tả.
+ex: The client has approved the spec. | Khách hàng đã duyệt đặc tả (giờ đã có).
+ex: When did you send the invoice? | Bạn gửi hoá đơn khi nào?
+ex: Have you ever worked with a Japanese client? | Bạn đã bao giờ làm với khách Nhật chưa?
+q: We ___ the new version yesterday. | have released | *released | release | yesterday → quá khứ đơn. | pp_vs_past
+q: We ___ 15 bugs so far. | fixed | *have fixed | fix | so far → hiện tại hoàn thành. | pp_vs_past
+q: The client ___ the contract two days ago. | has signed | *signed | signs | ago → quá khứ đơn. | pp_vs_past
+q: When ___ the server crash? | has | *did | have | When → quá khứ đơn. | pp_vs_past
+q: I ___ the report. Here it is. | wrote yesterday | *have written | write | Kết quả hiện tại, không mốc → hiện tại hoàn thành. | pp_vs_past
+q: Choose the correct sentence. | We have met the client last Monday. | *We met the client last Monday. | We meet the client last Monday. | last Monday → quá khứ đơn. | pp_vs_past
+q: ___ you ever ___ with Scrum? | Did / worked | *Have / worked | Have / work | ever → hiện tại hoàn thành. | pp_vs_past
+q: This week we ___ two demos. (tuần chưa hết) | had last | *have had | has had | this week (chưa kết thúc) → have had. | pp_vs_past
+q: Fill in: The project ___ (start) in January 2026. | =started | in January 2026 → quá khứ đơn. | pp_vs_past
+q: Fill in: We ___ ___ (finish) 70% of the work so far. | =have finished | so far → have finished. | pp_vs_past
+a: The tester ___ the bug on Monday. | has found | *found | finds | on Monday → quá khứ đơn. | pp_vs_past
+a: I ___ never ___ to Japan. | did / been | *have / been | have / went | never (đến nay) → have been. | pp_vs_past
+a: When ___ you join the company? | have | *did | do | When → did. | pp_vs_past
+a: We ___ the budget yet. | didn't receive | *haven't received | don't receive | yet → hiện tại hoàn thành. | pp_vs_past
+a: Fill in: She ___ (leave) the company last year. | =left | last year → quá khứ đơn. | pp_vs_past
+write: Viết 2 cặp câu về cùng một việc: một câu có mốc quá khứ (quá khứ đơn), một câu không mốc / so far (hiện tại hoàn thành).
+v: ever | đã từng | Have you ever worked with a Japanese client?
+v: release | phát hành | We released the new version yesterday.
+v: crash | sập | When did the server crash?
+v: sign | ký | The client signed the contract.
+v: leave the company | nghỉ việc | She left the company last year.
+
+@lesson P2-02b
+title: Hiện tại hoàn thành và quá khứ đơn trong báo cáo tuần
+formula: Tổng kết đến nay: have / has + V3\nChi tiết sự việc có ngày: V2 (quá khứ đơn)\nWe have completed sprint 5. We demoed it on Friday.
+theory:
+Mẫu viết báo cáo hay gặp: **câu tổng kết** dùng hiện tại hoàn thành, **câu chi tiết** có ngày giờ dùng quá khứ đơn.
+*We **have completed** sprint 5. We **demoed** the new features **on Friday**, and the client **gave** positive feedback.*
+*There **has been** an incident this week. The database **stopped** **at 3 AM on Tuesday**.*
+Khi kể **chuỗi sự việc** đã qua (incident report), dùng quá khứ đơn liên tục.
+ex: We have completed sprint 5. | Chúng tôi đã hoàn thành sprint 5.
+ex: We demoed the new features on Friday. | Chúng tôi đã demo tính năng mới vào thứ Sáu.
+ex: There has been an incident this week. | Tuần này đã có một sự cố.
+ex: The database stopped at 3 AM on Tuesday. | Database ngừng lúc 3 giờ sáng thứ Ba.
+ex: We restarted it and the service came back at 3:40 AM. | Chúng tôi khởi động lại và dịch vụ trở lại lúc 3:40.
+ex: Since then, we have added more monitoring. | Từ đó đến nay chúng tôi đã thêm giám sát.
+q: "We ___ sprint 6. Here is the summary." | completed last | *have completed | complete | Tổng kết, không mốc → have completed. | pp_vs_past
+q: "We ___ it to the client on Thursday." | have demoed | *demoed | demo | on Thursday → quá khứ đơn. | pp_vs_past
+q: "There ___ two incidents this month." | were last | *have been | are | this month (chưa hết) → have been. | pp_vs_past
+q: "The server ___ at 2 AM on Sunday." | has stopped | *stopped | stops | Mốc cụ thể → quá khứ đơn. | pp_vs_past
+q: "We ___ the server and it ___ normally." | have restarted / worked | *restarted / worked | restart / works | Chuỗi sự việc quá khứ → quá khứ đơn. | pp_vs_past
+q: "Since then, we ___ monitoring alerts." | added | *have added | add | Since then (đến nay) → have added. | pp_vs_past
+q: "The client ___ positive feedback after the demo yesterday." | has given | *gave | gives | yesterday → quá khứ đơn. | pp_vs_past
+q: "So far, no other users ___ the problem." | reported | *have reported | report | So far → have reported. | pp_vs_past
+q: Fill in: "We ___ (find) the root cause on Wednesday." | =found | on Wednesday → found. | pp_vs_past
+q: Fill in: "The issue ___ ___ (not / happen) again since Wednesday." | =hasn't happened / has not happened | since → hiện tại hoàn thành. | pp_vs_past
+a: "We ___ 12 user stories in this sprint." | finished last | *have finished | finish | Sprint đang tổng kết → have finished. | pp_vs_past
+a: "The tester ___ a security bug on May 3." | has reported | *reported | reports | Ngày cụ thể → quá khứ đơn. | pp_vs_past
+a: "We ___ a hotfix the same day." | have released | *released | release | Chuỗi sự việc có mốc → quá khứ đơn. | pp_vs_past
+a: "Since the fix, the error rate ___ to 0.1%." | dropped | *has dropped | drops | Since → hiện tại hoàn thành. | pp_vs_past
+a: Fill in: "We ___ (meet) the client last Tuesday to discuss the scope." | =met | last Tuesday → met. | pp_vs_past
+write: Viết một incident report ngắn 4–5 câu: tổng kết (hiện tại hoàn thành), diễn biến có giờ (quá khứ đơn), biện pháp từ đó đến nay (since then).
+v: incident | sự cố | There has been an incident this week.
+v: summary | tóm tắt | Here is the summary.
+v: monitoring | giám sát | We have added more monitoring.
+v: alert | cảnh báo | We have added monitoring alerts.
+v: error rate | tỉ lệ lỗi | The error rate has dropped to 0.1%.
+
+@lesson P2-02c
+title: Luyện tổng hợp: hiện tại hoàn thành và quá khứ đơn
+formula: Mốc đã kết thúc → V2\nKhông mốc / đến nay / chưa kết thúc → have + V3
+theory:
+Bài luyện tổng hợp. Mỗi câu hãy tìm **dấu hiệu thời gian** trước khi chọn:
+- yesterday, last ..., ago, on/in + mốc, When...? → **quá khứ đơn**
+- already, yet, just, so far, ever, never, for/since (đến nay), this week/today (chưa hết) → **hiện tại hoàn thành**
+- Không có dấu hiệu nhưng nhấn mạnh **kết quả hiện tại** → hiện tại hoàn thành
+ex: I have just sent the minutes. You can read them now. | Tôi vừa gửi biên bản. Bạn đọc được rồi.
+ex: I sent the minutes at 5 PM yesterday. | Tôi gửi biên bản lúc 5 giờ chiều qua.
+ex: We have worked with this client since 2023. | Chúng tôi làm với khách hàng này từ 2023.
+ex: We started working with this client in 2023. | Chúng tôi bắt đầu làm với khách hàng này năm 2023.
+ex: Have you finished the test yet? | Bạn test xong chưa?
+q: I ___ the spec two days ago. | have read | *read | reads | ago → quá khứ đơn. | pp_vs_past
+q: We ___ with this client since 2023. | worked | *have worked | work | since → hiện tại hoàn thành. | pp_vs_past
+q: She ___ already ___ the estimate. | did / send | *has / sent | has / send | already → has + V3. | already_yet_just
+q: When ___ the client ___ the change? | has / requested | *did / request | did / requested | When → did + V nguyên mẫu. | pp_vs_past
+q: We ___ any complaints so far. | didn't get | *haven't got | don't get | so far → hiện tại hoàn thành. | pp_vs_past
+q: The team ___ the release last night. | has done | *did | does | last night → quá khứ đơn. | pp_vs_past
+q: I ___ never ___ a PMP exam. | did / take | *have / taken | have / took | never → have + V3. | pp_vs_past
+q: The PM ___ the meeting 10 minutes ago. | has left | *left | leaves | ago → quá khứ đơn. | pp_vs_past
+q: Fill in: We ___ ___ (be) busy since Monday. | =have been | since → have been. | pp_vs_past
+q: Fill in: The client ___ (call) me at 8 AM this morning. | =called | Mốc cụ thể đã qua → called. | pp_vs_past
+a: We ___ the server in 2024. | have bought | *bought | buy | in 2024 → quá khứ đơn. | pp_vs_past
+a: I ___ just ___ the bug. | did / fix | *have / fixed | have / fix | just → have + V3. | already_yet_just
+a: ___ you ever ___ in Japan? | Did / work | *Have / worked | Have / work | ever → have + V3. | pp_vs_past
+a: The tester ___ two bugs this morning. (bây giờ đã chiều) | has found | *found | finds | Buổi sáng đã kết thúc → quá khứ đơn. | pp_vs_past
+a: Fill in: We ___ ___ (not / finish) the migration yet. | =haven't finished / have not finished | yet → haven't finished. | pp_vs_past
+write: Viết 4 câu về lịch sử dự án: 2 câu quá khứ đơn có mốc, 2 câu hiện tại hoàn thành (since / so far).
+v: complaint | phàn nàn, khiếu nại | We haven't got any complaints so far.
+v: request a change | yêu cầu thay đổi | When did the client request the change?
+v: exam | kỳ thi | I have never taken a PMP exam.
+v: migration | chuyển đổi dữ liệu | We haven't finished the migration yet.
+v: since then | từ đó đến nay | Since then, we have added monitoring.
+
+@lesson P2-03a
+title: Câu điều kiện loại 1: cấu trúc
+formula: If + S + V (hiện tại đơn), S + will + V\nS + will + V + if + S + V (hiện tại đơn)
+theory:
+Câu điều kiện loại 1 nói về **điều có thể xảy ra** ở hiện tại/tương lai và **kết quả của nó**. PM dùng để nói **rủi ro và hệ quả**.
+*If the API **is** late, we **will miss** the deadline.*
+Quy tắc quan trọng: mệnh đề **If** dùng **hiện tại đơn**, **không** dùng will: ~~If the API will be late~~.
+Mệnh đề kết quả có thể dùng will, can, may, might, should hoặc câu mệnh lệnh:
+- *If you **have** any questions, please **contact** me.*
+- *If we **get** the data today, we **can start** tomorrow.*
+Đảo vị trí được: *We will miss the deadline **if** the API is late.* (không cần dấu phẩy)
+ex: If the API is late, we will miss the deadline. | Nếu API trễ, chúng ta sẽ trễ deadline.
+ex: If you have any questions, please contact me. | Nếu có câu hỏi, vui lòng liên hệ tôi.
+ex: If we get the data today, we can start tomorrow. | Nếu hôm nay có dữ liệu, mai chúng tôi bắt đầu được.
+ex: We will add two developers if the scope increases. | Chúng tôi sẽ thêm 2 dev nếu phạm vi tăng.
+ex: If the test fails, the pipeline stops. | Nếu test lỗi, pipeline dừng.
+ex: If the client agrees, we will start next week. | Nếu khách đồng ý, tuần sau chúng tôi bắt đầu.
+q: If the client ___ the spec today, we will start coding tomorrow. | will approve | *approves | approved | Mệnh đề If loại 1 → hiện tại đơn. | cond1
+q: If the server goes down, we ___ the backup. | use | *will use | used | Kết quả → will + V. | cond1
+q: If you ___ any problems, please call me. | will have | *have | had | Mệnh đề If → hiện tại đơn. | cond1
+q: We ___ the deadline if the API is late. | miss | *will miss | missed | Kết quả → will + V. | cond1
+q: Choose the correct sentence. | If it will rain, we will cancel. | *If it rains, we will cancel. | If it rains, we cancel will. | If + hiện tại đơn, will + V. | cond1
+q: If we ___ more testers, we can finish UAT earlier. | will get | *get | got | Mệnh đề If → hiện tại đơn. | cond1
+q: If the budget ___ , we will reduce the scope. | will decrease | *decreases | decrease | budget số ít → decreases. | cond1
+q: The client will be angry if we ___ the release again. | will delay | *delay | delayed | Mệnh đề if → hiện tại đơn. | cond1
+q: Fill in: If the test ___ (pass), we will deploy tonight. | =passes | Mệnh đề If, số ít → passes. | cond1
+q: Fill in: If you send the data, we ___ ___ (check) it today. | =will check / 'll check | Kết quả → will check. | cond1
+a: If the build ___ , the team will get an alert. | will fail | *fails | failed | Mệnh đề If → hiện tại đơn. | cond1
+a: If we start late, we ___ overtime. | need | *will need | needed | Kết quả → will need. | cond1
+a: Choose the correct sentence. | If the client will call, tell me. | *If the client calls, tell me. | If the client called, tell me. | If + hiện tại đơn; kết quả là mệnh lệnh. | cond1
+a: We will finish on time if nothing ___ . | will change | *changes | changed | Mệnh đề if → hiện tại đơn. | cond1
+a: Fill in: If the client ___ (agree), we will sign the contract next week. | =agrees | Số ít → agrees. | cond1
+write: Viết 3 câu điều kiện loại 1 về các tình huống có thể xảy ra trong dự án và hệ quả.
+v: contact | liên hệ | Please contact me if you have questions.
+v: pipeline | quy trình CI/CD | If the test fails, the pipeline stops.
+v: reduce | giảm | We will reduce the scope.
+v: overtime | làm thêm giờ | If we start late, we will need overtime.
+v: agree | đồng ý | If the client agrees, we will start.
+
+@lesson P2-03b
+title: unless và as long as
+formula: unless = if ... not: Unless + S + V (khẳng định), S + will + V\nWe will miss the deadline unless we get the data today.\nas long as = miễn là
+theory:
+**unless** = **if ... not** (trừ khi). Sau unless dùng câu **khẳng định**.
+- *We will miss the deadline **unless** we **get** the data today.*
+- = *We will miss the deadline **if** we **don't get** the data today.*
+Lỗi hay gặp: dùng phủ định sau unless: ~~unless we don't get~~ → hai lần phủ định.
+**as long as** = miễn là (điều kiện đủ): *We can deliver on time **as long as** the scope doesn't change.*
+ex: We will miss the deadline unless we get the data today. | Sẽ trễ deadline trừ khi hôm nay có dữ liệu.
+ex: Unless the client confirms, we can't start. | Trừ khi khách xác nhận, chúng tôi không bắt đầu được.
+ex: We can deliver on time as long as the scope doesn't change. | Có thể bàn giao đúng hạn miễn là phạm vi không đổi.
+ex: Don't deploy unless all tests pass. | Đừng deploy trừ khi mọi test đều pass.
+ex: The server will stop unless we add more memory. | Server sẽ dừng trừ khi thêm RAM.
+q: We can't start ___ the client signs the contract. | if | *unless | as long | Trừ khi → unless. | unless
+q: Unless we ___ more people, we will be late. | don't get | *get | will get | Sau unless dùng khẳng định, hiện tại đơn. | unless
+q: "Unless you hurry" means: | If you hurry | *If you don't hurry | As long as you hurry | unless = if not. | unless
+q: Don't merge ___ the reviewer approves. | if | *unless | so | Đừng merge trừ khi được duyệt → unless. | unless
+q: We will finish on time ___ the requirements don't change. | unless | *as long as | because | Miễn là không đổi → as long as. | unless
+q: Choose the correct sentence. | Unless the tests don't pass, we won't deploy. | *Unless the tests pass, we won't deploy. | Unless the tests will pass, we won't deploy. | unless + khẳng định, hiện tại đơn. | unless
+q: The app will crash ___ we fix the memory leak. | if | *unless | as long as | Sẽ crash trừ khi sửa → unless. | unless
+q: If we don't get approval, we can't continue. = ___ we get approval, we can't continue. | If | *Unless | As long as | if ... not = unless. | unless
+q: Fill in: We won't release ___ all critical bugs are fixed. (trừ khi) | =unless | Trừ khi → unless. | unless
+q: Fill in: Unless the client ___ (reply) today, we will postpone the meeting. | =replies | unless + hiện tại đơn khẳng định. | unless
+a: ___ we test it, we can't be sure. | If | *Unless | As long as | Trừ khi test → Unless. | unless
+a: Unless the budget ___ , we can't hire more people. | doesn't increase | *increases | will increase | unless + khẳng định. | unless
+a: You can work from home ___ you join the daily meeting. | unless | *as long as | because | Miễn là → as long as. | unless
+a: "We'll be late unless we start now" = We'll be late ___ . | if we start now | *if we don't start now | as long as we start now | unless = if not. | unless
+a: Fill in: Don't send the invoice ___ the client accepts the delivery. | =unless | Đừng ... trừ khi → unless. | unless
+write: Viết 3 câu nêu điều kiện tiên quyết với khách hàng (unless / as long as).
+v: confirm | xác nhận | Unless the client confirms, we can't start.
+v: memory leak | rò rỉ bộ nhớ | We must fix the memory leak.
+v: hurry | vội, nhanh lên | We'll be late unless we hurry.
+v: delivery | sự bàn giao | The client accepts the delivery.
+v: reviewer | người review | Don't merge unless the reviewer approves.
+
+@lesson P2-03c
+title: Nói về rủi ro bằng câu điều kiện loại 1
+formula: Risk: If + nguyên nhân (hiện tại đơn), + tác động (will / may / might + V)\nMitigation: To reduce this risk, we will + V
+theory:
+Câu điều kiện loại 1 là cách tự nhiên nhất để mô tả một **rủi ro** trong risk register:
+*If the client **delays** the UAT feedback, the go-live **will slip** by two weeks.*
+Mức độ chắc chắn ở mệnh đề kết quả:
+- **will**: chắc chắn xảy ra
+- **may / might**: có thể (ít chắc chắn hơn)
+Sau đó nêu biện pháp: *To reduce this risk, we **will send** a reminder every Monday.*
+ex: If the client delays the feedback, the go-live will slip by two weeks. | Nếu khách chậm phản hồi, go-live trễ 2 tuần.
+ex: If the key developer leaves, we may lose knowledge of the module. | Nếu dev chính nghỉ, có thể mất kiến thức về module.
+ex: If the third-party API changes, we might need extra effort. | Nếu API bên thứ 3 đổi, có thể cần thêm công.
+ex: To reduce this risk, we will send a reminder every Monday. | Để giảm rủi ro này, chúng tôi sẽ nhắc mỗi thứ Hai.
+ex: If the risk happens, we will use the buffer of five days. | Nếu rủi ro xảy ra, chúng tôi dùng 5 ngày dự phòng.
+q: If the vendor ___ the hardware late, the project will slip. | will deliver | *delivers | delivered | Mệnh đề If → hiện tại đơn. | cond1
+q: If the key developer leaves, we ___ lose important knowledge. (có thể) | will must | *may | are | Có thể → may. | cond1
+q: Which word shows the result is less certain? | will | *might | must | might = có thể, ít chắc chắn. | cond1
+q: "If the client changes the scope, the cost ___ ." | increase | *will increase | increased | Kết quả → will + V. | cond1
+q: "___ reduce this risk, we will hold weekly reviews." | For | *To | By | Mục đích → To + V. | vocab_pm
+q: If the test environment ___ ready by Monday, we will start testing. | will be | *is | was | Mệnh đề If → hiện tại đơn. | cond1
+q: If we ___ the requirement early, we will avoid rework. | will clarify | *clarify | clarified | Mệnh đề If → hiện tại đơn. | cond1
+q: "If the risk happens, we ___ the buffer." | use will | *will use | used | will + V. | cond1
+q: Fill in: If the API documentation ___ (be) wrong, the integration will take longer. | =is | Mệnh đề If, số ít → is. | cond1
+q: Fill in: If the server load increases, the response time ___ (might / go up). | =might go up | might + V nguyên mẫu. | cond1
+a: If the client ___ the test data, we can't start UAT. | won't provide | *doesn't provide | didn't provide | Mệnh đề If → hiện tại đơn (phủ định). | cond1
+a: If two people get sick, the sprint ___ fail. (có thể) | will must | *might | is | Có thể → might. | cond1
+a: If the license ___ , the system will stop. | will expire | *expires | expired | Mệnh đề If → hiện tại đơn. | cond1
+a: "To ___ this risk, we will train a backup developer." | reducing | *reduce | reduces | To + V nguyên mẫu. | vocab_pm
+a: Fill in: If the scope ___ (grow), we will need a change request. | =grows | Số ít → grows. | cond1
+write: Viết 2 rủi ro thật của dự án bạn theo mẫu: If ..., ... will/may ... . To reduce this risk, we will ... .
+v: risk register | danh sách rủi ro | We add this risk to the risk register.
+v: slip | trễ (tiến độ) | The go-live will slip by two weeks.
+v: rework | làm lại | We will avoid rework.
+v: vendor | nhà cung cấp | The vendor delivers the hardware late.
+v: expire | hết hạn | If the license expires, the system will stop.
+
+@lesson P2-04a
+title: Câu điều kiện loại 2: cấu trúc
+formula: If + S + V2 (quá khứ đơn), S + would / could + V\nVới to be: If I were ..., (dùng were cho mọi ngôi)
+theory:
+Câu điều kiện loại 2 nói về điều **không có thật** hoặc **khó xảy ra** ở hiện tại, và kết quả **giả định**.
+*If we **had** two more developers, we **could finish** earlier.* (thực tế: không có thêm dev)
+Cấu trúc: **If + quá khứ đơn**, **would / could + V**.
+- Với to be, dùng **were** cho mọi ngôi (văn viết): *If I **were** you, I **would** ask the client.*
+- Không dùng would trong mệnh đề If: ~~If we would have~~.
+So sánh:
+- Loại 1 (có thể thật): *If we **get** more budget, we **will** hire.*
+- Loại 2 (giả định): *If we **got** more budget, we **would** hire.* (nhưng khả năng thấp)
+ex: If we had two more developers, we could finish earlier. | Nếu có thêm 2 dev, chúng tôi xong sớm hơn.
+ex: If I were you, I would ask the client first. | Nếu tôi là bạn, tôi sẽ hỏi khách trước.
+ex: If the budget were bigger, we would use AWS. | Nếu ngân sách lớn hơn, chúng tôi dùng AWS.
+ex: If we didn't have this deadline, we would refactor the code. | Nếu không có deadline này, chúng tôi sẽ refactor.
+ex: What would you do if the client cancelled the project? | Bạn sẽ làm gì nếu khách huỷ dự án?
+q: If we ___ more time, we would write more tests. | have | *had | will have | Loại 2: If + quá khứ đơn. | cond2
+q: If I were you, I ___ talk to the client. | will | *would | am | Loại 2: would + V. | cond2
+q: If I ___ the PM, I would change the process. | was being | *were | am | Loại 2 với to be → were. | cond2
+q: If the team ___ bigger, we could split the work. | is | *were | will be | Loại 2 → were. | cond2
+q: We ___ use microservices if the system were larger. | will | *would | did | Loại 2: would + V. | cond2
+q: Choose the correct sentence. | If we would have money, we would buy it. | *If we had money, we would buy it. | If we have money, we would buy it. | If + quá khứ đơn, would + V. | cond2
+q: What ___ you do if the server crashed during the demo? | will | *would | did | Giả định → would. | cond2
+q: If the client ___ English, communication would be easier. | speaks | *spoke | will speak | Loại 2: If + quá khứ đơn. | cond2
+q: Fill in: If I ___ (be) the client, I would want a weekly report. | =were | Loại 2 với to be → were. | cond2
+q: Fill in: If we had a bigger budget, we ___ ___ (hire) a designer. | =would hire / could hire | Loại 2 → would/could + hire. | cond2
+a: If the office ___ closer, I would come every day. | is | *were | will be | Loại 2 → were. | cond2
+a: If we ___ the source code, we could fix it ourselves. | have | *had | will have | Loại 2 → had. | cond2
+a: I ___ accept this offer if I were you. | will | *would | am | Loại 2 → would. | cond2
+a: Choose the situation that is NOT real now. | If it rains, we will cancel. | *If I had a million dollars, I would start a company. | If you call, I will answer. | Loại 2 = giả định không có thật. | cond2
+a: Fill in: If the tool ___ (support) Japanese, we would use it. | =supported | Loại 2 → quá khứ đơn. | cond2
+write: Viết 3 câu "If I were the client / If we had more..., ..." về dự án của bạn.
+v: split the work | chia việc | If the team were bigger, we could split the work.
+v: cancel | huỷ | What would you do if the client cancelled the project?
+v: offer | lời đề nghị | I would accept this offer.
+v: source code | mã nguồn | If we had the source code, we could fix it.
+v: designer | nhà thiết kế | We would hire a designer.
+
+@lesson P2-04b
+title: Câu điều kiện loại 2: giả định về nguồn lực
+formula: If we had + nguồn lực, we could / would + kết quả\nWithout + N, we couldn't + V
+theory:
+PM thường dùng loại 2 khi **giải thích ràng buộc nguồn lực** cho khách hàng hoặc cấp trên: chỉ ra rằng **nếu có thêm** người/tiền/thời gian **thì** kết quả sẽ khác.
+- *If we **had** one more tester, we **could** test on more devices.*
+- *If the budget **were** 20% higher, we **would** include the admin module.*
+Cách nói ngắn: **Without** + danh từ: *Without the test data, we **couldn't** start UAT.*
+Lưu ý: nếu điều kiện **có khả năng thật**, dùng loại 1: *If you **approve** the budget, we **will** add a tester.*
+ex: If we had one more tester, we could test on more devices. | Nếu có thêm 1 tester, chúng tôi test được nhiều thiết bị hơn.
+ex: If the budget were 20% higher, we would include the admin module. | Nếu ngân sách cao hơn 20%, chúng tôi làm cả module admin.
+ex: If we had more time, we would improve the performance. | Nếu có thêm thời gian, chúng tôi sẽ cải thiện hiệu năng.
+ex: If the team knew React, we could start immediately. | Nếu team biết React, chúng tôi bắt đầu ngay được.
+ex: Without the test data, we couldn't start UAT. | Không có dữ liệu test thì không thể bắt đầu UAT.
+q: If we ___ one more developer, we could finish in May. | have | *had | will have | Loại 2: If + had. | cond2
+q: If the budget were higher, we ___ add more features. | can | *could | will | Loại 2: could + V. | cond2
+q: If the team ___ Japanese, we wouldn't need a BrSE. | speaks | *spoke | will speak | Loại 2: quá khứ đơn. | cond2
+q: If we had more time, we ___ improve the UI. | will | *would | did | Loại 2: would + V. | cond2
+q: The client might approve it soon. Which is better? | If you approved it, we would start. | *If you approve it, we will start. | If you would approve, we start. | Có khả năng thật → loại 1. | cond1
+q: If the deadline ___ later, we could do more testing. | is | *were | will be | Loại 2 → were. | cond2
+q: Choose the correct sentence. | If we would have more testers, we could test faster. | *If we had more testers, we could test faster. | If we have more testers, we could test faster. | Loại 2: If + had, could + V. | cond2
+q: If the server ___ more memory, it wouldn't crash. | has | *had | will have | Loại 2 → had. | cond2
+q: Fill in: If we ___ (have) a designer, the UI would look better. | =had | Loại 2 → had. | cond2
+q: Fill in: If the scope were smaller, we ___ ___ (finish) by June. | =could finish / would finish | Loại 2 → could/would + finish. | cond2
+a: If we ___ more budget, we would buy better servers. | get | *got | will get | Loại 2 → got. | cond2
+a: If the client ___ faster, we could keep the schedule. | replies | *replied | will reply | Loại 2 → replied. | cond2
+a: If I ___ more experience with AWS, I would lead this task. | have | *had | will have | Loại 2 → had. | cond2
+a: If the tool were cheaper, we ___ buy it. | will | *would | are | Loại 2 → would. | cond2
+a: Fill in: If the requirement ___ (be) clearer, we would need fewer meetings. | =were | Loại 2 với to be → were. | cond2
+write: Viết 3 câu giải thích cho cấp trên: nếu có thêm nguồn lực thì đạt được gì (If we had..., we could...).
+v: resource | nguồn lực | We need more resources.
+v: include | bao gồm | We would include the admin module.
+v: performance | hiệu năng | We would improve the performance.
+v: immediately | ngay lập tức | We could start immediately.
+v: lead | dẫn dắt, phụ trách | I would lead this task.
+
+@lesson P2-04c
+title: Câu điều kiện loại 2: đưa phương án cho khách hàng
+formula: If we + V2, + would + V (gợi ý mềm)\nWhat would happen if we + V2?\nIt would be better if + S + V2
+theory:
+Loại 2 giúp **đề xuất một cách mềm mỏng**, không áp đặt, rất hợp với khách hàng Nhật.
+- Đưa phương án: *If we **moved** the release to June, we **would have** time for full testing.*
+- Hỏi ý kiến: ***What would happen if** we **removed** the export feature?*
+- Đề nghị lịch sự: ***It would be better if** we **had** a short call.*
+- ***Would** it be possible to extend the deadline?*
+So với loại 1 (*If we move the release, we will have time*), loại 2 nghe **thận trọng và lịch sự** hơn.
+ex: If we moved the release to June, we would have time for full testing. | Nếu dời phát hành sang tháng Sáu, chúng tôi đủ thời gian test.
+ex: What would happen if we removed the export feature? | Điều gì xảy ra nếu bỏ tính năng export?
+ex: It would be better if we had a short call. | Sẽ tốt hơn nếu chúng ta có một cuộc gọi ngắn.
+ex: Would it be possible to extend the deadline? | Có thể gia hạn deadline không?
+ex: If we used the existing library, we would save two weeks. | Nếu dùng thư viện có sẵn, chúng tôi tiết kiệm 2 tuần.
+q: If we ___ the release to July, we would have more time. | move | *moved | will move | Loại 2 → moved. | cond2
+q: What would happen if we ___ this feature? | remove | *removed | will remove | Loại 2 → removed. | cond2
+q: It would be better if we ___ a meeting. | have | *had | will have | It would be better if + quá khứ đơn. | cond2
+q: ___ it be possible to change the date? | Will | *Would | Does | Hỏi lịch sự → Would it be possible. | cond2
+q: If we used the existing API, we ___ save time. | will | *would | did | Loại 2 → would. | cond2
+q: Which sentence is the most polite proposal? | Move the release. | You must move the release. | *If we moved the release, we would reduce the risk. | Loại 2 nghe mềm, lịch sự. | cond2
+q: If the client ___ the scope, we would finish on time. | reduce | *reduced | will reduce | Loại 2 → reduced. | cond2
+q: If we split the release into two phases, the risk ___ lower. | will be being | *would be | was | Loại 2 → would be. | cond2
+q: Fill in: It would be better if you ___ (send) the data by Friday. | =sent | It would be better if + quá khứ đơn. | cond2
+q: Fill in: ___ it be possible to have the meeting online? | =Would | Hỏi lịch sự → Would. | cond2
+a: If we ___ a cloud server, we would save cost. | use | *used | will use | Loại 2 → used. | cond2
+a: What would you think if we ___ the design? | change | *changed | will change | Loại 2 → changed. | cond2
+a: It would be better if the testers ___ earlier. | join | *joined | will join | It would be better if + quá khứ đơn. | cond2
+a: If we postponed the demo, we ___ fix more bugs. | can | *could | will | Loại 2 → could. | cond2
+a: Fill in: If we ___ (hire) a contractor, we would finish earlier. | =hired | Loại 2 → hired. | cond2
+write: Viết email 3 câu đề xuất khách hàng một phương án thay thế, dùng If we..., we would... và Would it be possible...?
+v: propose | đề xuất | We would like to propose a new plan.
+v: extend | gia hạn | Would it be possible to extend the deadline?
+v: existing | có sẵn | If we used the existing library, we would save time.
+v: contractor | nhà thầu, người làm thuê ngoài | If we hired a contractor, we would finish earlier.
+v: phase | giai đoạn | We split the release into two phases.

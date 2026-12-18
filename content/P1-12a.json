@@ -1,0 +1,276 @@
+{
+ "id": "P1-12a",
+ "phase": "P1",
+ "topic": "P1-12",
+ "title": "Ôn tổng hợp P1-01 → P1-06",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu bài ôn\nBài này ôn lại toàn bộ kiến thức từ **P1-01 đến P1-06**: to be, hiện tại đơn, hiện tại tiếp diễn, danh từ số ít và số nhiều, mạo từ, there is/are. Hãy đọc lại bảng tóm tắt, tự kiểm tra từng điểm, rồi mới làm bài.\n\n## 2. Bảng tóm tắt\n| Chủ đề | Công thức | Ví dụ |\n|---|---|---|\n| to be | I am / he, she, it is / you, we, they are | The server is slow. |\n| Hiện tại đơn | S + V1 (he/she/it + V-s/es) | She reviews code every day. |\n| Phủ định hiện tại đơn | S + don't/doesn't + V1 | He doesn't work on Fridays. |\n| Câu hỏi hiện tại đơn | Do/Does + S + V1? | Does the team use Backlog? |\n| Hiện tại tiếp diễn | S + am/is/are + V-ing | We are testing the API now. |\n| Số nhiều | + s / es / ies | bug → bugs, fix → fixes, story → stories |\n| Mạo từ | a/an (lần đầu, một), the (đã xác định) | I found a bug. The bug is critical. |\n| There is/are | There is + số ít / There are + số nhiều | There are three open issues. |\n\n## 3. Phân biệt hiện tại đơn và hiện tại tiếp diễn\n| Hiện tại đơn | Hiện tại tiếp diễn |\n|---|---|\n| Thói quen, lịch cố định, sự thật | Đang diễn ra lúc nói hoặc giai đoạn này |\n| every day, usually, always, on Mondays | now, right now, at the moment, this week |\n| We have a daily meeting at 9 AM. | We are having the daily meeting now. |\n\n## 4. Lỗi tổng hợp hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The client busy. | The client **is** busy. | Thiếu to be. |\n| He work from home. | He **works** from home. | he + V-s. |\n| She don't use Slack. | She **doesn't** use Slack. | she + doesn't. |\n| We testing now. | We **are** testing now. | Thiếu be. |\n| There is two bugs. | There **are** two bugs. | Số nhiều dùng are. |\n| I am PM. | I am **a** PM. | Nghề nghiệp cần a/an. |\n| an user | **a** user | user đọc /ju/, phụ âm. |\n\n## 5. Quy trình tự kiểm tra một câu\n1. Tìm **chủ ngữ**: số ít hay số nhiều?\n2. Xác định **thời gian**: thói quen hay đang diễn ra?\n3. Kiểm tra động từ: có to be chưa? có -s chưa?\n4. Kiểm tra **danh từ**: cần a/an/the? cần số nhiều?\n\n> Mẹo: nếu làm sai một câu, mở lại đúng bài gốc (ví dụ P1-03a) để đọc lại phần lý thuyết thay vì đoán.\n\n## 6. Áp dụng: đoạn giới thiệu dự án mẫu\n*I **am** the PM of the ABC project. Our team **has** six members. We **use** Backlog and GitHub. This week we **are testing** the payment module. There **are** three critical bugs, and **the** team **is fixing** them now.*\n",
+ "formula": "to be · danh từ số nhiều · a/an/the · hiện tại đơn (-s) · do/does · hiện tại tiếp diễn · there is/are",
+ "examples": [
+  {
+   "en": "The server is down, so we are checking the logs.",
+   "vi": "Server sập nên chúng tôi đang kiểm tra log."
+  },
+  {
+   "en": "The client wants a demo, but he doesn't need a report.",
+   "vi": "Khách muốn demo nhưng không cần báo cáo."
+  },
+  {
+   "en": "There are three bugs in the login page.",
+   "vi": "Có 3 bug ở trang đăng nhập."
+  },
+  {
+   "en": "Does the team use Scrum? – Yes, it does.",
+   "vi": "Team có dùng Scrum không? – Có."
+  },
+  {
+   "en": "We usually deploy on Friday.",
+   "vi": "Chúng tôi thường deploy thứ Sáu."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The database ___ slow today.",
+   "explain_vi": "Số ít + tính từ → is.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "does",
+    "is"
+   ],
+   "answer": 2,
+   "id": "P1-12a-q1"
+  },
+  {
+   "question": "We fixed five ___ yesterday.",
+   "explain_vi": "Số nhiều → bugs.",
+   "errorType": "plural_noun",
+   "kind": "single_choice",
+   "options": [
+    "bug",
+    "bugs",
+    "bugses"
+   ],
+   "answer": 1,
+   "id": "P1-12a-q2"
+  },
+  {
+   "question": "I have ___ idea for the new feature.",
+   "explain_vi": "idea bắt đầu bằng nguyên âm → an.",
+   "errorType": "article_a_an",
+   "kind": "single_choice",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": 0,
+   "id": "P1-12a-q3"
+  },
+  {
+   "question": "The client ___ a weekly report.",
+   "explain_vi": "Ngôi 3 số ít → needs.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "needs",
+    "needing",
+    "need"
+   ],
+   "answer": 0,
+   "id": "P1-12a-q4"
+  },
+  {
+   "question": "The app ___ work on old Android phones.",
+   "explain_vi": "Số ít + động từ thường → doesn't.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 0,
+   "id": "P1-12a-q5"
+  },
+  {
+   "question": "___ the developers use Docker?",
+   "explain_vi": "Số nhiều → Do.",
+   "errorType": "do_does",
+   "kind": "single_choice",
+   "options": [
+    "Are",
+    "Does",
+    "Do"
+   ],
+   "answer": 2,
+   "id": "P1-12a-q6"
+  },
+  {
+   "question": "Right now we ___ the new release.",
+   "explain_vi": "Right now → tiếp diễn.",
+   "errorType": "present_continuous",
+   "kind": "single_choice",
+   "options": [
+    "tests",
+    "are testing",
+    "test"
+   ],
+   "answer": 1,
+   "id": "P1-12a-q7"
+  },
+  {
+   "question": "___ two blockers in this sprint.",
+   "explain_vi": "Số nhiều → There are.",
+   "errorType": "there_be",
+   "kind": "single_choice",
+   "options": [
+    "There is",
+    "It has",
+    "There are"
+   ],
+   "answer": 2,
+   "id": "P1-12a-q8"
+  },
+  {
+   "question": "I ___ what you mean.",
+   "explain_vi": "know là động từ trạng thái.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "knowing",
+    "know",
+    "am knowing"
+   ],
+   "answer": 1,
+   "id": "P1-12a-q9"
+  },
+  {
+   "question": "We found a bug in the API. ___ bug is serious.",
+   "explain_vi": "Nhắc lần hai → the.",
+   "errorType": "article_the",
+   "kind": "single_choice",
+   "options": [
+    "—",
+    "A",
+    "The"
+   ],
+   "answer": 2,
+   "id": "P1-12a-q10"
+  },
+  {
+   "question": "Fill in: She ___ (not / like) long meetings.",
+   "explain_vi": "Ngôi 3 số ít → doesn't + like.",
+   "errorType": "do_does",
+   "kind": "fill_blank",
+   "answers": [
+    "doesn't like",
+    "does not like"
+   ],
+   "id": "P1-12a-q11"
+  },
+  {
+   "question": "Fill in: How many testers ___ there in your team?",
+   "explain_vi": "How many + số nhiều → are there.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "are"
+   ],
+   "id": "P1-12a-q12"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "My colleagues ___ very helpful.",
+   "explain_vi": "Số nhiều → are.",
+   "errorType": "to_be",
+   "kind": "single_choice",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": 0,
+   "id": "P1-12a-a1"
+  },
+  {
+   "question": "We need more ___ about the users.",
+   "explain_vi": "Không đếm được.",
+   "errorType": "plural_noun",
+   "kind": "single_choice",
+   "options": [
+    "information",
+    "informations",
+    "an information"
+   ],
+   "answer": 0,
+   "id": "P1-12a-a2"
+  },
+  {
+   "question": "The BrSE ___ every email from the client.",
+   "explain_vi": "Ngôi 3 số ít → reads.",
+   "errorType": "present_simple_s",
+   "kind": "single_choice",
+   "options": [
+    "reads",
+    "read",
+    "reading"
+   ],
+   "answer": 0,
+   "id": "P1-12a-a3"
+  },
+  {
+   "question": "The tester ___ on the mobile app this week.",
+   "explain_vi": "this week (tạm thời) → tiếp diễn.",
+   "errorType": "simple_vs_continuous",
+   "kind": "single_choice",
+   "options": [
+    "works",
+    "work",
+    "is working"
+   ],
+   "answer": 2,
+   "id": "P1-12a-a4"
+  },
+  {
+   "question": "Fill in: ___ there a meeting this afternoon?",
+   "explain_vi": "Số ít → Is there.",
+   "errorType": "there_be",
+   "kind": "fill_blank",
+   "answers": [
+    "Is"
+   ],
+   "id": "P1-12a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết đoạn 5 câu giới thiệu dự án hiện tại: team, quy trình, tình hình tuần này, vấn đề đang có.",
+ "vocab": [
+  {
+   "en": "helpful",
+   "vi": "hữu ích, nhiệt tình",
+   "example": "My colleagues are very helpful."
+  },
+  {
+   "en": "idea",
+   "vi": "ý tưởng",
+   "example": "I have an idea for the new feature."
+  },
+  {
+   "en": "serious",
+   "vi": "nghiêm trọng",
+   "example": "The bug is serious."
+  },
+  {
+   "en": "colleague",
+   "vi": "đồng nghiệp",
+   "example": "My colleagues are helpful."
+  },
+  {
+   "en": "log",
+   "vi": "nhật ký hệ thống",
+   "example": "We are checking the logs."
+  }
+ ]
+}

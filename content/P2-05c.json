@@ -1,0 +1,253 @@
+{
+ "id": "P2-05c",
+ "phase": "P2",
+ "topic": "P2-05",
+ "title": "Bị động hiện tại hoàn thành, tương lai và với modal",
+ "type": "lesson",
+ "theory_md": "## 1. Bị động với các thì khác\nNguyên tắc chung: **to be chia theo thì + V3**. Chỉ cần biết to be của từng thì, bạn tạo được bị động cho mọi thì.\n\n## 2. Bảng cấu trúc\n| Thì | Cấu trúc bị động | Ví dụ |\n|---|---|---|\n| Hiện tại đơn | am/is/are + V3 | The code is reviewed. |\n| Quá khứ đơn | was/were + V3 | The code was reviewed. |\n| Hiện tại hoàn thành | have/has **been** + V3 | The code **has been** reviewed. |\n| Tương lai | will **be** + V3 | The code **will be** reviewed. |\n| Modal | can/should/must **be** + V3 | The code **must be** reviewed. |\n| Hiện tại tiếp diễn | am/is/are **being** + V3 | The code **is being** reviewed. |\n\n## 3. Ví dụ theo từng thì\n- *The issue **has been fixed**.* (đã được sửa, giờ ổn rồi)\n- *The new version **will be released** on Friday.*\n- *This feature **can be used** on mobile.*\n- *All passwords **must be changed** every 90 days.*\n- *The database **is being migrated** now.*\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The bug has fixed. | The bug has **been** fixed. | Thiếu been. |\n| It will released tomorrow. | It will **be** released tomorrow. | Thiếu be. |\n| It must be test. | It must be **tested**. | Phải dùng V3. |\n| The bugs has been fixed. | The bugs **have** been fixed. | bugs số nhiều → have. |\n\n## 5. Phân biệt been và being\n- **been**: dùng sau **have/has** (hoàn thành).\n- **being**: dùng sau **am/is/are** (đang diễn ra).\n\n> Mẹo: câu \"**has been fixed and will be deployed**\" là cụm cực kỳ hay dùng khi trả lời khách hàng về bug.\n\n## 6. Áp dụng trong công việc PM\n- Trả lời khách hàng: *The issue **has been fixed** and **will be deployed** tonight.*\n- Quy định: *All changes **must be approved** by the client.*\n- Cập nhật trạng thái: *The data **is being migrated**. It **will be completed** by 6 PM.*\n",
+ "formula": "Hiện tại hoàn thành: have / has been + V3\nTương lai: will be + V3\nModal: can / should / must be + V3",
+ "examples": [
+  {
+   "en": "All critical bugs have been fixed.",
+   "vi": "Mọi bug nghiêm trọng đã được sửa."
+  },
+  {
+   "en": "The new version will be released on May 10.",
+   "vi": "Bản mới sẽ được phát hành ngày 10/5."
+  },
+  {
+   "en": "This report must be submitted by Friday.",
+   "vi": "Báo cáo này phải được nộp trước thứ Sáu."
+  },
+  {
+   "en": "The data can be exported to CSV.",
+   "vi": "Dữ liệu có thể xuất ra CSV."
+  },
+  {
+   "en": "The issue has been resolved.",
+   "vi": "Vấn đề đã được giải quyết."
+  },
+  {
+   "en": "Your account will be created tomorrow.",
+   "vi": "Tài khoản của bạn sẽ được tạo ngày mai."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "All bugs ___ fixed.",
+   "explain_vi": "Số nhiều → have been + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "has been",
+    "have been",
+    "have"
+   ],
+   "answer": 1,
+   "id": "P2-05c-q1"
+  },
+  {
+   "question": "The issue ___ resolved. You can try again now.",
+   "explain_vi": "Số ít → has been.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "have been",
+    "is be",
+    "has been"
+   ],
+   "answer": 2,
+   "id": "P2-05c-q2"
+  },
+  {
+   "question": "The new version ___ released next week.",
+   "explain_vi": "Tương lai bị động → will be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "is being will",
+    "will be"
+   ],
+   "answer": 2,
+   "id": "P2-05c-q3"
+  },
+  {
+   "question": "This form must ___ by the client.",
+   "explain_vi": "must be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "sign",
+    "be signed",
+    "signed"
+   ],
+   "answer": 1,
+   "id": "P2-05c-q4"
+  },
+  {
+   "question": "The data can ___ to Excel.",
+   "explain_vi": "can be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "be exported",
+    "export",
+    "exported"
+   ],
+   "answer": 0,
+   "id": "P2-05c-q5"
+  },
+  {
+   "question": "The server ___ yet.",
+   "explain_vi": "Hiện tại hoàn thành bị động phủ định → hasn't been + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "wasn't been upgraded",
+    "hasn't upgraded",
+    "hasn't been upgraded"
+   ],
+   "answer": 2,
+   "id": "P2-05c-q6"
+  },
+  {
+   "question": "Passwords should ___ every 90 days.",
+   "explain_vi": "should be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "changing",
+    "change",
+    "be changed"
+   ],
+   "answer": 2,
+   "id": "P2-05c-q7"
+  },
+  {
+   "question": "Your account ___ tomorrow morning.",
+   "explain_vi": "will be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "will create",
+    "will be created",
+    "will created"
+   ],
+   "answer": 1,
+   "id": "P2-05c-q8"
+  },
+  {
+   "question": "Fill in: The documents ___ ___ ___ (translate) into Japanese. (đã)",
+   "explain_vi": "Số nhiều, đã xong → have been translated.",
+   "errorType": "passive_other",
+   "kind": "fill_blank",
+   "answers": [
+    "have been translated"
+   ],
+   "id": "P2-05c-q9"
+  },
+  {
+   "question": "Fill in: The meeting ___ ___ ___ (hold) online. (sẽ)",
+   "explain_vi": "hold → held; tương lai → will be held.",
+   "errorType": "passive_other",
+   "kind": "fill_blank",
+   "answers": [
+    "will be held"
+   ],
+   "id": "P2-05c-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The test environment ___ prepared.",
+   "explain_vi": "Số ít → has been.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "has",
+    "have been",
+    "has been"
+   ],
+   "answer": 2,
+   "id": "P2-05c-a1"
+  },
+  {
+   "question": "The release notes will ___ tomorrow.",
+   "explain_vi": "will be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "be sent",
+    "send",
+    "sent"
+   ],
+   "answer": 0,
+   "id": "P2-05c-a2"
+  },
+  {
+   "question": "This bug must ___ before the release.",
+   "explain_vi": "must be + V3.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "fix",
+    "be fixed",
+    "fixed"
+   ],
+   "answer": 1,
+   "id": "P2-05c-a3"
+  },
+  {
+   "question": "Three new members ___ added to the team.",
+   "explain_vi": "Số nhiều → have been.",
+   "errorType": "passive_other",
+   "kind": "single_choice",
+   "options": [
+    "was been",
+    "have been",
+    "has been"
+   ],
+   "answer": 1,
+   "id": "P2-05c-a4"
+  },
+  {
+   "question": "Fill in: The report can ___ ___ (download) from Backlog.",
+   "explain_vi": "can be + V3.",
+   "errorType": "passive_other",
+   "kind": "fill_blank",
+   "answers": [
+    "be downloaded"
+   ],
+   "id": "P2-05c-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết email 3 câu thông báo cho khách: việc đã được làm (has been), sẽ được làm (will be), cần được làm (must/should be).",
+ "vocab": [
+  {
+   "en": "resolve",
+   "vi": "giải quyết",
+   "example": "The issue has been resolved."
+  },
+  {
+   "en": "export",
+   "vi": "xuất (dữ liệu)",
+   "example": "The data can be exported to CSV."
+  },
+  {
+   "en": "form",
+   "vi": "biểu mẫu",
+   "example": "This form must be signed."
+  },
+  {
+   "en": "account",
+   "vi": "tài khoản",
+   "example": "Your account will be created tomorrow."
+  },
+  {
+   "en": "download",
+   "vi": "tải xuống",
+   "example": "The report can be downloaded from Backlog."
+  }
+ ]
+}

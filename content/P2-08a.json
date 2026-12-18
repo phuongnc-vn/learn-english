@@ -1,0 +1,249 @@
+{
+ "id": "P2-08a",
+ "phase": "P2",
+ "topic": "P2-08",
+ "title": "Từ nối chỉ nguyên nhân và kết quả: because / so",
+ "type": "lesson",
+ "theory_md": "## 1. Từ nối nguyên nhân và kết quả\nTừ nối (linking words) giúp câu văn **mạch lạc** và **logic**. Nhóm đầu tiên nối **nguyên nhân** và **kết quả**:\n- **because** = bởi vì (đi trước **nguyên nhân**).\n- **so** = vì vậy, nên (đi trước **kết quả**).\n- **because of** = bởi vì (đi với **danh từ / V-ing**).\n\n## 2. Cấu trúc\n| Từ nối | Cấu trúc | Ví dụ |\n|---|---|---|\n| because | Kết quả + because + nguyên nhân (mệnh đề) | We are late **because** the API is not ready. |\n| because | Because + nguyên nhân, kết quả | **Because** the API is not ready, we are late. |\n| so | Nguyên nhân, so + kết quả | The API is not ready, **so** we are late. |\n| because of | because of + danh từ / V-ing | We are late **because of** the API delay. |\n| due to | due to + danh từ (trang trọng) | The release was delayed **due to** a critical bug. |\n\n## 3. because và because of\n- **because + S + V**: *because the server **was** down*\n- **because of + N**: *because of **the server issue***\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| Because the API is late, so we are late. | Because the API is late, we are late. | Không dùng cả because và so. |\n| because of the server was down | because the server was down | Có mệnh đề dùng because. |\n| because the delay | because **of** the delay | Danh từ dùng because of. |\n| The API is late so we are late. | The API is late**,** so we are late. | Thường có dấu phẩy trước so. |\n\n> Mẹo: tiếng Việt nói \"**Vì** ... **nên** ...\", nhưng tiếng Anh chỉ dùng **một** từ: hoặc because, hoặc so.\n\n## 5. Áp dụng trong công việc PM\n- Giải thích chậm trễ: *The UAT was delayed **because** the test data was not ready.*\n- Báo kết quả: *The client approved the design, **so** we will start coding tomorrow.*\n- Văn phong trang trọng: *The meeting was cancelled **due to** a schedule conflict.*\n",
+ "formula": "Kết quả + because + nguyên nhân\nNguyên nhân, so + kết quả\nbecause of + danh từ / V-ing",
+ "examples": [
+  {
+   "en": "We were late because the API changed.",
+   "vi": "Chúng tôi trễ vì API thay đổi."
+  },
+  {
+   "en": "The API changed, so we were late.",
+   "vi": "API thay đổi nên chúng tôi trễ."
+  },
+  {
+   "en": "The release was delayed due to a security issue.",
+   "vi": "Phát hành bị trễ do vấn đề bảo mật."
+  },
+  {
+   "en": "We cancelled the meeting because of the typhoon.",
+   "vi": "Chúng tôi huỷ họp vì bão."
+  },
+  {
+   "en": "The test data is wrong, so we need to prepare it again.",
+   "vi": "Dữ liệu test sai nên cần chuẩn bị lại."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We missed the deadline ___ the server crashed.",
+   "explain_vi": "Theo sau là mệnh đề nguyên nhân → because.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "so",
+    "because of",
+    "because"
+   ],
+   "answer": 2,
+   "id": "P2-08a-q1"
+  },
+  {
+   "question": "The server crashed, ___ we missed the deadline.",
+   "explain_vi": "Theo sau là kết quả → so.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because",
+    "due to",
+    "so"
+   ],
+   "answer": 2,
+   "id": "P2-08a-q2"
+  },
+  {
+   "question": "The flight was cancelled ___ the bad weather.",
+   "explain_vi": "Theo sau là danh từ → because of.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because of",
+    "so",
+    "because"
+   ],
+   "answer": 0,
+   "id": "P2-08a-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không dùng because và so cùng câu.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "Because of it rained, we stayed home.",
+    "Because it rained, we stayed home.",
+    "Because it rained, so we stayed home."
+   ],
+   "answer": 1,
+   "id": "P2-08a-q4"
+  },
+  {
+   "question": "The release was delayed ___ a security issue.",
+   "explain_vi": "Danh từ → due to (trang trọng).",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "due to",
+    "because",
+    "so"
+   ],
+   "answer": 0,
+   "id": "P2-08a-q5"
+  },
+  {
+   "question": "The client is busy, ___ the meeting is moved to Friday.",
+   "explain_vi": "Kết quả → so.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because",
+    "because of",
+    "so"
+   ],
+   "answer": 2,
+   "id": "P2-08a-q6"
+  },
+  {
+   "question": "We need more time ___ the scope has increased.",
+   "explain_vi": "Mệnh đề nguyên nhân → because.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "due to",
+    "so",
+    "because"
+   ],
+   "answer": 2,
+   "id": "P2-08a-q7"
+  },
+  {
+   "question": "The project stopped ___ budget problems.",
+   "explain_vi": "Danh từ → because of.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because",
+    "because of",
+    "so"
+   ],
+   "answer": 1,
+   "id": "P2-08a-q8"
+  },
+  {
+   "question": "Fill in: The test failed, ___ we didn't deploy.",
+   "explain_vi": "Kết quả → so.",
+   "errorType": "linker_cause",
+   "kind": "fill_blank",
+   "answers": [
+    "so"
+   ],
+   "id": "P2-08a-q9"
+  },
+  {
+   "question": "Fill in: We didn't deploy ___ the test failed.",
+   "explain_vi": "Nguyên nhân → because.",
+   "errorType": "linker_cause",
+   "kind": "fill_blank",
+   "answers": [
+    "because"
+   ],
+   "id": "P2-08a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "I can't join ___ I have another meeting.",
+   "explain_vi": "Nguyên nhân là mệnh đề → because.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because",
+    "so",
+    "because of"
+   ],
+   "answer": 0,
+   "id": "P2-08a-a1"
+  },
+  {
+   "question": "The API is slow, ___ we added a cache.",
+   "explain_vi": "Kết quả → so.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "because",
+    "so",
+    "due to"
+   ],
+   "answer": 1,
+   "id": "P2-08a-a2"
+  },
+  {
+   "question": "The office was closed ___ the holiday.",
+   "explain_vi": "Danh từ → because of.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "so",
+    "because of",
+    "because"
+   ],
+   "answer": 1,
+   "id": "P2-08a-a3"
+  },
+  {
+   "question": "The delivery was late ___ a shipping problem.",
+   "explain_vi": "Danh từ, văn trang trọng → due to.",
+   "errorType": "linker_cause",
+   "kind": "single_choice",
+   "options": [
+    "due to",
+    "so",
+    "because"
+   ],
+   "answer": 0,
+   "id": "P2-08a-a4"
+  },
+  {
+   "question": "Fill in: The client was unhappy ___ ___ the delay.",
+   "explain_vi": "Danh từ → because of.",
+   "errorType": "linker_cause",
+   "kind": "fill_blank",
+   "answers": [
+    "because of"
+   ],
+   "id": "P2-08a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu giải thích nguyên nhân chậm tiến độ (because / so / due to).",
+ "vocab": [
+  {
+   "en": "due to",
+   "vi": "do, bởi vì (trang trọng)",
+   "example": "The release was delayed due to a security issue."
+  },
+  {
+   "en": "typhoon",
+   "vi": "bão",
+   "example": "We cancelled the meeting because of the typhoon."
+  },
+  {
+   "en": "increase",
+   "vi": "tăng",
+   "example": "The scope has increased."
+  },
+  {
+   "en": "shipping",
+   "vi": "vận chuyển",
+   "example": "The delivery was late due to a shipping problem."
+  },
+  {
+   "en": "unhappy",
+   "vi": "không hài lòng",
+   "example": "The client was unhappy because of the delay."
+  }
+ ]
+}

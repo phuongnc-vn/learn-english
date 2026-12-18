@@ -1,0 +1,275 @@
+{
+ "id": "P1-12b",
+ "phase": "P1",
+ "topic": "P1-12",
+ "title": "Ôn tổng hợp P1-07 → P1-11",
+ "type": "lesson",
+ "theory_md": "## 1. Mục tiêu bài ôn\nBài này ôn lại kiến thức từ **P1-07 đến P1-11**: giới từ thời gian và hạn chót, quá khứ đơn, tương lai (will / be going to), modal verbs (can, could, should, must, have to), so sánh hơn và so sánh nhất.\n\n## 2. Bảng tóm tắt\n| Chủ đề | Công thức / Quy tắc | Ví dụ |\n|---|---|---|\n| Giới từ thời gian | at + giờ / on + ngày, thứ / in + tháng, quý, năm | on Monday at 10 AM, in Q3 |\n| Hạn chót | by (hạn một lần) / until (kéo dài đến) | Send it by Friday. Wait until 5 PM. |\n| was / were | I, he, she, it → was / you, we, they → were | The tests were successful. |\n| Quá khứ đơn | S + V-ed / V2 | We deployed it. QA found a bug. |\n| Phủ định, câu hỏi quá khứ | didn't + V1 / Did + S + V1? | Did you send it? We didn't test it. |\n| will | will + V1 (quyết định ngay, hứa) | I will check it now. |\n| be going to | am/is/are going to + V1 (kế hoạch) | We are going to migrate next month. |\n| can / could | Khả năng, nhờ lịch sự | Could you review this? |\n| should | Lời khuyên | We should fix it first. |\n| must / have to | Bắt buộc | All code must be reviewed. |\n| So sánh hơn | -er than / more ... than | cheaper than, more stable than |\n| So sánh nhất | the -est / the most ... | the fastest, the most important |\n\n## 3. Quy tắc vàng: sau modal và did là V1\nSau **will, can, could, should, must, did, do, does** và sau **to** luôn là **động từ nguyên mẫu**:\n*will send, can fix, should test, didn't finish, have to submit, going to deploy.*\n\n## 4. Lỗi tổng hợp hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| in Monday | **on** Monday | Thứ dùng on. |\n| Finish it until Friday. | Finish it **by** Friday. | Hạn chót dùng by. |\n| We sended it. | We **sent** it. | Bất quy tắc. |\n| Did you checked it? | Did you **check** it? | Sau did dùng V1. |\n| We will to deploy. | We will **deploy**. | Sau will không có to. |\n| She cans help. | She **can** help. | Modal không thêm -s. |\n| more cheaper | **cheaper** | Không dùng more với -er. |\n| You mustn't come (không cần). | You **don't have to** come. | mustn't = cấm. |\n\n## 5. Quy trình viết một câu báo cáo\n1. Việc đã xong → **quá khứ đơn** (deployed, sent).\n2. Việc sắp làm → **will** (cam kết) hoặc **be going to** (kế hoạch).\n3. Ghi rõ thời gian với **at/on/in/by**.\n4. Đề xuất → **should**; bắt buộc → **must/have to**.\n\n> Mẹo: trước khi làm bài kiểm tra cuối P1 (P1-12c), hãy chắc chắn bạn đạt từ 80% ở cả P1-12a và P1-12b.\n\n## 6. Áp dụng: email báo cáo tuần mẫu\n*Last week we **completed** the login module and **sent** the test report to the client. We **didn't finish** the payment API because the vendor **was** late. Next week we **are going to** start the integration test. We **will** deliver the demo **on Friday at 3 PM**. We **should** fix the critical bugs first because they are **the most urgent** tasks.*",
+ "formula": "in/on/at · by/until · quá khứ đơn (was/were, -ed, bất quy tắc, did) · will / going to · can/should/must · so sánh",
+ "examples": [
+  {
+   "en": "We deployed the hotfix on Friday at 10 PM.",
+   "vi": "Chúng tôi deploy hotfix lúc 10 giờ tối thứ Sáu."
+  },
+  {
+   "en": "The tester found a bug, so we didn't release.",
+   "vi": "Tester tìm thấy bug nên chúng tôi không phát hành."
+  },
+  {
+   "en": "We will send the report by Monday.",
+   "vi": "Chúng tôi sẽ gửi báo cáo trước thứ Hai."
+  },
+  {
+   "en": "You mustn't share the data, but you don't have to encrypt the test files.",
+   "vi": "Cấm chia sẻ dữ liệu, nhưng không cần mã hoá file test."
+  },
+  {
+   "en": "Option B is cheaper and the most flexible.",
+   "vi": "Phương án B rẻ hơn và linh hoạt nhất."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The kick-off is ___ Monday ___ 9 AM.",
+   "explain_vi": "Thứ → on; giờ → at.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "on / at",
+    "at / on",
+    "in / at"
+   ],
+   "answer": 0,
+   "id": "P1-12b-q1"
+  },
+  {
+   "question": "Please send the invoice ___ Friday. (chậm nhất)",
+   "explain_vi": "Deadline → by.",
+   "errorType": "prep_deadline",
+   "kind": "single_choice",
+   "options": [
+    "in",
+    "until",
+    "by"
+   ],
+   "answer": 2,
+   "id": "P1-12b-q2"
+  },
+  {
+   "question": "Yesterday the client ___ the spec.",
+   "explain_vi": "Quá khứ → approved.",
+   "errorType": "past_regular",
+   "kind": "single_choice",
+   "options": [
+    "approve",
+    "approved",
+    "approves"
+   ],
+   "answer": 1,
+   "id": "P1-12b-q3"
+  },
+  {
+   "question": "I ___ the file to you an hour ago.",
+   "explain_vi": "send → sent.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "sent",
+    "sended",
+    "send"
+   ],
+   "answer": 0,
+   "id": "P1-12b-q4"
+  },
+  {
+   "question": "We didn't ___ the root cause.",
+   "explain_vi": "didn't + V nguyên mẫu.",
+   "errorType": "past_neg_q",
+   "kind": "single_choice",
+   "options": [
+    "find",
+    "finding",
+    "found"
+   ],
+   "answer": 0,
+   "id": "P1-12b-q5"
+  },
+  {
+   "question": "The servers ___ down for two hours last night.",
+   "explain_vi": "Số nhiều, quá khứ → were.",
+   "errorType": "past_be",
+   "kind": "single_choice",
+   "options": [
+    "were",
+    "was",
+    "are"
+   ],
+   "answer": 0,
+   "id": "P1-12b-q6"
+  },
+  {
+   "question": "OK, I ___ call the client now.",
+   "explain_vi": "Quyết định ngay → will.",
+   "errorType": "future_will",
+   "kind": "single_choice",
+   "options": [
+    "going to",
+    "will",
+    "am going"
+   ],
+   "answer": 1,
+   "id": "P1-12b-q7"
+  },
+  {
+   "question": "The meeting is optional. You ___ join.",
+   "explain_vi": "Không cần → don't have to.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "mustn't",
+    "must",
+    "don't have to"
+   ],
+   "answer": 2,
+   "id": "P1-12b-q8"
+  },
+  {
+   "question": "Could you ___ the document?",
+   "explain_vi": "Could + V nguyên mẫu.",
+   "errorType": "modal_can",
+   "kind": "single_choice",
+   "options": [
+    "updates",
+    "update",
+    "to update"
+   ],
+   "answer": 1,
+   "id": "P1-12b-q9"
+  },
+  {
+   "question": "Option A is ___ than option B.",
+   "explain_vi": "So sánh hơn → cheaper.",
+   "errorType": "comparative",
+   "kind": "single_choice",
+   "options": [
+    "more cheap",
+    "the cheapest",
+    "cheaper"
+   ],
+   "answer": 2,
+   "id": "P1-12b-q10"
+  },
+  {
+   "question": "Fill in: This is the ___ (good) solution for the client.",
+   "explain_vi": "good → the best.",
+   "errorType": "superlative",
+   "kind": "fill_blank",
+   "answers": [
+    "best"
+   ],
+   "id": "P1-12b-q11"
+  },
+  {
+   "question": "Fill in: We ___ (have to) work late yesterday.",
+   "explain_vi": "Quá khứ → had to.",
+   "errorType": "modal_must",
+   "kind": "fill_blank",
+   "answers": [
+    "had to"
+   ],
+   "id": "P1-12b-q12"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The release is ___ April 15.",
+   "explain_vi": "Ngày → on.",
+   "errorType": "prep_time",
+   "kind": "single_choice",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 1,
+   "id": "P1-12b-a1"
+  },
+  {
+   "question": "The tester ___ two critical bugs last week.",
+   "explain_vi": "find → found.",
+   "errorType": "past_irregular",
+   "kind": "single_choice",
+   "options": [
+    "finded",
+    "found",
+    "find"
+   ],
+   "answer": 1,
+   "id": "P1-12b-a2"
+  },
+  {
+   "question": "We ___ going to migrate the database next month.",
+   "explain_vi": "We → are.",
+   "errorType": "going_to",
+   "kind": "single_choice",
+   "options": [
+    "will",
+    "is",
+    "are"
+   ],
+   "answer": 2,
+   "id": "P1-12b-a3"
+  },
+  {
+   "question": "You ___ commit passwords to Git.",
+   "explain_vi": "Cấm → mustn't.",
+   "errorType": "modal_must",
+   "kind": "single_choice",
+   "options": [
+    "should",
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 1,
+   "id": "P1-12b-a4"
+  },
+  {
+   "question": "Fill in: We ___ fix this first. It is critical. (nên)",
+   "explain_vi": "Đề xuất → should.",
+   "errorType": "modal_should",
+   "kind": "fill_blank",
+   "answers": [
+    "should"
+   ],
+   "id": "P1-12b-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết báo cáo ngắn 5 câu về tuần trước và kế hoạch tuần sau (quá khứ đơn + will/going to + by).",
+ "vocab": [
+  {
+   "en": "encrypt",
+   "vi": "mã hoá",
+   "example": "You don't have to encrypt the test files."
+  },
+  {
+   "en": "report",
+   "vi": "báo cáo",
+   "example": "We will send the report by Monday."
+  },
+  {
+   "en": "commit",
+   "vi": "đưa code lên kho",
+   "example": "You mustn't commit passwords to Git."
+  },
+  {
+   "en": "solution",
+   "vi": "giải pháp",
+   "example": "This is the best solution."
+  },
+  {
+   "en": "plan",
+   "vi": "kế hoạch",
+   "example": "Here is the plan for next week."
+  }
+ ]
+}

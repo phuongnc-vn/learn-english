@@ -1,0 +1,252 @@
+{
+ "id": "P2-06a",
+ "phase": "P2",
+ "topic": "P2-06",
+ "title": "Mệnh đề quan hệ với who",
+ "type": "lesson",
+ "theory_md": "## 1. Mệnh đề quan hệ là gì?\nMệnh đề quan hệ (relative clause) là **một câu nhỏ** dùng để **bổ sung thông tin** cho danh từ đứng trước nó, giống chữ \"**mà / người mà**\" trong tiếng Việt.\n*The developer **who wrote this module** is on leave.* (Người dev **mà đã viết module này** đang nghỉ phép)\nNhờ mệnh đề quan hệ, bạn gộp hai câu ngắn thành một câu rõ ràng, chuyên nghiệp hơn.\n\n## 2. who dùng cho người\n| Cấu trúc | Ví dụ |\n|---|---|\n| Người + who + V ... | The tester **who found the bug** is Lan. |\n| Người + who + S + V ... | The client **who we met yesterday** is from Osaka. |\n\n## 3. Cách gộp hai câu\n1. Câu 1: *The developer is on leave.*\n2. Câu 2: *He wrote this module.*\n3. Thay **He** bằng **who**, đặt ngay sau danh từ được bổ nghĩa: *The developer **who wrote this module** is on leave.*\n\n## 4. who làm chủ ngữ và tân ngữ\n| Vai trò | Ví dụ | Ghi chú |\n|---|---|---|\n| Chủ ngữ của mệnh đề | The PM **who manages** this project is Phuong. | Sau who là động từ. |\n| Tân ngữ của mệnh đề | The PM **who we contacted** is busy. | Sau who là chủ ngữ + động từ; có thể bỏ who. |\n\nVăn phong trang trọng dùng **whom** cho tân ngữ: *The person **whom** we contacted...* Trong email thông thường, **who** là đủ.\n\n## 5. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| The developer which wrote it... | The developer **who** wrote it... | Người dùng who. |\n| The tester who she found the bug... | The tester who found the bug... | Không lặp chủ ngữ sau who. |\n| The members who works on it... | The members who **work** on it... | Động từ chia theo members (số nhiều). |\n| The client who we met him... | The client who we met... | Không lặp tân ngữ. |\n\n> Mẹo: động từ sau **who** chia theo **danh từ đứng trước who**: *The member who **is**... / The members who **are**...*\n\n## 6. Áp dụng trong công việc PM\n- Giới thiệu: *Lan is the tester **who is responsible for** the payment module.*\n- Hỏi người phụ trách: *Who is the person **who approves** the budget?*\n- Báo cáo: *The developer **who fixed** the bug will join the review.*\n",
+ "formula": "Người + who + V ...\nThe developer who wrote this module is on leave.",
+ "examples": [
+  {
+   "en": "The developer who wrote this module is on leave.",
+   "vi": "Dev viết module này đang nghỉ phép."
+  },
+  {
+   "en": "We need a tester who speaks Japanese.",
+   "vi": "Chúng tôi cần một tester nói tiếng Nhật."
+  },
+  {
+   "en": "The client who called yesterday wants a demo.",
+   "vi": "Khách hàng gọi hôm qua muốn demo."
+  },
+  {
+   "en": "People who join late should read the minutes.",
+   "vi": "Ai vào muộn nên đọc biên bản."
+  },
+  {
+   "en": "The BrSE who works with us is very helpful.",
+   "vi": "BrSE làm với chúng tôi rất nhiệt tình."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "The developer ___ fixed the bug is Minh.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 0,
+   "id": "P2-06a-q1"
+  },
+  {
+   "question": "We need someone ___ knows AWS.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "which",
+    "what"
+   ],
+   "answer": 0,
+   "id": "P2-06a-q2"
+  },
+  {
+   "question": "The tester who ___ the bug is new.",
+   "explain_vi": "Quá khứ → found.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "finding",
+    "find",
+    "found"
+   ],
+   "answer": 2,
+   "id": "P2-06a-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không lặp đại từ; người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "The PM who he manages us is kind.",
+    "The PM which manages us is kind.",
+    "The PM who manages us is kind."
+   ],
+   "answer": 2,
+   "id": "P2-06a-q4"
+  },
+  {
+   "question": "Developers who ___ unit tests make fewer bugs.",
+   "explain_vi": "Developers số nhiều → write.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "writes",
+    "writing",
+    "write"
+   ],
+   "answer": 2,
+   "id": "P2-06a-q5"
+  },
+  {
+   "question": "A BrSE is a person who ___ between the client and the team.",
+   "explain_vi": "a person số ít → communicates.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "communicate",
+    "communicates",
+    "communicating"
+   ],
+   "answer": 1,
+   "id": "P2-06a-q6"
+  },
+  {
+   "question": "The client ___ visited us last week sent a thank-you email.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "which",
+    "who",
+    "where"
+   ],
+   "answer": 1,
+   "id": "P2-06a-q7"
+  },
+  {
+   "question": "The engineer who ___ responsible for security is Lan.",
+   "explain_vi": "The engineer số ít → is.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "is",
+    "be",
+    "are"
+   ],
+   "answer": 0,
+   "id": "P2-06a-q8"
+  },
+  {
+   "question": "Fill in: The member ___ joined last week is from Hue.",
+   "explain_vi": "Người → who (hoặc that).",
+   "errorType": "relative_who",
+   "kind": "fill_blank",
+   "answers": [
+    "who",
+    "that"
+   ],
+   "id": "P2-06a-q9"
+  },
+  {
+   "question": "Fill in: We are looking for a designer ___ has mobile experience.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "fill_blank",
+   "answers": [
+    "who",
+    "that"
+   ],
+   "id": "P2-06a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "The manager ___ approved the budget is on holiday.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "who",
+    "whose",
+    "which"
+   ],
+   "answer": 0,
+   "id": "P2-06a-a1"
+  },
+  {
+   "question": "Testers who ___ automation are in high demand.",
+   "explain_vi": "Số nhiều → know.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "knowing",
+    "knows",
+    "know"
+   ],
+   "answer": 2,
+   "id": "P2-06a-a2"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Không lặp đại từ.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "The user who he reported the bug is angry.",
+    "The user who reported the bug is angry.",
+    "The user which reported the bug is angry."
+   ],
+   "answer": 1,
+   "id": "P2-06a-a3"
+  },
+  {
+   "question": "The person who ___ the meeting is our CTO.",
+   "explain_vi": "Số ít → leads.",
+   "errorType": "relative_who",
+   "kind": "single_choice",
+   "options": [
+    "leads",
+    "leading",
+    "lead"
+   ],
+   "answer": 0,
+   "id": "P2-06a-a4"
+  },
+  {
+   "question": "Fill in: Anyone ___ needs access should ask the PM.",
+   "explain_vi": "Người → who.",
+   "errorType": "relative_who",
+   "kind": "fill_blank",
+   "answers": [
+    "who",
+    "that"
+   ],
+   "id": "P2-06a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 câu mô tả người trong dự án dùng who (the person who..., we need someone who...).",
+ "vocab": [
+  {
+   "en": "on leave",
+   "vi": "đang nghỉ phép",
+   "example": "The developer is on leave."
+  },
+  {
+   "en": "responsible for",
+   "vi": "chịu trách nhiệm về",
+   "example": "Lan is responsible for security."
+  },
+  {
+   "en": "in high demand",
+   "vi": "được săn đón",
+   "example": "Testers who know automation are in high demand."
+  },
+  {
+   "en": "thank-you email",
+   "vi": "email cảm ơn",
+   "example": "The client sent a thank-you email."
+  },
+  {
+   "en": "CTO",
+   "vi": "giám đốc công nghệ",
+   "example": "The person who leads the meeting is our CTO."
+  }
+ ]
+}

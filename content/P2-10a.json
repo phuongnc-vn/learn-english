@@ -1,0 +1,250 @@
+{
+ "id": "P2-10a",
+ "phase": "P2",
+ "topic": "P2-10",
+ "title": "should have + V3: đáng lẽ nên",
+ "type": "lesson",
+ "theory_md": "## 1. should have + V3 là gì?\n**should have + V3** nghĩa là **\"đáng lẽ nên làm (nhưng đã không làm)\"**. Nó nói về **quá khứ**, thường để **rút kinh nghiệm** hoặc **tiếc nuối**.\n*We **should have tested** this earlier.* (Đáng lẽ chúng ta nên test sớm hơn, nhưng đã không làm)\n\n## 2. Cấu trúc\n| Dạng | Cấu trúc | Nghĩa | Ví dụ |\n|---|---|---|---|\n| Khẳng định | S + should have + V3 | đáng lẽ nên làm | We should have asked the client. |\n| Phủ định | S + shouldn't have + V3 | đáng lẽ không nên làm | We shouldn't have deployed on Friday. |\n| Câu hỏi | Should + S + have + V3? | lẽ ra có nên ... không? | Should we have informed them earlier? |\n\n## 3. So sánh should và should have\n| Câu | Thời gian | Ý nghĩa |\n|---|---|---|\n| We **should test** it. | Hiện tại / tương lai | Lời khuyên, vẫn còn kịp |\n| We **should have tested** it. | Quá khứ | Đã quá muộn, rút kinh nghiệm |\n\n## 4. Lỗi hay gặp\n| Sai | Đúng | Giải thích |\n|---|---|---|\n| We should tested it. | We should **have tested** it. | Thiếu have. |\n| We should have test it. | We should have **tested** it. | Phải dùng V3. |\n| We should has tested it. | We should **have** tested it. | Sau should luôn là have. |\n| We should of tested it. | We should **have** tested it. | \"should've\" đọc giống \"should of\" nhưng viết là have. |\n\n> Mẹo: trong văn nói, **should have** đọc nối thành **should've** /ʃʊdəv/. Nghe hiểu cách này giúp bạn theo kịp hội thoại của người bản xứ.\n\n## 5. Dùng khéo léo, không đổ lỗi\nKhi nói về lỗi của team, dùng **we** thay vì **you** để thể hiện trách nhiệm chung:\n- Không nên: *You should have checked the config.*\n- Nên: *We should have checked the config before deploying.*\n\n## 6. Áp dụng trong công việc PM\n- Phân tích sự cố: *We **should have run** the regression test before the release.*\n- Rút kinh nghiệm: *We **shouldn't have accepted** the change request so late.*\n- Báo cáo với khách hàng: *We **should have informed** you earlier. We apologize.*\n",
+ "formula": "S + should have + V3: đáng lẽ nên làm (nhưng đã không làm)\nS + shouldn't have + V3: đáng lẽ không nên làm (nhưng đã làm)",
+ "examples": [
+  {
+   "en": "We should have tested this earlier.",
+   "vi": "Đáng lẽ chúng ta nên test việc này sớm hơn."
+  },
+  {
+   "en": "We shouldn't have changed the scope in the last week.",
+   "vi": "Đáng lẽ không nên đổi phạm vi vào tuần cuối."
+  },
+  {
+   "en": "I should have asked the client for more details.",
+   "vi": "Đáng lẽ tôi nên hỏi khách thêm chi tiết."
+  },
+  {
+   "en": "We should have added a buffer to the estimate.",
+   "vi": "Đáng lẽ nên thêm buffer vào estimate."
+  },
+  {
+   "en": "The team should have updated the documents.",
+   "vi": "Đáng lẽ team nên cập nhật tài liệu."
+  }
+ ],
+ "quiz": [
+  {
+   "question": "We missed the bug. We ___ more test cases.",
+   "explain_vi": "Đáng lẽ nên (quá khứ) → should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "should have written",
+    "should write",
+    "should has written"
+   ],
+   "answer": 0,
+   "id": "P2-10a-q1"
+  },
+  {
+   "question": "The client was angry. We ___ him earlier.",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "should have informed",
+    "should informed",
+    "should inform"
+   ],
+   "answer": 0,
+   "id": "P2-10a-q2"
+  },
+  {
+   "question": "We ___ the deadline in the last week. It was a mistake.",
+   "explain_vi": "Đáng lẽ không nên → shouldn't have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "shouldn't change",
+    "shouldn't has changed",
+    "shouldn't have changed"
+   ],
+   "answer": 2,
+   "id": "P2-10a-q3"
+  },
+  {
+   "question": "Choose the correct sentence.",
+   "explain_vi": "Luôn là have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "She should have ask.",
+    "She should have asked.",
+    "She should has asked."
+   ],
+   "answer": 1,
+   "id": "P2-10a-q4"
+  },
+  {
+   "question": "The estimate was too low. We should have ___ a buffer.",
+   "explain_vi": "have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "add",
+    "added",
+    "adding"
+   ],
+   "answer": 1,
+   "id": "P2-10a-q5"
+  },
+  {
+   "question": "\"We should have tested it\" means:",
+   "explain_vi": "Đáng lẽ nên làm nhưng đã không.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "We didn't test it, and that was a mistake.",
+    "We tested it.",
+    "We will test it."
+   ],
+   "answer": 0,
+   "id": "P2-10a-q6"
+  },
+  {
+   "question": "I ___ the meeting minutes. Now nobody remembers the decision.",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "should have written",
+    "should wrote",
+    "should write"
+   ],
+   "answer": 0,
+   "id": "P2-10a-q7"
+  },
+  {
+   "question": "They should have ___ the server before the event.",
+   "explain_vi": "have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "upgrading",
+    "upgrade",
+    "upgraded"
+   ],
+   "answer": 2,
+   "id": "P2-10a-q8"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ (check) the logs. Now we know the problem.",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "should have checked"
+   ],
+   "id": "P2-10a-q9"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ (deploy) on Friday night. Nobody was online. (không nên)",
+   "explain_vi": "shouldn't have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "shouldn't have deployed",
+    "should not have deployed"
+   ],
+   "id": "P2-10a-q10"
+  }
+ ],
+ "quiz_alt": [
+  {
+   "question": "We ___ the risk earlier.",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "should report",
+    "should reported",
+    "should have reported"
+   ],
+   "answer": 2,
+   "id": "P2-10a-a1"
+  },
+  {
+   "question": "The team ___ so much overtime. Everyone is tired now.",
+   "explain_vi": "shouldn't have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "shouldn't have worked",
+    "shouldn't work",
+    "shouldn't worked"
+   ],
+   "answer": 0,
+   "id": "P2-10a-a2"
+  },
+  {
+   "question": "I should have ___ the BrSE first.",
+   "explain_vi": "have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "asked",
+    "asking",
+    "ask"
+   ],
+   "answer": 0,
+   "id": "P2-10a-a3"
+  },
+  {
+   "question": "We should have ___ the requirement with the client.",
+   "explain_vi": "have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "single_choice",
+   "options": [
+    "confirming",
+    "confirm",
+    "confirmed"
+   ],
+   "answer": 2,
+   "id": "P2-10a-a4"
+  },
+  {
+   "question": "Fill in: We ___ ___ ___ (involve) the testers from the start.",
+   "explain_vi": "should have + V3.",
+   "errorType": "modal_perfect",
+   "kind": "fill_blank",
+   "answers": [
+    "should have involved"
+   ],
+   "id": "P2-10a-a5"
+  }
+ ],
+ "writing_prompt_vi": "Viết 3 bài học kinh nghiệm từ một dự án đã làm (We should have... / We shouldn't have...).",
+ "vocab": [
+  {
+   "en": "lessons learned",
+   "vi": "bài học kinh nghiệm",
+   "example": "Here are the lessons learned from the project."
+  },
+  {
+   "en": "mistake",
+   "vi": "sai lầm",
+   "example": "It was a mistake."
+  },
+  {
+   "en": "involve",
+   "vi": "đưa vào, cho tham gia",
+   "example": "We should have involved the testers from the start."
+  },
+  {
+   "en": "decision",
+   "vi": "quyết định",
+   "example": "Nobody remembers the decision."
+  },
+  {
+   "en": "earlier",
+   "vi": "sớm hơn",
+   "example": "We should have tested this earlier."
+  }
+ ]
+}
